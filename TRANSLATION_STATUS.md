@@ -98,6 +98,8 @@ Eloise, Eva, Ingrid, Kai, Jett, Mark, Toshiko, Wenona), `Debug*`, `K_*`, `Boiler
 | crap | блин (мягче, чем «чёрт» — «чёрт» это shit/hell) |
 | gachapon | гачапон |
 | pachinko | пачинко |
+| bargain bin (кличка Кэсс для Деймона) | **уценённый** (субстантивированное прилагательное, муж. род: «Уценённый, точно по расписанию!») |
+| bargain bin lawyer | **адвокат по скидке** (шутка-подводка к кличке) |
 | Marabucks | Марабаксы |
 | Damon Maitsu | Деймон **Майтсу** (в `Фритаймы.xlsx` было «Майцу» — унифицировано) |
 | Eden's Garden Academy | Академия Сада Эдема (латиницей только «Project: Eden's Garden») |
