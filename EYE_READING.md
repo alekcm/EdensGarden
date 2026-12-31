@@ -8,9 +8,10 @@
 | заход | файлы | строк | правок | коммит |
 |---|---|---|---|---|
 | 1 | Cass_*, BoilerShell_*, Ch1_Flashback_1, 2DTrial_After_0..11, Body_Discovery_1 | 519 | 24 | c36c934 |
-| 2 | Body_Discovery_2..7, Boiler_1..4, Boiler_After_1 | 287 | 55 | см. ниже |
+| 2 | Body_Discovery_2..7, Boiler_1..4, Boiler_After_1 | 287 | 55 | 5c76cdb |
+| 3 | Courtyard_Discovery, _Discovery_2, Courtyard_EloiseIntro, _2 | 108 | 17 | см. ниже |
 
-Итого: **806 из 12 200** строк (6,6 %), 79 правок.
+Итого: **914 из 12 200** строк (7,5 %), 96 правок.
 
 ## Прочитанные файлы (заход 2)
 
