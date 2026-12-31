@@ -26,7 +26,7 @@ def col_index(headers, names):
             continue
         hs = str(h).strip().lower()
         for n in names:
-            if hs == n or hs.startswith(n):
+            if hs == n or hs.startswith(n) or (len(hs) >= 3 and n.startswith(hs)):
                 return i
     return None
 
