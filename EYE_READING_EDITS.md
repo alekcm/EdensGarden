@@ -219,3 +219,201 @@
 - было: Что Жан — полный ларпер.
 - стало: Что Жан — тот ещё ролитель в ИРЛ.
 
+
+## Заход 4 (Courtyard_* ) — 28 правок
+
+**1. D_Ch0_Courtyard_MeetDesmond.txt:2**
+
+- EN: Damon::$A guy was leaning against the hedge with his hands in his pockets.
+- было: $Какой-то парень стоит, прислонившись к изгороди, держа руки в карманах.
+- стало: $Какой-то парень стоял, прислонившись к изгороди, держа руки в карманах.
+- причина: время: EN в прошедшем (leaning was)
+
+**2. D_Ch0_Courtyard_MeetDesmond.txt:9**
+
+- EN: Damon::$Clearly amused, he stood up straight and faced us.
+- было: $Слегка усмехнувшись, он выпрямился и повернулся к нам лицом.
+- стало: $Слегка усмехнувшись, он выпрямился и повернулся к нам лицом.
+- причина: ВКУСОВАЯ — откачена до решения
+
+**3. D_Ch0_Courtyard_MeetDesmond.txt:17**
+
+- EN: Grace::A marksman, ey? That must mean you’re really good at shooting stuff, right?
+- было: Cтрелок, да? Должно быть, ты действительно хорош в стрелковой фигне, верно?
+- стало: Стрелок, да? Должно быть, ты действительно хорош в стрелковой фигне, верно?
+- причина: латинская «C» в начале слова
+
+**4. D_Ch0_Courtyard_MeetDesmond.txt:19**
+
+- EN: Desmond::Guns, bows, slingshots... You name it, I’ve hit bullseyes with it.
+- было: Винтовки, луки, рогатки... Не важно что это, я всё равно попаду в яблочко.
+- стало: Винтовки, луки, рогатки... Не важно что это, я всё равно попаду в яблочко.
+- причина: ВКУСОВАЯ — откачена до решения
+
+**5. D_Ch0_Courtyard_MeetDesmond.txt:38**
+
+- EN: Grace::It’s gotta be that one freaky dude on the train, right? The buff one with the dragon tattoo?
+- было: Это ведь тот самый чокнутый чувак из поезда, верно? Который ещё с татуировкой дракона?
+- стало: Это ведь тот самый чокнутый чувак из поезда, верно? Тот ещё накачанный, с татуировкой дракона?
+- причина: в EN есть «the buff one» — деталь потеряна
+
+**6. D_Ch0_Courtyard_MeetDesmond.txt:39**
+
+- EN: Desmond::...Yup, that’s your man.
+- было: ...Агась, именно он.
+- стало: ...Ага, он самый.
+- причина: «Агась» — не речь Дезмонда
+
+**7. D_Ch0_Courtyard_MeetDesmond.txt:49**
+
+- EN: Damon::$He may act casual, but being the *Ultimate* Marksman must take a lot of diligence.
+- было: $Он может и ведёт себя небрежно, но чтобы быть *Абсолютным* Стрелком, требуется много усердия.
+- стало: $Он может держаться непринуждённо, но звание *Абсолютного* Стрелка требует немалого усердия.
+- причина: сломанный синтаксис «может и ведёт себя»
+
+**8. D_Ch0_Courtyard_MeetDesmond.txt:53**
+
+- EN: Toshiko::Let's head over and find out, shall we?
+- было: Так что, давайте отправимся туда и выясним?
+- стало: Так что, давайте отправимся туда и выясним?
+- причина: ВКУСОВАЯ — откачена до решения
+
+**9. D_Ch0_Courtyard_TozuIntro.txt:5**
+
+- EN: Kai::Some people have the money for it.
+- было: У наших пранкеров, должно быть, есть деньги на это.
+- стало: У некоторых есть деньги на такое.
+- причина: выдуманные «наши пранкеры», в EN их нет
+
+**10. D_Ch0_Courtyard_TozuIntro.txt:14**
+
+- EN: Toshiko::You said it in that dining hall, remember?
+- было: Вы же представлялись в обеденном зале, забыли?
+- стало: Ты же сама сказала это в обеденном зале, помнишь?
+- причина: EN «You said» — единственное число
+
+**11. D_Ch0_Courtyard_TozuIntro.txt:33**
+
+- EN: Wolfgang::...Stay with what you already have.
+- было: ..Давайте лучше останемся с тем, что есть.
+- стало: ...Давайте лучше останемся с тем, что есть.
+- причина: две точки вместо трёх
+
+**12. D_Ch0_Courtyard_TozuIntro.txt:45**
+
+- EN: Jett::Rehe, my bad... I’ve got a habit of mixing you sorta guys together.
+- было: Хехе, виноват... Всегда путаю таких как вы, ребята.
+- стало: Хехе, виноват... Всегда путаю таких, как вы, ребята.
+- причина: пропущена запятая
+
+**13. D_Ch0_Courtyard_TozuIntro.txt:54**
+
+- EN: Ingrid::Come on darlin’, you can do it!
+- было: Давай, дорогая, ты смогёшь!
+- стало: Давай, дорогая, ты справишься!
+- причина: «смогёшь» — не слово
+
+**14. D_Ch0_Courtyard_TozuIntro2.txt:3**
+
+- EN: Damon::^Now that she’s mentioned it, I’m pretty sure you never told me your talent.
+- было: ^Теперь, когда она это упомянула, я точно помню, что ты не говорила мне о своём таланте.
+- стало: ^Теперь, когда она это упомянула, я почти уверен, что ты не говорила мне о своём таланте.
+- причина: EN «pretty sure» ≠ «точно помню»
+
+**15. D_Ch0_Courtyard_TozuIntro2.txt:17**
+
+- EN: Wenona::Easy — get a job in marketing.
+- было: Легко — просто устройся в отдел маркетинга.
+- стало: Легко — иди работать в маркетинг.
+- причина: предлог «устройся в отдел»
+
+**16. D_Ch0_Courtyard_TozuIntro2.txt:24**
+
+- EN: Tutorial::*Ding dong, bing bong*
+- было: *Дин дон, бин бон*
+- стало: *Динь-дон, бим-бом*
+- причина: единообразие с DamonDorm_WakeUp:1
+
+**17. D_Ch0_Courtyard_TozuIntro2.txt:29**
+
+- EN: Tozu::Good morning my amicable student friends!
+- было: Доброе утро мои дружелюбные друзья-студенты!
+- стало: Доброе утро, мои дружелюбные друзья-студенты!
+- причина: пропущена запятая
+
+**18. D_Ch0_Courtyard_TozuIntro2.txt:38**
+
+- EN: Tozu::I’m sure you’re on the edge of your seats waiting for a proper orientation,
+- было: Я уверен, что вы сейчас находитесь в предвкушении, ожидая дальнейших указаний...
+- стало: Уверен, вы все в нетерпении ждёте полноценного вводного инструктажа,
+- причина: EN «proper orientation»
+
+**19. D_Ch0_Courtyard_TozuIntro2.txt:41**
+
+- EN: Tozu::From there, we can begin preparations for a formal introduction.
+- было: С этого момента мы можем начать подготовку к официальной части представления.
+- стало: А там мы начнём готовиться к официальному знакомству.
+- причина: EN «From there» — о месте
+
+**20. D_Ch0_Courtyard_TozuIntro2.txt:48**
+
+- EN: Ingrid::In that travel bag? How do you reckon he snuck it on?
+- было: Ты о той барыжке? Как, по-твоему, он её подбросил?
+- стало: Ты о той дорожной сумке? Как, по-твоему, он её протащил?
+- причина: «барыжка» вместо дорожной сумки
+
+**21. D_Ch0_Courtyard_TozuIntro2.txt:52**
+
+- EN: Kai::Hell no! I’m not waltzing right in there just for me to die...or something!
+- было: Чёрт возьми, нет! Я не стану плясать под его дудку только для того, чтобы умереть... или типа того!
+- стало: Чёрт возьми, нет! Я не стану плясать под его дудку только для того, чтобы умереть... или типа того!
+- причина: ВКУСОВАЯ — откачена до решения
+
+**22. D_Ch0_Courtyard_TozuIntro2.txt:54**
+
+- EN: Wolfgang::If our captors wanted to kill us, we’d already be dead. What would be the point in killing us now?
+- было: Если похитителям нужна наша смерть, мы были бы уже давно мертвы. Какой смысл убивать нас только сейчас?
+- стало: Если бы похитители хотели нас убить, мы были бы уже мертвы. Какой смысл убивать нас только сейчас?
+- причина: условное наклонение
+
+**23. D_Ch0_Courtyard_TozuIntro2.txt:57**
+
+- EN: Ingrid::When you know someone is lookin’ out for you, things can be a lot less scary.
+- было: Когда ты знаешь, шо хто-то присматривает за тобой, всё може' быть не таким страшным.
+- стало: Когда ты знаешь, шо хто-то присматривает за тобой, всё може' быть не таким страшным.
+- причина: ВКУСОВАЯ — откачена до решения
+
+**24. D_Ch0_Courtyard_DormDoorDenied.txt:2**
+
+- EN: Damon::$The girl ran over and swatted my hand away from the door.
+- было: $Девчонка подбежала и оттолкнула меня от двери.
+- стало: $Девчонка подбежала и оттолкнула мою руку от двери.
+- причина: EN «swatted my hand away»
+
+**25. D_Ch0_Courtyard_DormDoorDenied.txt:5**
+
+- EN: Damon::Alright... Just don’t smack me again.
+- было: Хорошо... Только не толкай меня больше.
+- стало: Хорошо... Только не бей меня больше.
+- причина: EN «smack» ≠ «толкать»
+
+**26. D_Ch0_Courtyard_EloiseEnd.txt:1**
+
+- EN: Eloise::Um, I’ll stand guard while you find the others.
+- было: Эм, я буду стоять на страже, пока вы не найдете остальных.
+- стало: Эм, я буду стоять на страже, пока вы не найдёте остальных.
+- причина: «найдете» → ё
+
+**27. D_Ch0_Courtyard_MeetDesmondEnd.txt:1**
+
+- EN: Desmond::Good luck convincing the others. They’re not dangerous or anything, just...kinda quirky.
+- было: Удачи вам с ними. Они не опасны, просто... немного чудноваты.
+- стало: Удачи вам их убедить. Они не опасны, просто... немного чудноваты.
+- причина: EN «convincing» потеряно
+
+**28. D_Ch0_Courtyard_Toshiko.txt:3**
+
+- EN: Damon::$That makes a group of six... If everyone was split into pairs, it would check out.
+- было: $Получается, группа из шести человек... Они, должно быть, были разделены по парам.
+- стало: $Получается, группа из шести человек... Если всех разбили по парам, то всё сходится.
+- причина: EN — условное предложение
