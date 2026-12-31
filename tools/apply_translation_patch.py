@@ -26,6 +26,14 @@ system:
 Normal dialogue import, trial dialogue import (TrialDialogues/) and the
 NSD import/export already in the game are left untouched.
 
+Robustness: every inserted block is wrapped in EH try/catch (catch-all),
+so an exporter failure can never break scene loading (v2 hung on New
+Game). Missing EngDialogues/NSDText folders are created by the patch
+itself: Directory.CreateDirectory is wired as the repurposed MemberRef
+row 3 (original row unused) + a new TypeRef row for System.IO.Directory
+added by expand_metadata(), which grows the #Strings heap and the
+TypeRef table and fixes stream headers / row counts / CLI MetaDataSize.
+
 Usage:  python3 tools/apply_translation_patch.py SRC.dll DST.dll
 """
 import struct
@@ -225,6 +233,10 @@ def build_tokens(data, pe, pe_dn):
     T["typeof_dialogue"] = 0x01000000 | 38
     T["typeof_trial"] = 0x01000000 | 101
     T["typeof_multi"] = 0x01000000 | 192
+    # Directory.CreateDirectory(string) — MemberRef row 3, repurposed and
+    # filled in by expand_metadata() below (the original row is unused).
+    assert str(pe_dn.net.mdtables.MemberRef[3 - 1].Name) == "get_Current"
+    T["create_directory"] = 0x0A000000 | 3
     # System.Exception TypeRef (EH catch clauses)
     assert str(pe_dn.net.mdtables.TypeRef[329 - 1].TypeName) == "Exception"
     T["exception"] = 0x01000000 | 329
@@ -242,6 +254,14 @@ def concat_params(T, elems):
         seq += [I("dup"), I("ldc.i4", imm=i)] + el + [I("stelem.ref")]
     seq += [I("call", tok=T["concat_params"])]
     return seq
+
+
+def create_dir_instrs(T, us_str_off):
+    """dataPath + <dir> ; Directory.CreateDirectory(dir) — stack only."""
+    return concat_params(T, [
+        [I("call", tok=T["get_dataPath"])],
+        [LDSTR(us_str_off)],
+    ]) + [I("call", tok=T["create_directory"])]
 
 
 def scene_exporter_block(T):
@@ -278,8 +298,11 @@ def scene_exporter_block(T):
     def HANDLER(i):
         return {"op": "__handler__", "id": i}
 
-    seq = []
-    catches = []
+    seq = [{"op": "__try__", "id": "dir"}]
+    seq += create_dir_instrs(T, US_ENG_DIALOGUES)
+    seq += [{"op": "__endtry__", "id": "dir"}, LBL("DIRDONE")]
+    catches = [{"try": "dir", "end": "dir", "handler": "dir",
+                "tok": T["exception"]}]
     for sfx, ttok, lines, count, item in passes:
         seq += [TRY("pass" + sfx)]
         seq += [I("ldc.i4.0"), I("stloc.0")]
@@ -321,6 +344,8 @@ def scene_exporter_block(T):
         catches.append({"try": "pass" + sfx, "end": "pass" + sfx,
                         "handler": "pass" + sfx, "tok": T["exception"]})
     seq += [BR("br", "AFTERH")]
+    seq += [{"op": "__handler__", "id": "dir"}, I("pop"),
+            I("leave", label="DIRDONE")]
     for sfx, _tt, _l, _c, _i in passes:
         seq += [HANDLER("in" + sfx), I("pop"), I("leave", label=f"IND{sfx}")]
     for sfx, _tt, _l, _c, _i in passes:
@@ -361,6 +386,7 @@ def rs_block(T):
         [LDSTR(US_TXT)],
     ])
     seq += [I("stloc.2")]
+    seq += create_dir_instrs(T, US_NSD_TEXT)
     seq += [I("ldloc.2"), I("call", tok=T["file_exists"]), BR("brtrue", "LIMPORT")]
     # ---- export if missing (mirror NSDManager.PlayPanels) ----
     seq += [I("newobj", tok=T["liststr_newobj"]), I("stloc.3")]
@@ -435,6 +461,119 @@ def rs_block(T):
                   "tok": T["exception"]}]
 
 
+def expand_metadata(data, orig, pe, pe_dn, body_delta):
+    """Grow the #Strings heap and TypeRef table inside the metadata.
+
+    Appends "CreateDirectory"/"Directory" strings, inserts a TypeRef row
+    for System.IO.Directory (scope = mscorlib AssemblyRef), bumps the
+    TypeRef row count in the #~ header, fixes stream header offsets/sizes
+    and CLI MetaDataSize, and retargets the unused MemberRef row 3 to
+    Directory.CreateDirectory(string) (signature blob already exists in
+    the heap: static void(string) at heap offset 0x10C9).
+
+    `data` is the already body-patched bytearray; all body insertions sit
+    before the metadata, so metadata-internal offsets shift uniformly by
+    body_delta. Returns (growth_bytes, [(orig_file_offset, size), ...]).
+    """
+    md = pe_dn.net.mdtables
+    meta_rva = pe_dn.net.metadata.rva
+    meta_fo = pe.rva2off(meta_rva)
+
+    def U32(b, o):
+        return struct.unpack_from("<I", b, o)[0]
+
+    def U16(b, o):
+        return struct.unpack_from("<H", b, o)[0]
+
+    # --- parse metadata root stream headers from the original bytes ---
+    verlen = U32(orig, meta_fo + 12)
+    p = meta_fo + 16 + ((verlen + 3) & ~3)
+    nstreams = U16(orig, p + 2)
+    p += 4
+    entries = {}
+    order = []
+    for _ in range(nstreams):
+        efo = p
+        off, size = U32(orig, p), U32(orig, p + 4)
+        ns = p + 8
+        end = orig.index(b"\x00", ns)
+        name = orig[ns:end].decode("ascii")
+        entries[name] = {"entry_fo": efo, "offset": off, "size": size}
+        order.append(name)
+        p = ns + ((end - ns + 1 + 3) & ~3)
+    assert order == ["#~", "#Strings", "#US", "#GUID", "#Blob"], order
+
+    sh = pe_dn.net.strings
+    strings_size = sh.sizeof()
+    strings_end = int(sh.file_offset) + strings_size
+    sdata = sh.get_data_at_rva(sh.rva, strings_size)
+    ns_idx = sdata.find(b"System.IO\x00")
+    assert ns_idx > 0 and sdata[ns_idx - 1] == 0, "System.IO string item not found"
+    bh = pe_dn.net.blobs
+    bdata = bh.get_data_at_rva(bh.rva, bh.sizeof())
+    assert bdata[0x10C9] == 4 and bdata[0x10CA:0x10CE] == bytes([0, 1, 1, 0x0E]), \
+        "signature blob for static void(string) not at expected place"
+
+    mscorlib_row = None
+    for i, ar in enumerate(md.AssemblyRef, start=1):
+        if str(ar.Name) == "mscorlib":
+            mscorlib_row = i
+    assert mscorlib_row, "mscorlib AssemblyRef not found"
+    scope_coded = (mscorlib_row << 2) | 2
+
+    tr_tab = md.TypeRef
+    assert int(tr_tab.row_size) == 10
+    tr_count = len(tr_tab)
+    tr_insert_fo = int(tr_tab.file_offset) + tr_count * 10
+    new_row_no = tr_count + 1
+    name_idx_create = strings_size
+    name_idx_dir = strings_size + len(b"CreateDirectory\x00")
+    new_row = struct.pack("<HII", scope_coded, name_idx_dir, ns_idx)
+    assert len(new_row) == 10
+
+    append_bytes = b"CreateDirectory\x00Directory\x00"
+    tr_size = len(new_row)
+    growth = tr_size + len(append_bytes)
+
+    # --- apply insertions (descending patched-file position) ---
+    data[strings_end + body_delta:strings_end + body_delta] = append_bytes
+    data[tr_insert_fo + body_delta:tr_insert_fo + body_delta] = new_row
+
+    # --- stream header fixes (positions shifted by body_delta) ---
+    def entry_fields(name):
+        efo = entries[name]["entry_fo"] + body_delta
+        return efo, efo + 4  # offset field, size field
+
+    shifts = {"#~": (0, tr_size),
+              "#Strings": (tr_size, len(append_bytes)),
+              "#US": (growth, 0), "#GUID": (growth, 0), "#Blob": (growth, 0)}
+    for name, (doff, dsize) in shifts.items():
+        ofo, sfo = entry_fields(name)
+        if doff:
+            struct.pack_into("<I", data, ofo, U32(data, ofo) + doff)
+        if dsize:
+            struct.pack_into("<I", data, sfo, U32(data, sfo) + dsize)
+
+    # --- #~ header: TypeRef (table 1) row count +1 ---
+    tilde_fo = meta_fo + entries["#~"]["offset"] + body_delta
+    mask_valid = int(md.header.MaskValid)
+    below = bin(mask_valid & ((1 << 1) - 1)).count("1")
+    cnt_fo = tilde_fo + 24 + 4 * below
+    assert U32(data, cnt_fo) == tr_count, "TypeRef row count field not where expected"
+    struct.pack_into("<I", data, cnt_fo, tr_count + 1)
+
+    # --- MemberRef row 3 -> Directory.CreateDirectory ---
+    mr_tab = md.MemberRef
+    assert int(mr_tab.row_size) == 10
+    mr3_fo = int(mr_tab.file_offset) + 2 * 10 + body_delta + tr_size
+    class_coded = (new_row_no << 3) | 1  # MemberRefParent: tag 1 = TypeRef, 3 bits
+    struct.pack_into("<H", data, mr3_fo + 0, class_coded)
+    struct.pack_into("<I", data, mr3_fo + 2, name_idx_create)
+    struct.pack_into("<I", data, mr3_fo + 6, 0x10C9)
+
+    return growth, [(tr_insert_fo, tr_size), (strings_end, len(append_bytes))]
+
+
 def main():
     if len(sys.argv) != 3:
         print(__doc__)
@@ -494,7 +633,10 @@ def main():
         struct.pack_into("<I", data, _pc + 1, T["get_name"])
     print("dialogueplay_export_name: 2 spots switched DialogueName -> asset.name")
 
-    total_delta = sum(j["delta"] for j in jobs)
+    body_delta = sum(j["delta"] for j in jobs)
+    growth, meta_ins = expand_metadata(data, orig, pe, pe_dn, body_delta)
+    total_delta = body_delta + growth
+    print(f"metadata_expand: +{growth} bytes (TypeRef row + strings)")
 
     # ---- PE fixups ----
     text = pe.sec(".text")
@@ -539,14 +681,19 @@ def main():
 
     # CLI header: MetaData RVA shift, Resources RVA follows .rsrc VA
     cli_fo = pe.rva2off(u32(data, dd(14)))
-    struct.pack_into("<I", data, cli_fo + 8, u32(data, cli_fo + 8) + total_delta)
+    struct.pack_into("<I", data, cli_fo + 8, u32(data, cli_fo + 8) + body_delta)
+    struct.pack_into("<I", data, cli_fo + 12, u32(data, cli_fo + 12) + growth)
     if u32(data, cli_fo + 24):  # only if the original actually uses CLI resources
         struct.pack_into("<I", data, cli_fo + 24,
                          u32(data, cli_fo + 24) + (rsrc_va_new - rsrc["va"]))
 
     # MethodDef RVA fixups (metadata shifted by total_delta)
+    def shifted_off(orig_off):
+        return orig_off + body_delta + sum(
+            sz for (o, sz) in meta_ins if o < orig_off)
+
     mdtab = pe_dn.net.mdtables.MethodDef
-    md_off = int(mdtab.file_offset) + total_delta
+    md_off = shifted_off(int(mdtab.file_offset))
     for i, m in enumerate(pe_dn.net.mdtables.MethodDef):
         rva = int(m.Rva)
         if rva:
@@ -555,7 +702,7 @@ def main():
     # FieldRva fixups
     frtab = pe_dn.net.mdtables.FieldRva
     if len(frtab):
-        fr_off = int(frtab.file_offset) + total_delta
+        fr_off = shifted_off(int(frtab.file_offset))
         for i in range(len(frtab)):
             rva = u32(data, fr_off + i * int(frtab.row_size))
             if rva:
@@ -589,7 +736,15 @@ def main():
     # final sanity: dnfile must be able to re-read the patched assembly
     check = dnfile.dnPE(dst)
     n = len(check.net.mdtables.MethodDef)
-    print(f"dnfile re-read OK: {n} methods, {len(check.net.mdtables.TypeDef)} types")
+    cmdt = check.net.mdtables
+    assert len(cmdt.TypeRef) == len(pe_dn.net.mdtables.TypeRef) + 1
+    assert str(cmdt.TypeRef[-1].TypeName) == "Directory"
+    assert str(cmdt.TypeRef[-1].TypeNamespace) == "System.IO"
+    _mr3 = cmdt.MemberRef[3 - 1]
+    assert str(_mr3.Name) == "CreateDirectory"
+    assert str(_mr3.Class.row.TypeName) == "Directory"
+    print(f"dnfile re-read OK: {n} methods, {len(cmdt.TypeDef)} types, "
+          f"Directory.CreateDirectory MemberRef wired")
     return 0
 
 

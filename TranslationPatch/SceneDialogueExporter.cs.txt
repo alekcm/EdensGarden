@@ -27,6 +27,7 @@ using DREditor.Dialogues;
 try
 {
     string engDir = Application.dataPath + "/StreamingAssets/TextTranslation/EngDialogues/";
+    Directory.CreateDirectory(engDir); // создать папку, если её нет
 
     foreach (Dialogue d in Object.FindObjectsOfType(typeof(Dialogue)))
     {

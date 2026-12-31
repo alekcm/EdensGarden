@@ -33,6 +33,9 @@ using UnityEngine;
         + "/StreamingAssets/TextTranslation/NSDText/"
         + debate.name + ".txt";
 
+    Directory.CreateDirectory(Application.dataPath
+        + "/StreamingAssets/TextTranslation/NSDText/"); // папка на всякий случай
+
     if (!File.Exists(rsPath))
     {
         // Экспорт оригиналов, если перевода ещё нет
