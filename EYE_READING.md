@@ -31,3 +31,28 @@
 ## Открытые вопросы
 
 См. раздел «Открытые вопросы» в `LINE_AUDIT.md` (кавычки через реплики, `04/17/2001`, `8am`, «псевдоадвокат» — закрыт).
+
+## Передача в новый чат
+
+Ветка `arena/f370b946-edensgarden`, верхний коммит на момент передачи — `d77c928`.
+Обязательный регламент — `CODEX.md` (читать первым). Журнал правок — `EYE_READING_EDITS.md`.
+
+**Прогресс:** 1116 из 12 200 строк (9,1 %), 124 правки. Прочитаны: `BeforeTrain`, `BoilerShell_Boxes/Camera/Generator`, все `Cass_*`, `Ch 1_Flashback_Diana_Wolfgang_1`, `D_Ch0_2DTrial_After_0..11`, `D_Ch0_Body_Discovery_1..7`, `D_Ch0_Boiler_1..4`, `D_Ch0_Boiler_After_1`, `D_Ch0_Courtyard_*` (все, кроме `TCoToshiko`).
+
+**Следующее по плану:** `D_Ch0_TCoToshiko`, затем `D_Ch0_Inv_1b.2_*` и остальные `Inv_*` по алфавиту (~60 файлов, ~700 строк).
+
+**Пять открытых вопросов (заданы, ответа нет; файлы оставлены в исходном виде):**
+
+| строка | EN | сейчас | предложено |
+|---|---|---|---|
+| `MeetDesmond:9` | `Clearly amused, he stood up straight and faced us.` | «Слегка усмехнувшись, он выпрямился…» | «Явно забавляясь, он выпрямился…» |
+| `MeetDesmond:19` | `Guns, bows, slingshots... You name it, I've hit bullseyes with it.` | «Не важно что это, я всё равно попаду в яблочко» | «Называй что угодно — из всего я попаду в яблочко» |
+| `MeetDesmond:53` | `Let's head over and find out, shall we?` | «Так что, давайте отправимся туда и выясним?» | «Давайте подойдём туда и выясним, хорошо?» |
+| `TozuIntro2:52` | `Hell no! I'm not waltzing right in there just for me to die...or something!` | «Я не стану плясать под его дудку…» | «Я не попрусь туда просто так…» |
+| `TozuIntro2:57` | `When you know someone is lookin' out for you, things can be a lot less scary.` | «Когда ты знаешь, шо хто-то присматривает…» | «Когда знаешь, что кто-то присматривает…» |
+
+**Открытые вопросы из аудита:** 4 пары «через реплики» с кавычками (`BeforeTrain:16/:23`, `D_Ch1_O17_DiningH_CompleteKai_1:6/:11`, `K_FTE_2-2:2`), формат даты `04/17/2001` в `D_Ch1_O7_KaiDorm_Awake_0:52`, «It is now 8am» в `D_Ch1_O12_Kai_TozTh_2:2`.
+
+**Известные расхождения с EN, оставленные сознательно:** единственное — `[CH1]FTE_S3_Ingrid:4`, где в самом EN опечатка `*Abduct”`.
+
+**Вкладки книг** по-прежнему называются «Кэсседи» (`Book.xlsx`, `Фритаймы.xlsx`), текст внутри уже «Кэссиди» — переименование листов не делалось.
