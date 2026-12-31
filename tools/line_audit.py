@@ -41,6 +41,20 @@ EN_NEG = re.compile(r"\b(not|never|nothing|none|nobody|nowhere|no|nor|without|"
 RU_NEG = re.compile(r"\b(не|ни|нет|без|никак|нич|негде|незачем|невозможно|вовсе|"
                     r"отнюдь|нечего|некому|некого|нечем|кроме|лишён|без)\w*", re.I)
 
+# EN-имя -> основа русской формы (регистр учитывается отдельно)
+NAMES = {
+    "Damon":"[Дд]еймон","Eva":"[Ее]в","Wolfgang":"[Вв]ольфганг","Grace":"[Гг]рейс",
+    "Cassidy":"[Кк]эссид","Cass":"[Кк]эсс","Desmond":"[Дд]езмонд","Diana":"[Дд]иан",
+    "Eloise":"[Ээ]лоиз","Ingrid":"[Ии]нгрид","Jean":"[Жж]ан","Jett":"[Дж]жетт?",
+    "Kai":"[Кк]а[йяюем]","Mark":"[Мм]арк","Toshiko":"[Тт]ошико","Ulysses":"[Уу]лисс",
+    "Wenona":"[Вв]енон","Tozu":"[Тт]озу","Amber":"[Ээ]мбер","Madison":"[Мм]эдисон",
+    "Maitsu":"[Мм]айтсу","Koskinen":"[Кк]оскинен","Taulner":"[Тт]аулнер","Goldino":"[Гг]ольдино",
+    "Berskii":"[Бб]ерск","Venicia":"[Вв]еници","Dawson":"[Дд]аусон","Monteago":"[Мм]онтеаго",
+    "DeLamer":"[Дд]э[Лл]амер","Tsunaka":"[Цц]унак","Akire":"[Аа]кир","Wolfie":"[Вв]ульфи",
+    "Mochi":"[Мм]оти","Mayhem":"[Мм]эйхем","Patawomeck":"[Пп]атавомек",
+}
+
+
 def collect():
     rows = []
     d = os.path.join(ROOT, "Dialogue")
@@ -92,6 +106,13 @@ def checks(rows):
             issues["скобки"].append((f, i, f"({rraw.count('(')} ){rraw.count(')')}"))
         if re.search(r"[.!?…]\s*$", eraw) and not re.search(r"[.!?…]\s*$", rraw):
             issues["конечная пунктуация"].append((f, i, nr[-25:]))
+        if len(ne) >= 12:
+            seen_en = []
+            for en, stem in NAMES.items():
+                if re.search(r"\b" + en + r"\b", eraw) and not re.search(stem + r"\w*", rraw):
+                    seen_en.append(en)
+            if seen_en:
+                issues["имена"].append((f, i, "/".join(sorted(seen_en))))
         key = (f, nr)
         if nr.strip() and prev.get(f) == nr.strip():
             issues["дубль строки"].append((f, i, nr[:60]))
