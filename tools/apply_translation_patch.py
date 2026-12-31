@@ -225,6 +225,9 @@ def build_tokens(data, pe, pe_dn):
     T["typeof_dialogue"] = 0x01000000 | 38
     T["typeof_trial"] = 0x01000000 | 101
     T["typeof_multi"] = 0x01000000 | 192
+    # System.Exception TypeRef (EH catch clauses)
+    assert str(pe_dn.net.mdtables.TypeRef[329 - 1].TypeName) == "Exception"
+    T["exception"] = 0x01000000 | 329
     # castclass target must be a TypeRef token for System.IO.StreamWriter
     mr = pe_dn.net.mdtables.MemberRef[581 - 1]
     assert str(mr.Class.row.TypeName) == "StreamWriter"
@@ -248,6 +251,13 @@ def scene_exporter_block(T):
     loc0=I4 (outer idx), loc2=STRING (path), loc3=I4 (inner j),
     loc4=List<string>. The Object[] from FindObjectsOfType is never stored
     in a local: each use re-queries it and indexes ldelem.ref on the stack.
+
+    The inner loop is exception-terminated (List.get_Item past the end
+    throws) to halve the number of FindObjectsOfType calls. Every pass is
+    wrapped in EH clauses so any failure (missing EngDialogues folder,
+    odd asset name, ...) skips that dialogue instead of killing the
+    scene load. Clause order per pass: inner-loop catch first, then the
+    whole-pass catch.
     """
     passes = [
         ("D", T["typeof_dialogue"], T["dar_lines"], T["dar_count"], T["dar_item"]),
@@ -259,8 +269,19 @@ def scene_exporter_block(T):
         return [I("ldtoken", tok=ttok), I("call", tok=T["find_objects"]),
                 I("ldloc.0"), I("ldelem.ref"), I("castclass", tok=ttok)]
 
+    def TRY(i):
+        return {"op": "__try__", "id": i}
+
+    def ENDTRY(i):
+        return {"op": "__endtry__", "id": i}
+
+    def HANDLER(i):
+        return {"op": "__handler__", "id": i}
+
     seq = []
+    catches = []
     for sfx, ttok, lines, count, item in passes:
+        seq += [TRY("pass" + sfx)]
         seq += [I("ldc.i4.0"), I("stloc.0")]
         seq += [LBL(f"OUT{sfx}")]
         seq += [I("ldloc.0"), I("ldtoken", tok=ttok),
@@ -268,16 +289,15 @@ def scene_exporter_block(T):
                 BR("bge", f"DONE{sfx}")]
         seq += [I("newobj", tok=T["liststr_newobj"]), I("stloc.s", imm=4)]
         seq += [I("ldc.i4.0"), I("stloc.s", imm=3)]
+        seq += [TRY("in" + sfx)]
         seq += [LBL(f"IN{sfx}")]
-        seq += [I("ldloc.s", imm=3)] + elem(ttok) + \
-               [I("ldfld", tok=lines), I("callvirt", tok=count),
-                BR("bge", f"IND{sfx}")]
         seq += [I("ldloc.s", imm=4)] + elem(ttok) + \
                [I("ldfld", tok=lines), I("ldloc.s", imm=3),
                 I("callvirt", tok=item), I("ldfld", tok=T["line_text"]),
                 I("callvirt", tok=T["liststr_add"])]
         seq += [I("ldloc.s", imm=3), I("ldc.i4.1"), I("add"),
                 I("stloc.s", imm=3), BR("br", f"IN{sfx}")]
+        seq += [ENDTRY("in" + sfx)]
         seq += [LBL(f"IND{sfx}")]
         seq += concat_params(T, [
             [I("call", tok=T["get_dataPath"])],
@@ -290,11 +310,23 @@ def scene_exporter_block(T):
                 BR("brtrue", f"NEXT{sfx}")]
         seq += [I("ldloc.2"), I("ldloc.s", imm=4),
                 I("call", tok=T["write_all_lines"])]
+        seq += [I("leave", label=f"NEXT{sfx}")]
+        seq += [ENDTRY("pass" + sfx)]
         seq += [LBL(f"NEXT{sfx}")]
         seq += [I("ldloc.0"), I("ldc.i4.1"), I("add"), I("stloc.0"),
                 BR("br", f"OUT{sfx}")]
         seq += [LBL(f"DONE{sfx}")]
-    return seq
+        catches.append({"try": "in" + sfx, "end": "in" + sfx,
+                        "handler": "in" + sfx, "tok": T["exception"]})
+        catches.append({"try": "pass" + sfx, "end": "pass" + sfx,
+                        "handler": "pass" + sfx, "tok": T["exception"]})
+    seq += [BR("br", "AFTERH")]
+    for sfx, _tt, _l, _c, _i in passes:
+        seq += [HANDLER("in" + sfx), I("pop"), I("leave", label=f"IND{sfx}")]
+    for sfx, _tt, _l, _c, _i in passes:
+        seq += [HANDLER("pass" + sfx), I("pop"), I("leave", label=f"NEXT{sfx}")]
+    seq += [LBL("AFTERH")]
+    return seq, catches
 
 
 def rs_block(T):
@@ -320,7 +352,7 @@ def rs_block(T):
                                 I("ldfld", tok=T["pp_phrasegroup"]),
                                 I("callvirt", tok=T["pp_phrase_count"])])
 
-    seq = []
+    seq = [{"op": "__try__", "id": "rsall"}]
     # path = dataPath + NSDText + debate.name + ".txt" -> loc2 (string)
     seq += concat_params(T, [
         [I("call", tok=T["get_dataPath"])],
@@ -395,8 +427,12 @@ def rs_block(T):
     seq += [LBL("LAPPPHDONE")]
     seq += [I("ldloc.s", imm=4), I("ldc.i4.1"), I("add"), I("stloc.s", imm=4),
             BR("br", "LAPP")]
-    seq += [LBL("LDONE")]
-    return seq
+    seq += [LBL("LDONE"), BR("br", "AFTERRS"),
+            {"op": "__endtry__", "id": "rsall"},
+            {"op": "__handler__", "id": "rsall"}, I("pop"),
+            I("leave", label="AFTERRS"), LBL("AFTERRS")]
+    return seq, [{"try": "rsall", "end": "rsall", "handler": "rsall",
+                  "tok": T["exception"]}]
 
 
 def main():
@@ -412,24 +448,30 @@ def main():
     T = build_tokens(orig, pe, pe_dn)
 
     SCENE_LOCALS = 0x1100024D  # StandaloneSig row 589 (NSD PlayPanels locals)
+    _sb1, _sc1 = scene_exporter_block(T)
+    _sb2, _sc2 = scene_exporter_block(T)
+    _sb3, _sc3 = scene_exporter_block(T)
+    _sb4, _sc4 = scene_exporter_block(T)
+    _sb5, _sc5 = scene_exporter_block(T)
+    _rsb, _rsc = rs_block(T)
     blocks = [
-        # (name, body RVA, insert offset, block, localtok override)
-        ("scene_dar", 25599, 0, scene_exporter_block(T), SCENE_LOCALS),
-        ("scene_tdm", 170880, 0, scene_exporter_block(T), SCENE_LOCALS),
-        ("scene_mtdr", 376996, 0, scene_exporter_block(T), SCENE_LOCALS),
-        ("scene_nsd", 335660, 0, scene_exporter_block(T), SCENE_LOCALS),
-        ("scene_roomloader", 55867, 0, scene_exporter_block(T), SCENE_LOCALS),
-        ("rs_export_import", RS61, 0x63, rs_block(T), None),
+        # (name, body RVA, insert offset, block, localtok override, catches)
+        ("scene_dar", 25599, 0, _sb1, SCENE_LOCALS, _sc1),
+        ("scene_tdm", 170880, 0, _sb2, SCENE_LOCALS, _sc2),
+        ("scene_mtdr", 376996, 0, _sb3, SCENE_LOCALS, _sc3),
+        ("scene_nsd", 335660, 0, _sb4, SCENE_LOCALS, _sc4),
+        ("scene_roomloader", 55867, 0, _sb5, SCENE_LOCALS, _sc5),
+        ("rs_export_import", RS61, 0x63, _rsb, None, _rsc),
     ]
 
     method_rvas = sorted({int(m.Rva) for m in pe_dn.net.mdtables.MethodDef if int(m.Rva)})
     jobs = []
-    for name, rva, insert_off, block, localtok in blocks:
+    for name, rva, insert_off, block, localtok, catches in blocks:
         fo = pe.rva2off(rva)
         succ = min(r for r in method_rvas if r > rva)
         region = orig[fo:fo + (succ - rva)]
         new_region, delta = ilpatch.rebuild_region(
-            region, block, insert_off, new_localtok=localtok)
+            region, block, insert_off, new_localtok=localtok, catches=catches)
         jobs.append({"name": name, "rva": rva, "fo": fo,
                      "old_len": len(region), "new_region": new_region,
                      "delta": delta})
@@ -536,7 +578,9 @@ def main():
         chunk = bytes(data[fo:fo + len(job["new_region"]) + 4096])
         rebuilt = ilpatch.parse_body(chunk)
         assert markers[job["name"]] in rebuilt["code"], f"marker missing in {job['name']}"
-        print(f"verify {job['name']}: parses OK, codesize={rebuilt['codesize']}")
+        _eh = rebuilt["eh"]
+        _nc = len(_eh["clauses"]) if _eh else 0
+        print(f"verify {job['name']}: parses OK, codesize={rebuilt['codesize']}, EH clauses={_nc}")
 
     with open(dst, "wb") as f:
         f.write(data)

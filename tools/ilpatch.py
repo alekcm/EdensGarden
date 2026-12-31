@@ -265,7 +265,7 @@ def insert_block(parsed, new_instrs, insert_old_off):
         return ins.get("kind") == "br1"
 
     def cur_size(ins):
-        if ins.get("op") == "__label__":
+        if ins.get("op") in ("__label__", "__try__", "__endtry__", "__handler__"):
             return 0
         if "off" in ins:  # old instr
             if ins["kind"] == "br1":
@@ -308,9 +308,13 @@ def insert_block(parsed, new_instrs, insert_old_off):
     # recompute once more with final sizes)
     pos = 0
     label_offsets = {}
+    markers = {}
     for ins in seq:
         if ins.get("op") == "__label__":
             label_offsets[ins["name"]] = pos
+            continue
+        if ins.get("op") in ("__try__", "__endtry__", "__handler__"):
+            markers[(ins["op"], ins["id"])] = pos
             continue
         ins["_new_off"] = pos
         pos += cur_size(ins)
@@ -324,7 +328,7 @@ def insert_block(parsed, new_instrs, insert_old_off):
 
     out = bytearray()
     for ins in seq:
-        if ins.get("op") == "__label__":
+        if ins.get("op") in ("__label__", "__try__", "__endtry__", "__handler__"):
             continue
         noff = ins["_new_off"]
         assert len(out) == noff
@@ -348,28 +352,62 @@ def insert_block(parsed, new_instrs, insert_old_off):
     assert len(out) == new_codesize
     old2new = {x["off"]: x["_new_off"] for x in old}
     old2new[old_codesize] = new_codesize
-    return bytes(out), old2new, new_codesize
+    return bytes(out), old2new, new_codesize, markers
 
 
-def rebuild_region(region, new_instrs, insert_old_off, new_localtok=None):
-    """Return (new_region_bytes, delta) with new_instrs inserted."""
+def _fat_clause_bytes(flags, off, ln, handler, tok):
+    return struct.pack("<IIIIII", flags, off, ln, handler, tok, 0)
+
+
+def rebuild_region(region, new_instrs, insert_old_off, new_localtok=None,
+                   catches=None):
+    """Return (new_region_bytes, delta) with new_instrs inserted.
+
+    new_localtok: optionally replace the LocalVarSigTok (only safe when the
+    original body declares no locals).
+    catches: list of {"try": id, "end": id, "handler": id, "tok": token}
+    referring to __try__/__endtry__/__handler__ markers in new_instrs.
+    Output EH section is always rebuilt in fat format.
+    """
     parsed = parse_body(region)
-    new_code, old2new, new_codesize = insert_block(parsed, new_instrs, insert_old_off)
+    new_code, old2new, new_codesize, markers = insert_block(
+        parsed, new_instrs, insert_old_off)
+
+    clauses = []
+    if parsed["eh"] is not None:
+        for c in parsed["eh"]["clauses"]:
+            off = old2new[c["offset"]]
+            ln = old2new[c["offset"] + c["length"]] - off
+            hoff = old2new[c["handler"]]
+            raw = c["raw"]
+            if parsed["eh"]["fmt"] == "fat":
+                cflags = struct.unpack_from("<I", raw, 0)[0]
+                ctok = struct.unpack_from("<I", raw, 16)[0]
+            else:
+                cflags = raw[0]
+                ctok = struct.unpack_from("<I", raw, 8)[0]
+            clauses.append((cflags, off, ln, hoff, ctok))
+    for ct in (catches or []):
+        s_off = markers[("__try__", ct["try"])]
+        e_off = markers[("__endtry__", ct["end"])]
+        h_off = markers[("__handler__", ct["handler"])]
+        clauses.append((0, s_off, e_off - s_off, h_off, ct["tok"]))
 
     eh_bytes = b""
-    if parsed["eh"] is not None:
-        clauses = []
-        for c in parsed["eh"]["clauses"]:
-            nc = dict(c)
-            nc["offset"] = old2new[c["offset"]]
-            end_old = c["offset"] + c["length"]
-            nc["length"] = old2new[end_old] - nc["offset"]
-            nc["handler"] = old2new[c["handler"]]
-            clauses.append(nc)
-        eh_bytes = build_eh(parsed["eh"]["fmt"], clauses, parsed["eh"]["kind"])
+    if clauses:
+        eh_bytes = bytearray(b"\x41") + struct.pack("<H", 4 + 24 * len(clauses)) + b"\x00"
+        for (cflags, off, ln, hoff, ctok) in clauses:
+            eh_bytes += _fat_clause_bytes(cflags, off, ln, hoff, ctok)
+        eh_bytes = bytes(eh_bytes)
+
+    flags_out = parsed["flags"]
+    if clauses:
+        flags_out |= 0x08
+    elif parsed["eh"] is not None:
+        flags_out &= ~0x08
 
     hdr = bytearray(12)
-    hdr[0] = parsed["flags"]
+    hdr[0] = flags_out
     hdr[1] = parsed["maxstack"]
     hdr[2:4] = parsed["hdr_mid"]
     struct.pack_into("<I", hdr, 4, new_codesize)

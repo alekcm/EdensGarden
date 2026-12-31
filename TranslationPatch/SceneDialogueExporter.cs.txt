@@ -24,6 +24,7 @@ using UnityEngine;
 using DREditor.Dialogues;
 
 // --- НАЧАЛО ВСТАВКИ ---
+try
 {
     string engDir = Application.dataPath + "/StreamingAssets/TextTranslation/EngDialogues/";
 
@@ -48,4 +49,5 @@ using DREditor.Dialogues;
             File.WriteAllLines(path, d.Lines.ConvertAll(l => l.Text));
     }
 }
+catch (System.Exception) { /* экспорт не должен ронять загрузку сцены */ }
 // --- КОНЕЦ ВСТАВКИ ---
