@@ -9,9 +9,10 @@
 |---|---|---|---|---|
 | 1 | Cass_*, BoilerShell_*, Ch1_Flashback_1, 2DTrial_After_0..11, Body_Discovery_1 | 519 | 24 | c36c934 |
 | 2 | Body_Discovery_2..7, Boiler_1..4, Boiler_After_1 | 287 | 55 | 5c76cdb |
-| 3 | Courtyard_Discovery, _Discovery_2, Courtyard_EloiseIntro, _2 | 108 | 17 | см. ниже |
+| 3 | Courtyard_Discovery, _Discovery_2, Courtyard_EloiseIntro, _2 | 108 | 17 | bce1de2 |
+| 4 | Courtyard_MeetDesmond, TozuIntro, TozuIntro2, Door, DormDoorDenied, EloiseEnd, Eva, Grace, MeetDesmondEnd, Toshiko, Wolfgang | 202 | 28 | см. ниже |
 
-Итого: **914 из 12 200** строк (7,5 %), 96 правок.
+Итого: **1116 из 12 200** строк (9,1 %), 124 правки.
 
 ## Прочитанные файлы (заход 2)
 
