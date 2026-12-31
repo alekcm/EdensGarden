@@ -1,0 +1,14 @@
+Damon::^I’ve been thinking... What does it take for the “Ultimate Entrepreneur” to earn that sort of title?
+Wenona::Doubting my abilities already? That’s fine, I welcome a bit of curiosity.
+Wenona::Observe.
+Damon::Eh?
+Damon::^$As she said that, she began to roll up her sleeve.
+Damon::^Ah…
+Damon::^$A bear had been tattooed on her left arm.
+Damon::$Stripes and arrows encircled the animal, weaving in and out in a mesmerizing pattern.
+Wenona::Like what you see?
+Damon::$...It’s impressive, to say the least.
+Damon::$From what I remember in school, bear tattoos are usually a symbol of...
+>>> Strategy
+>>> Leadership
+>>> Rebirth

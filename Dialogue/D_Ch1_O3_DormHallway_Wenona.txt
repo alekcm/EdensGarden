@@ -1,0 +1,8 @@
+Wenona::…
+Wenona::Do you want something?
+Damon::^No, not really.
+Damon::Are you on your way to the new room?
+Wenona::I’d say I’m still hesitant.
+Wenona::Everyone is so willing to blindly follow one man. It seems these people desperately need someone to look up to.
+Wenona::…Eh. What can you do?
+Damon::$...

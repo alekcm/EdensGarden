@@ -1,0 +1,35 @@
+Damon::$Life has no real meaning.
+Damon::$We exist just by chance — born to a planet that didn’t want us to begin with.
+Damon::$It’s up to the best of humanity to give the world a purpose...
+Damon::$People…like <gradient="HitText">me</gradient>.
+Damon::$Those who shine brighter than the others...who have an influence on our greater society...
+Damon::$Ultimates. We’re known as Ultimates.
+Damon::$Ultimate titles are awarded to exceptionally talented high-school and college students.
+Damon::$Doctors who can cure the incurable, engineers who build machines to improve millions of lives…
+Damon::$The most influential politicians, the most creative architects…
+Damon::$These are the people who deserve lifelong recognition...who define what it means to be a <gradient="HitText">true</gradient> Ultimate.
+Damon::I, <gradient="HitText">Damon Maitsu</gradient>, am the <gradient="HitText">Ultimate Debater</gradient>.
+Damon::A prodigy among prodigies — someone who simply can’t be outmatched.
+Damon::I hold onto my title dearly, because it defines me. It’s who I am. It’s what gives me my purpose.
+Damon::Among a sea of mediocrity, I am a shining example of talent.
+Damon::And now…there’s a school worthy of me.
+Damon::“To Mr. Damon Maitsu, the Ultimate Debater:
+Damon::Congratulations!
+Damon::For your contributions as an Ultimate, we cordially invite you to attend <gradient="HitText">Eden’s Garden Academy</gradient>, a specialized college for academic-based <gradient="HitText">talents</gradient>.
+Damon::At our unique academy, you will not only <gradient="HitText">develop</gradient> a tighter grasp on your respective skill set…
+Damon::...but you and the other Ultimate students who received this <gradient="HitText">invitation</gradient> will gain an ever-important proficiency at leadership, communication, and persuasion.
+Damon::In an age where anyone can be called Ultimate, we hope you will join us and assume your rightful place as the <gradient="HitText">true face of talent</gradient>.
+Damon::Please keep the contents of this invitation, as well as the attached registration materials, strictly confidential.
+Damon::The integrity of our program is built on the foundation of privacy.”
+Damon::$Eden’s Garden Academy. An <gradient="HitText">Ultimate Academy</gradient> for *true* Ultimates.
+Damon::$It was built in partnership with the <gradient="HitText">Ultimate Talent Program</gradient>, a government institution that has awarded Ultimate titles to people for almost the last century.
+Damon::$You don’t apply for the UTP’s schools. They scout for their students, which is how I found myself receiving a letter from Eden’s Garden Academy.
+Damon::$It looks to be an amazing school. Immaculate architecture, incredible workspaces, and access to resources beyond anything I've ever seen.
+Damon::$Everything about the school is perfect...it’s truly worthy of being called Ultimate.
+Damon::$In my eighteen years of living, I have accomplished more than most people could even dream of.
+Damon::$Within this random and chaotic existence, it feels like I was destined to be great.
+Damon::$After what seemed like hours of waiting, the train arrived before me.
+Damon::$It wasn’t as nice-looking as I expected...at least, not for a school of this calibre...but it was undeniably the one.
+Damon::$With luggage in one hand and a pamphlet in the other, I boarded the train.
+Damon::$This is the start of my new life. The start of an even greater career.
+Damon::$For the first time in my life, I’ll finally be among people as great as me.

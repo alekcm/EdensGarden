@@ -1,0 +1,6 @@
+Damon::^Because you’re bored?
+Eloise::...Right...
+Damon::^$That sounded sarcastic.
+>>> Sick
+>>> Killing Game
+>>> 

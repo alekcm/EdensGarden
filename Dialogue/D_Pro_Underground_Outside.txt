@@ -1,0 +1,33 @@
+Damon::$As soon as I was out of the water, I threw on my socks and shoes and ran straight to the door.
+Damon::$Upon leaving the room, I was greeted with an equally derelict hallway.
+Damon::$The walls and floor were an old, matted color with nothing else to them. No wall decor, no windows...no life whatsoever.
+Damon::$However, there was one thing that stood out...
+Damon::$At the very end of the hallway, where the corridor took a sharp turn, was what looked to be sunlight hitting the wall.
+Damon::$Does that mean...there’s an exit right around that corner?
+Eva::Don’t go running off without me.
+Damon::^Huh?
+Eva::...I’ve already inspected the rooms in this hallway, so you can just ignore them.
+Damon::When did you do that?
+Eva::While you were asleep.
+Eva::You weren't waking up, despite my best efforts...so I decided to investigate on my own.
+Damon::...Hang on. "Your best efforts"?
+Eva::Poking you in the face, dragging you by the feet... I even bridal carried you at one point.
+Damon::$Not sure I can believe that.
+Eva::Anyway, I haven't checked what's upstairs. I didn't walk too far from where you were lying.
+Damon::You didn't think to get help?
+Eva::You were obviously breathing.
+Damon::That doesn’t answer the question...
+Eva::You only started to wake up after I returned from my search.
+Damon::$...How does that get in the way of finding help?
+Damon::$^Unless...she didn’t want to leave me here alone?
+Damon::$...I can’t figure her out at all.
+Eva::This floor didn't turn up anything useful, by the way.
+Eva::The rooms were just a bunch of storage closets. Completely dilapidated, filled with random stuff...
+Damon::^That was the case for every room?
+Eva::If you don't believe me, you can check for yourself.
+Damon::...
+Tutorial::^As my great grandmother's brother's friend's motivational calendar once said,
+Tutorial::"You can't progress if you don't have the will to move"!
+Tutorial::Please use the <gradient="HitText">[W][A][S][D]</gradient> keys to <gradient="HitText">walk</gradient>. Since you're in a hurry, hold down <gradient="HitText">[Shift]</gradient> to <gradient="HitText">sprint</gradient>.
+Tutorial::Last but not least....proceed with caution.
+Tutorial::You never know what could be hiding around the corner~

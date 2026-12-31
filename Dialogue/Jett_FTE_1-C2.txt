@@ -1,0 +1,10 @@
+Damon::^What about…some beef stroganoff?
+Jett::Yeowch! Beef stroganoff? More like beef strog-is-off!
+Damon::...You don’t like it?
+Jett::Nobody should! It’s a smorgasbord of bad ideas!
+Jett::They out here mixing mushrooms with...what, mustard? Sounds like crazy talk to me!
+Damon::$I think it sounds pretty good.
+Damon::^$...Either way, it looked like beef stroganoff was off the menu.
+>>> Tomatoes
+>>> Pasta
+>>> 

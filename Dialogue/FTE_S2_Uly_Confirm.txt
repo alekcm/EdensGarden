@@ -1,0 +1,12 @@
+Damon::^What do you mean by that?
+Ulysses::Ah...
+Ulysses::Well...he never picks his clothes off the floor...and he doesn’t even knock before entering the bathroom...
+Damon::^$...Oh.
+Damon::$I learned about Wolfgang’s surprising lack of upkeep.
+Damon::^Haha, really?
+Damon::I’d be complaining too if Kai did any of that.
+Ulysses::Eheh...
+Tutorial::^Would you like to give Ulysses a present?
+>>> Yes
+>>> No
+>>> 

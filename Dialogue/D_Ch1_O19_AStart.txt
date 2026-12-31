@@ -1,0 +1,25 @@
+Damon::$Let me do what I did last time...and look back over the tablet first.
+Damon::$”The victim is Wolfgang Akire, the Ultimate Lawyer.”
+Damon::$“He was discovered in the Boiler Room on the Underground Floor.”
+Damon::“He is kneeling in the water, and his upper body is slumped over the concrete platform.”
+Damon::$“Estimated time of death is approximately 9:35 a.m.”
+Damon::$It still pissed me off…seeing everything *except* the cause of death listed…
+Damon::$Especially when I knew the reason why...
+Damon::The cause of death... When we investigated the dummy's murder, the tablet explicitly said she died from blood loss...
+Damon::But this tablet...it doesn't list Wolfgang's cause of death anywhere.
+Tozu::Of course. Saying otherwise would make things too easy.
+Tozu::The tablet’s information has been divulged in such a way...
+Tozu::...that both the killer and the spotless have equal chance of success.
+Damon::$Tozu’s definitely compensating for the killer. Probably because they failed to hide their own tracks.
+Damon::$And withdrawing information…might be his way of balancing the odds.
+Damon::^Bullshit rules… Who’s to say they won’t be abused?
+Damon::^$Regardless, Wolfgang’s cause of death should be treated as the crux of this mystery.
+Damon::$If I can figure out how he died…then everything else *should* fall into place.
+Tutorial::“<gradient="HitText">Tozu Tablet #2</gradient>” has been added to the Truth Bullet section of your Tozu Trinket.
+Tutorial::Alas, poor Wolfgang... The guiding light of the Ultimate students, snuffed out in an instant...
+Tutorial::No use crying over it, though. There's a mystery to be solved!
+Tutorial::Like any true investigation, important evidence won't always be visible on first glance.
+Tutorial::Should you ever find yourself stuck, press <gradient="HitText">[F3]</gradient> to view the game's <gradient="HitText">controls</gradient>.
+Tutorial::By the way, any <gradient="HitText">Truth Bullets</gradient> you obtain will be logged by your <gradient="HitText">Tozu Trinket</gradient>, which can be accessed anytime by pressing <gradient="HitText">[F1]</gradient>.
+Tutorial::You know, in case you needed the reminder.
+Tutorial::That's all from me! Buh-bye!

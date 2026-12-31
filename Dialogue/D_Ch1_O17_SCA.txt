@@ -1,0 +1,16 @@
+Damon::^Alright… Let's search this place.
+Damon::^$Kai and I gave the closet a quick rundown.
+Damon::$Something as large as a generator would’ve stood out even in the dark, but... we couldn’t find anything of the sort.
+Kai::Man, unlucky... All that work for nothing...
+Kai::What’s the plan now? D-Do we just, like...go back outside?
+Damon::^...I want to see what Grace and Eva are doing next door.
+Kai::O-Okay...
+Damon::^$As Kai shuffled up behind me, I turned to grasp the handle of the door and—
+Tutorial::*Pat pat pat...*
+Damon::^…Huh?
+Damon::$Suddenly, frantic footsteps echoed from the hallway outside.
+Kai::Um…did someone just run past this room?
+Damon::It sounded a lot like it…
+Damon::^$Did another group make a discovery? Why run *past* us, though?
+Damon::$...
+Damon::$…This didn’t sit right with me. I need to see what’s going on.

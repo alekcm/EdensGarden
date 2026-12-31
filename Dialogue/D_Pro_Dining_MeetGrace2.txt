@@ -1,0 +1,48 @@
+Damon::Industry?
+Grace::What’s with the dumb face? You know who I am, right?
+Damon::Was I supposed to?
+Grace::Tsk! Uncultured swine.
+Grace::^My name’s Grace Madison, <gradient="HitText">Ultimate Golfer</gradient>. Don’t forget it, soybean.
+None::
+Damon::^The Ultimate Golfer...of course.
+Damon::Since the two of you were on that train, that means you’re Ultimates as well.
+Damon::What about you?
+Wolfgang::Hm?
+Damon::Can you tell me your Ultimate talent?
+Wolfgang::...
+Wolfgang::^I’m Wolfgang Akire, the <gradient="HitText">Ultimate Lawyer</gradient>. Here’s my card.
+None::
+Damon::$A lawyer? It’s way better than being a golfer, but...
+Damon::$For such a young looking guy, I didn’t expect him to have a talent like that.
+Damon::$His age must be part of what makes him an Ultimate...
+Wolfgang::You look confused.
+Damon::^...I’m not confused, I just—
+Wolfgang::I look too young. Is that what you think?
+Damon::...
+Wolfgang::I get it a lot. Even Ms. Madison said it.
+Grace::^Cause it’s true.
+Wolfgang::Well, don’t you think the same can be said for yourself?
+Wolfgang::I’m not wise in the way of sports, but I’ve always had the impression golf was an old man’s business.
+Wolfgang::Not that young women shouldn’t take the reins. The sport’s probably in need of a revival.
+Grace::Feh...
+Grace::It's a tough industry, but that's cause we gotta *fight* for recognition — not sit around for seven years and do eff all.
+Grace::Sounds like the average high schooler, now that I think about it... Hey, how old were you when you started college?
+Wolfgang::That’s personal information I don’t intend to disclose.
+Grace::Tch... You’re a piece of work, aren’t you?
+Damon::$What happened to talking about the train? These guys seriously have their priorities skewed.
+Eva::...
+Eva::So...<gradient="HitText">you have them too.</gradient>
+Damon::^Huh?
+Eva::We’re all wearing the same wrist-straps.
+Damon::...Really?
+Eva::You were busy talking, so I figured you wouldn’t notice unless I pointed it out.
+Damon::...
+Grace::^Wrist-strap, you say?
+Grace::Pft! These fuckers are more like mini shock collars!
+Wolfgang::Those aren’t mutually exclusive.
+Grace::I heard you the first time!
+Eva::So you tried taking it off, did you?
+Grace::Yep. Same with you?
+Damon::^Actually, it was me who tried taking it off. The stupid thing zapped me when I did.
+Wolfgang::^I suspected it wasn’t unique to Ms. Madison, though I hadn’t tried removing the strap myself.
+Eva::Equipping everyone with a strap that shocks them...what could justify doing something like that?

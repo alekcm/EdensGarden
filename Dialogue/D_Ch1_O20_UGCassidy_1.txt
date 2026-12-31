@@ -1,0 +1,35 @@
+Kai::^Man, unlucky. All that work for nothing.
+Kai::What’s the plan now? Do we just, like, go back outside?
+Damon::Let’s check out how the people next door are doing.
+Tutorial::*Pat pat pat...*
+Damon::…Huh?
+Damon::$Suddenly, I heard frantic footsteps echoing from the hallway outside.
+Cassidy::Weird… I don’t remember any footsteps.
+Eva::…I do.
+Cassidy::Meh?
+Damon::^Eva, did you really?
+Eva::I heard them while Grace and I were investigating the storage room next to yours.
+Eva::I just brushed it off as my imagination, though.
+Cassidy::Hmm…guess me and Jett must’ve been talking over them.
+Cassidy::Were those footsteps the reason you entered the boiler room, Damo?
+Damon::It’s Damon…and yeah.
+Damon::They came from the direction of that room, so I wanted to see what the person was running from.
+Cassidy::Phooey, really? I would have just chased after the footsteps!
+Cassidy::I mean, entering the boiler room after something like that? You weren’t scared a murderer was hiding inside?
+Damon::…What I actually discovered wasn’t much better.
+Cassidy::True…true…
+Cassidy::Then whose footsteps could those have been?
+Cassidy::I don’t know why anyone would wanna be running around those spooky hallways, let alone in the dark.
+Cassidy::Unless…ooh, maybe they were also looking for a backup generator?
+Damon::…I doubt it’s that innocent.
+Damon::Considering the place this person ran away from was the *crime scene*…
+Damon::…those footsteps were probably the <gradient="HitText">killer’s</gradient>.
+Cassidy::*Gasp* You mean, fresh off committing the murder!?
+Damon::Fresh off the murder, or a bit after. Depends what time we went downstairs...
+Damon::^$Either way...whether it was immediately after the murder or not...
+Damon::$...for a brief moment, the only thing separating us from Wolfgang’s killer were the storage room walls.
+Damon::$That’s creepy to think about...
+Tutorial::“<gradient="HitText">Footsteps</gradient>” has been added to the Truth Bullet section of your Tozu Trinket.
+Cassidy::Hmm... Thus, bit by bit, the mystery slowly unravels.
+Cassidy::No need to thank me! ‘Tis all in a day’s work.
+Damon::$…She didn’t even do anything.

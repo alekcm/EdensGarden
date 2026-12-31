@@ -1,0 +1,21 @@
+Damon::^And what would that be?
+Jean::I’m out of practice!
+Jean::I haven’t played a video game since…well, must’a been years ago!
+Damon::$That doesn’t surprise me.
+Jean::But I *have* played plenty of sailor games during voyages. So maybe those could help…
+Damon::^$"Sailor games...?"
+Damon::$Jean recounted stories of his crew hitting each other with spoons, throwing billiard balls at empty beer mugs...
+Damon::$Wait... Aren't these all just variations of popular party games?
+Jean::One of my favorites has to be ‘Round the Sandbar’.
+Jean::We go around with a fiddle in our hands, trying to make the others laugh with our song.
+Jean::Whoever laughs first ends up on the Sandbar, and they have to play the fiddle.
+Damon::^That doesn’t sound very competitive.
+Jean::Ay, it doesn’t have to be. It just has to help us pass the time.
+Jean::Isn’t that how all games turn out? Having a merry time with your chums?
+Damon::Not when Cassidy's involved, that’s for sure.
+Jean::She’ll come around. Maybe she can “play down” to us, haha!
+Damon::...
+Tutorial::^Would you like to give Jean a present?
+>>> Yes
+>>> No
+>>> 

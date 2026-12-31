@@ -1,0 +1,7 @@
+Kai::Eugh... What the heck does Tozu do all day...?
+Kai::He can't just be watching us 24/7...right?
+Damon::$...What Tozu does all day, huh?
+Damon::$I'll admit, it's an interesting question.
+>>> Talk to Kai
+>>> Walk away
+>>> 

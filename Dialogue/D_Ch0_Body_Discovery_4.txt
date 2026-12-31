@@ -1,0 +1,25 @@
+Jean::Aye. Wouldn’t have noticed if I hadn't taken a closer look.
+Jean::Gives the impression I was supposed to, don’t it?
+Jett::Hey, what’s on the tablet?
+Jean::Let me turn it on...
+Damon::$He pressed a button, then walked over and held the tablet out for us to see.
+Cassidy::Ooh! It’s loading something!
+Damon::$After a few seconds, the loading symbol vanished.
+Damon::$In its place...was a photo of the girl.
+Eloise::W...What is this?
+Damon::$However, the tablet hadn’t finished loading.
+Damon::$Just after that image...
+Damon::“The victim is Cara Koskinen, the Ultimate Teacher’s Aide.”
+Damon::“She was stabbed in the torso twenty-eight times.”
+Damon::“The victim also suffered chemical burns to the head. The most notable burns are to her eyes and scalp.”
+Damon::“Cause of death is blood loss. Time of death is unknown.”
+Ulysses::It reads like...a body report.
+Damon::$First, a dead body that’s revealed to be a dummy...
+Damon::$Now...a body report?
+Damon::$What the hell is going on!?
+Tutorial::*Bzzzz...*
+Tozu::Jeez. Took you long enough to find that tablet.
+Tozu::*Ahem*... Long, long ago, a heinous murder was committed...
+Tozu::...and the victim so happened to be an Ultimate, much like yourselves!
+Damon::$What?
+Tozu::Before you is a perfect reconstruction of the crime scene, as well as an effigy of the victim with the appropriate injuries.

@@ -1,0 +1,29 @@
+Damon::What the-?! Put me down!
+Jean::You’ll be fine. I reckon you got a few more minutes in you.
+Jean::Now, imagine the ocean waves directly below you, kissing the top of your scalp...
+Damon::H-How the hell is this supposed to build faith!? It sounds like you’re trying to drown these people!
+Jean::Ay, that’s the trick. We bring them down as close to the water as possible.
+Jean::A sailor knows their captain and crew would never feed ‘em to the fishes — not in a million years.
+Jean::Everyone in my crew has gotten their scalps wet many times over just to prove their loyalty. Including myself.
+Damon::Aaah... Aaah...!
+Jean::Hm?
+Damon::I’m getting...light-headed...
+Jean::Ah. Right.
+Damon::$In one swift motion, I was placed back on my feet.
+Jean::Hmm...
+Jean::Seems like you wouldn’t pass the test of faith. Sorry, lad.
+Damon::^I wasn’t even *asking* to be tested!
+Jean::Heh... Look, since I pulled a fast one on ya...I’m up for a little friendly fire.
+Damon::Are you asking me...to do to you what you just did to me?
+Jean::If you want. But there are millions of ways you could try and make things even between us.
+Jean::^Until next, aye? Haha!
+Damon::$The pirate was once again first to leave, laughing just as heartily as he did last time.
+Damon::$...
+Damon::$This guy...what the hell was his problem?
+Damon::$Picking me up and embarrassing me like that... Who does he think he is!?
+Damon::^Tsk...
+Damon::^$Realistically, I couldn’t just...do the same thing he did to me...
+Damon::$But, if I don’t retaliate...that asshole will get the last laugh.
+Damon::$Damnit...I can't let that happen!
+Tutorial::FTE complete!
+Tutorial::Page 3 of Jean’s Report Card has been updated.

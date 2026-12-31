@@ -1,0 +1,10 @@
+Jett::Hey! Shrimp!
+Damon::^Eh?
+Jett::I need your opinion on something.
+Jett::Race car bed, or arcade machine?
+Damon::...What are you talking about?
+Jett::I’m asking which is better.
+Damon::^$...Seriously?
+>>> Answer him
+>>> Walk away
+>>> 

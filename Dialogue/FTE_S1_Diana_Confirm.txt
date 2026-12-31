@@ -1,0 +1,13 @@
+Damon::^Sure, I guess.
+Diana::Really? That’s great!
+Damon::…
+Diana::Well, Damon? What do *you* wanna talk about?
+Damon::I don’t really care.
+Diana::Hm…if you’re up for anything, then...
+Damon::^$After a brief moment of contemplation, Diana settled on telling me the plot to a show she'd watched recently.
+Diana::…And that’s pretty much the gist of it! Hehe~
+Damon::$Was the life-sized dollhouse really necessary to the villain’s plan? This show sounds so extra...
+Tutorial::Would you like to give Diana a present?
+>>> Yes
+>>> No
+>>> 

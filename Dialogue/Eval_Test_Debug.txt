@@ -1,0 +1,3 @@
+Tozu::This is to test possibility of evaluation based on things happening.
+Tozu::It's entirely possible the player won't be able to save and load  here.
+Tozu::But this dialogue is to test the oppurtunity to that.

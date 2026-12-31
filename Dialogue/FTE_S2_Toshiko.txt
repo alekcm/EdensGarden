@@ -1,0 +1,7 @@
+Toshiko::…What a coincidence. You were just on my mind.
+Damon::^Really?
+Toshiko::Indeed. There is much we need to discuss.
+Damon::^$What should I do? Should I talk with this kid?
+>>> I guess
+>>> Nah
+>>> 

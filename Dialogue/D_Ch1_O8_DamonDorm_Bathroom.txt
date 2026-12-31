@@ -1,0 +1,3 @@
+Damon::$Was there something in the bathroom I could use?
+Damon::$I'll take another look at the bathroom cabinet...
+Damon::$...Nope. There’s only toilet rolls, deodorant, and spare dental care supplies.

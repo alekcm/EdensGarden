@@ -1,0 +1,6 @@
+Damon::^I get it. You’re saying your alias is…your *middle name*, correct?
+Mark::…Who makes something like that their middle name…?
+Damon::^$...Is that a “no”, then?
+>>> His stage name
+>>> His real first name
+>>> 

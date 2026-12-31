@@ -1,0 +1,18 @@
+Tozu::...Or you can call me “Tozu” for short.
+Damon::^H-Hey, what do you mean “killing game”!?
+Tozu::Did you really think the story would end once we reached the climax of the case?
+Tozu::Quite the contrary, this is only the beginning!
+Damon::Of what!?
+Tozu::^Isn't it obvious?
+Tozu::You, my dear subordinates...
+Tozu::...are going to <gradient="HitText">kill each other</gradient>.
+Kai::U-Uh...
+Kai::That’s, like...that’s not...
+Wenona::...That's not funny.
+Diana::But...you said we could go home if we solved the mystery...!
+Tozu::I gave you peasants an incentive. It’s not my fault you took it the wrong way.
+Jett::What are you talking about? You lied to us!
+Tozu::Lied? Oh no no, absolutely not!
+Tozu::I’m a fair man — a man *sworn* to the truth — and if I recall correctly...
+None::
+Tozu::I specifically said you could leave this room, *not* go home.

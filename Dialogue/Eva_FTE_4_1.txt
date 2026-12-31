@@ -1,0 +1,52 @@
+Damon::^Hey, Eva…
+Eva::What?
+Damon::There’s something which has been on my mind since our last conversation…
+Damon::…What the heck is Riemann’s hypothesis?
+Eva::Oh.
+Eva::It’s just some theory about the Riemann zeta function.
+Damon::And that is…?
+Eva::^...
+Eva::…<gradient="HitText">Pure mathematics</gradient>.
+Damon::^Pure mathematics?
+Eva::Abstract math. Math for the purposes of intellectual and philosophical fulfillment.
+Eva::It’s nothing like the stuff they test you on in mathlete competitions. It’s paradoxical.
+Damon::$...So is most math, if you ask me.
+Eva::The point of the Riemann zeta function is to help us understand the relationship between numbers.
+Eva::…I wrote a paper about how you can use tabletop gaming to understand it.
+Damon::How the hell did you come to that conclusion?
+Eva::…Do you want to know?
+Damon::I mean…it’s such an obscure thing to write about…
+Eva::…
+Eva::Okay. I’ll tell you what I wrote for that paper.
+Eva::^Mathematicians will do this thing where they take the number ‘1’ and add it by increasingly smaller versions of itself.
+Eva::So 1 + 1/2 + 1/3 + 1/4… The denominator can go all the way up to infinity, just like how you can count all the way up to infinity.
+Eva::No one’s done either, though.
+Damon::$I could gather as much.
+Eva::More importantly…the denominator can receive a status effect.
+Damon::^…Status effect?
+Eva::Pretend you’re playing a turn-based tabletop game, and these numbers are your characters.
+Eva::You have the “finite number” character — that’s the 1 — and the “fraction” characters.
+Eva::Fractions are special, because the numerator and denominator have separate health bars and abilities.
+Eva::This means enemies need to kill both in order to defeat the entire fraction.
+Eva::…It also means you can treat the numerators and denominators as their own characters.
+Damon::$What the heck is going on…?
+Eva::^Anyway, it’s the enemy’s turn, and they’ve just cast a spell which puts a floating “p” next to the denominators.
+Eva::1/2, 1/3, 1/4— and all the other millions of fractions — suddenly become 1/2<sup><size=55>p</size></sup>, 1/3<sup><size=55>p</size></sup>, 1/4<sup><size=55>p</size></sup>...et cetera.
+Eva::But, your opponent still has a bonus action.
+Eva::They roll to transform that “P” into an 8…and it’s a critical success.
+Eva::Now, those fractions have become  1/2<sup><size=55>8</size></sup>, 1/3<sup><size=55>8</size></sup>, 1/4<sup><size=55>8</size></sup>…
+Damon::^...So every denominator is to the power of eight?
+Eva::Exactly.
+Eva::For my turn, I decide to add all my characters together.
+Eva::If I plus 1 by an infinite number of fractions…what number would I end up with?
+Damon::Uh...
+Eva::The Riemann zeta function says that if P is turned into a number higher than 1, the solution will be a whole number.
+Eva::So, a number with no decimals.
+Eva::If P is turned into a number less than 1, the solution will be zero — an infinite amount of zeroes.
+Eva::Riemann’s hypothesis is about the location of those zeroes on a cryptograph.
+Damon::$Crypto-what...?
+Eva::...It’s notoriously difficult to confirm, though.
+Damon::...I can guess.
+Eva::...
+Eva::Well? You understand the Riemann zeta function now, don’t you?
+Damon::I mean…I can’t say I understand it fully…

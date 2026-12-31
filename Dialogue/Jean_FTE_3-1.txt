@@ -1,0 +1,8 @@
+Damon::^...Jean.
+Jean::Mm?
+Damon::I have a proposition.
+Damon::We should make...smoothies.
+Jean::Smoothies, huh...?
+Jean::Not what I expected to hear from you, but who am I to turn down a drink?
+Damon::...Yeah, so... let’s go to the kitchen.
+Damon::^$I hurried Jean along to the kitchen.

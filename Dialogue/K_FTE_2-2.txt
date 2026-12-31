@@ -1,0 +1,32 @@
+Damon::$Kai took me to the dining hall, clinging on to my arm the entire way.
+Kai::‘K... We’re here...
+Damon::$I shook Kai’s grip off me and walked over to the fridge.
+Damon::$Getting on my hands and knees, I began to feel around underneath.
+Tutorial::*Cling*!
+Damon::$My finger grazed the edge of something small and cold, causing it to rattle.
+Damon::^Bullseye.
+Damon::^$I shuffled forward until my face was practically pressed against the fridge...
+Damon::$...and plucked Kai’s ring up between two fingers.
+Damon::$Maintaining as steady a grip as possible, I pulled it out.
+Kai::Ah!
+Damon::$Kai immediately grabbed the ring from my hand.
+Kai::T-Thanks so much, man... Seriously, I mean it...!
+Damon::^For a guy with rings on every finger, you sure made a big deal out of losing just one of them.
+Kai::I-I don’t wear these ‘cause they look pretty. There’s actual meaning behind them!
+Damon::Such as?
+Kai::Well, for starters...the ring you just found... A friend gave me that one.
+Damon::...Oh.
+Kai::^Yeah...a girl from high school.
+Kai::We’d always hang out after class at a nearby cafe. That’s where my addiction to frappes started.
+Kai::Not because of the caffeine, though — I always have frappes without it.
+Damon::^I thought you liked coffee.
+Kai::Because of what’s on my report card? Meh...
+Kai::That’s just a popular misconception. Whoever wrote that thing probably sourced the info from some internet article.
+Kai::But, um...yeah. That’s why this ring is really important to me.
+Kai::My friend and I...we had something cool back then.
+Damon::...Hm.
+Damon::^$I was probably just hearing things, but...
+Damon::$The way Kai’s voice petered out at the end there...
+Damon::$It made him seem almost...melancholic.
+Tutorial::FTE complete!
+Tutorial::Page 3 of Kai's Report Card has been updated.

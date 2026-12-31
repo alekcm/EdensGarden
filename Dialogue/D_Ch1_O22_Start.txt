@@ -1,0 +1,13 @@
+Eva::...
+Eva::......
+Damon::$As soon as I entered the room, Eva walked over to me.
+Eva::Hello. I’ve just finished talking to everyone here.
+Damon::^Anything important?
+Eva::Nothing important. I don’t think Jett and Mark are taking this seriously.
+Eva::This might end like the mock trial where only a couple people know what they’re doing.
+Damon::^$Does she really think so...?
+Damon::$...
+Damon::$While that information definitely didn’t bode well for me, I couldn’t afford to be discouraged by it.
+Damon::$Not unless…I want to die in this game.
+Damon::^...I’ll see if I can make those two talk.
+Eva::...Good luck.

@@ -1,0 +1,56 @@
+Tutorial::*Ding dong, bing bong*
+Tozu::Good morning my amicable student friends! It is now 8 a.m.!
+Tozu::From the looks of things, it’s shaping up to be another beautiful morning.
+Tozu::I can feel it already... The sunlight kissing my neck…the sins trickling down my back…
+Tozu::It is as though the world is telling me, “have an awful day!”
+Tozu::Ah, enough with the dramatics. Have you gotten used to this little alarm every morning?
+Tozu::I hope so, because there's plenty more where that came from!
+Tutorial::*...Click!*
+Kai::Ngh… Can’t a guy like me get some beauty sleep…?
+Damon::$It’s morning already.
+Damon::$I had a decent sleep, all things considered…but it was still weird to wake up in someone else’s room.
+Damon::^…Well, this will be the last time I do.
+Damon::^$I jumped off the couch and went straight for the door.
+Damon::^I’m going back to my dorm. Bye.
+Kai::^Oh… Good morning to you too…
+Damon::$...
+Damon::^Ah…huh?
+Damon::^$Just as I was about to open the door, I noticed it.
+Damon::$Two envelopes had been slid underneath the gap at the bottom.
+Damon::$It looked like...our <gradient="HitText">names</gradient> were written on them.
+Kai::Hey, what are you doing?
+Damon::$I grabbed the envelope with my name on it and used my foot to slide the other one over to Kai.
+Kai::...Eh? An envelope? Is this something important?
+Damon::$…
+Damon::$When I opened the envelope, what I saw inside…
+Damon::$...
+Damon::$...Eh?
+Damon::$It’s a photo…of Wolfgang?
+Damon::$...
+Damon::$Judging by the woman's clothes, this was definitely taken during a wedding...
+Damon::$Uh...is Wolfgang married?
+Damon::$...What’s going on? Why was I delivered a wedding photo...?
+Kai::Pff, haha!
+Kai::Dude, you *seriously* gotta listen to this.
+Kai::“Foolish nerd, this spider never leaves her web…except to sell pastries.”
+Kai::Is this a joke or something? It’s giving shitty Christmas card energy. Like, the kind your distant aunt sends you.
+Damon::^What are you talking about?
+Kai::It’s on the back of this photo, see?
+Damon::Wait a minute, is that Cassidy!?
+Kai::Um, yeah. It was in my envelope.
+Kai::It looks like it’s from a stream, doesn’t it? Maybe Cassidy is trying to pull a prank on me.
+Kai::I dunno where she could’ve gotten this photo, though…
+Kai::…Hey, what about you? Does your letter have anything?
+Damon::…
+Damon::^$Turning my back to Kai, I pulled the photo out of the envelope and flipped it over.
+Damon::$Sure enough, there was a message.
+Damon::$"Like father, like son, beneath a sheep’s skin hides a wolfish mind…”
+Damon::$...Huh?
+Damon::$Was this…a verse from a poem or something?
+Damon::$...
+Damon::$I flipped the photo back over and eyed the details more closely, now realising a date had been printed at the very bottom.
+Damon::$“04/17/2001”...
+Damon::$This...must be the date the photo was taken.
+Damon::$Wait...”2001”...?
+Damon::$Doesn’t that...contradict Wolfgang’s student profile?
+Grace::Speaking of gremlins…

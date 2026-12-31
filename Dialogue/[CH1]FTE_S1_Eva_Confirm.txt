@@ -1,0 +1,10 @@
+Damon::^Why not just go to your room?
+Eva::Anyone can enter my room.
+Eva::No one wants to come down to a gross, spooky place like this, though.
+Eva::Well...except for you.
+Damon::...Hm.
+Eva::...
+Tutorial::^It's getting kind of awkward... Do you want to give Eva a present?
+>>> Sure...
+>>> Nah
+>>> 

@@ -1,0 +1,9 @@
+Damon::^Are you saying…your first name is actually…*Mayhem*? Mayhem Berskii?
+Mark::…What?
+Damon::What?
+Mark::Ngh...
+Mark::Whatever... Just say what you really mean...
+Damon::^$…Does he think I’m trying to make a joke?
+>>> His stage name
+>>> His middle name
+>>> 

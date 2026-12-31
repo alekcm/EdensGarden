@@ -1,0 +1,7 @@
+Damon::$The tournament began at <gradient="HitText">9 a.m</gradient>, while the murder happened at <gradient="HitText">9:35 a.m</gradient>.
+Damon::$That’s within the same hour.
+Damon::$Hm... Taking another look at this whiteboard...
+Damon::$...Yeah. I can see why the killer chose to attack so soon.
+Damon::$Eight potential witnesses all situated in one place, too preoccupied with video games...
+Damon::$...to notice the world around them.
+Damon::$There couldn’t be a more perfect time to strike.

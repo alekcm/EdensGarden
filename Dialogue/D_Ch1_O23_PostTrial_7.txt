@@ -1,0 +1,25 @@
+Wenona::How so?
+Eva::Because...of the perk.
+Damon::$Huh?
+Eva::Tozu told me...that if I didn’t use the perk to murder someone as soon as possible...
+Eva::...I was going to <gradient="HitText">die</gradient>.
+Eloise::W...What?
+Ingrid::I-Is this true, Tozu?
+Tozu::Guilty as charged!
+Kai::No way!!
+Eva::Tozu never told me the number of days I had left...just that I needed to kill soon.
+Eva::If I didn’t kill soon...I'd die...
+Eva::I...I had to do something!
+Eva::You can’t blame me for that! If you were in my shoes, you would’ve all done the same!
+Desmond::It’s your own fault... You were only in that situation because you took the perk...
+Eva::Tozu targeted me with the math puzzle. He offered me the perk when I was at my lowest point.
+Eva::If you guys were approached the way I was, and offered a chance to go home, you would’ve taken the perk, too!
+Eva::You’re just a bunch of hypocrites! You just wanna make me look like the villain so you feel less bad about killing me!
+Damon::$Killing her?
+Damon::$That’s right...how could I forget...
+Damon::$If the blackened is uncovered...
+Grace::Ngh! Enough already!
+Grace::I’m sick of talking to this scumbag. Get on with the fucking execution, will you!?
+Tozu::*Sigh*...
+Tozu::Alright, alright... This soap opera is entertaining, but I realize it's time to change the channel.
+Eva::Ah...huh...?

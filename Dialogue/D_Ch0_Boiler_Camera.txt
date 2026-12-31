@@ -1,0 +1,11 @@
+Damon::Eh?
+Damon::$Staring at me from the corner of the room was an expensive looking security camera.
+Damon::$Had this been recently installed? It seemed better suited for a vault than a crappy boiler room.
+Eva::You notice that camera, too?
+Damon::^Yeah, it’s really out of place.
+Eva::Do you think someone is watching us through it?
+Damon::It doesn’t look like it’s turned on, so I doubt it.
+Eva::I see... Perhaps that's for the best.
+Damon::What do you mean?
+Eva::If someone is watching us, it’s possible they are the same person who put these wrist straps on us.
+Damon::^$She...makes a decent point.

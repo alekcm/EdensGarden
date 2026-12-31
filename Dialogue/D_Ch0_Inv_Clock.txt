@@ -1,0 +1,1 @@
+Damon::$There's a clock above the door. Doesn't seem like it works.

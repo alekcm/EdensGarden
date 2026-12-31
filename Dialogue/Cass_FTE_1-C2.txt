@@ -1,0 +1,14 @@
+Cassidy::One… Two… Three!
+Damon::$We whipped our hands out from behind our backs.
+Damon::^Eight.
+Cassidy::Four!
+Damon::^$…
+Damon::$My hand displayed three fingers.
+Damon::$Across from me, Cassidy’s displayed one.
+Cassidy::Heh! You used three fingers!
+Cassidy::Woohoo! I win!
+Damon::^…Let’s do another round.
+Cassidy::^Kehehe, okay.
+>>> Seven
+>>> Nine
+>>> 

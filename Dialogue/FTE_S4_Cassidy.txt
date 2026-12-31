@@ -1,0 +1,13 @@
+Cassidy::You can't come in! We've started setting up the tournament.
+Cassidy::Only hosts and volunteer helpers are allowed entry.
+Damon::^...What the hell are you doing?
+Cassidy::What do you think? I'm on security duty.
+Damon::You're just standing out here instead of helping?
+Cassidy::I'm obviously not gonna be here the entire time.
+Cassidy::Jett and I will rotate. He's the security guard on odd hours, and I'm the security guard on even.
+Damon::$That's still a good chunk of the day.
+Damon::What if I'm hungry? Will you still not let me in?
+Cassidy::Nope. But we'll get you your food if you ask.
+Damon::...I'll pass.
+Cassidy::^Hehe. Have a good rest of your day, then!
+Damon::$...

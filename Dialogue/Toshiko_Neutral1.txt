@@ -1,0 +1,3 @@
+Toshiko::...This, indeed, is an item you are presenting to me.
+Toshiko::Be honest, Mochi...do you need help deciding on a present next time?
+Tutorial::Toshiko was apathetic towards your present.

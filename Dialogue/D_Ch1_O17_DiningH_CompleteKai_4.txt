@@ -1,0 +1,25 @@
+Damon::$Hovering there, casting a very faint glow…
+Damon::^The hologram from the trinket!
+Damon::^$Immediately, the rest of us activated our own trinkets.
+Damon::$With all eight trinkets activated, we could finally see each other in the dark.
+Cassidy::Great idea, Jean!
+Jett::Right on! You’re a lifesaver!
+Jean::Heh... A captain needs to keep a steady mind during inclement weather.
+Kai::I-It’s great we have a light source and all, but…why hasn’t the power returned yet?
+Kai::You'd think the goat guy would’ve done something by now…
+Damon::^…
+Damon::You know what…let me check something.
+Kai::Huh?
+Damon::^$I ran over to the corner of the room and knelt beside the vent.
+Damon::$Bringing my ear to the grates, I listened for a certain noise.
+Damon::^…
+Damon::The humming…it’s stopped.
+Damon::Eva, quick. Come here and take a listen!
+Eva::^I’m here.
+Cassidy::Hmmm? Why do ya need Eva?
+Damon::^Do you remember when I said I woke up on an underground floor?
+Kai::Um, dining hall people! You were in this building before, tell us what’s going on!
+Cassidy::Yeah, why didn’t you mention this other girl!?
+Damon::The hell? I never even saw her!
+Cassidy::Huh? You were there too, bargain bin?
+Damon::$Don’t even...

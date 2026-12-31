@@ -1,0 +1,6 @@
+Kai::Heh... Cassidy and Jett are pretty weird, but I can't turn down a game tournament...
+Damon::$Seems like Kai is excited about the upcoming tournament.
+Damon::$Should I bother engaging with him?
+>>> Sure...
+>>> No
+>>> 

@@ -1,0 +1,28 @@
+Tutorial::*...Click!*
+Damon::$Eh?
+Tozu::Oh my, would you look at the time!
+Tozu::I dare say we ought to get this trial started soon...
+Tozu::How does...<gradient="HitText">twenty minutes</gradient> from now sound?
+Tozu::Great? Great!
+Tozu::Please continue to investigate until then. See you later!
+Tozu::*...Click!*
+Damon::$...
+Damon::$...What?
+Damon::$There’s only...twenty minutes until the trial...?
+Eva::...Damon.
+Damon::^Ah!
+Damon::$Jeez, how does she keep scaring me!?
+Eva::The investigation’s almost over. We need to find the other three and hear their testimonies.
+Damon::...The “other three”?
+Eva::Toshiko, Ingrid, and Diana!
+Damon::A-Alright, calm down... Desmond said they were in the courtyard, right?
+Eva::And Diana’s in the laundry room.
+Damon::Then...let’s talk to Diana first, since the laundry room is in this same building.
+Damon::In the meantime...don’t panic, okay?
+Eva::...I’m not panicking.
+Damon::$As she said that, she motioned for me to follow her over to the door.
+Damon::^$...
+Damon::$Eva might deny it, but the anxiety which had been bubbling up inside her was clearly starting to boil over.
+Damon::$Although, with how fast my own heart was beating...I guess she's not alone.
+Damon::$...
+None::

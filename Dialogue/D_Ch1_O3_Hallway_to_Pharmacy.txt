@@ -1,0 +1,40 @@
+Damon::$At the end of the hallway loomed a mysterious iron door.
+Damon::$In a way, its appearance was almost comical.
+Damon::$Everything about it, from the scale to the color, had as much subtlety as a supervillain’s lair in a kid’s show.
+Damon::$Of course…whatever lurked behind this door probably wasn’t something to laugh at.
+Jean::Everyone here? Alright.
+Damon::$He wrapped both hands tightly around the handle...
+Damon::$...and heaved open the door with a grunt.
+Damon::$Immediately, the rest of us crowded around to get a glimpse inside.
+Damon::^...Eh?
+Damon::Is this...a <gradient="HitText">pharmacy</gradient>?
+Grace::^Oi, it *is* a pharmacy!
+Jett::Meh? Doesn’t first aid defeat the point of a “killing” game?
+Eva::...That’s assuming people will use this pharmacy for good.
+Jett::Y-You mean...?
+Ingrid::Mhm, it’s no wonder Jean was so secretive. Who knows what kind of dangerous drugs are lurkin’ inside?
+Kai::T-Then we should stay clear of this place, right?
+Jean::...Not exactly.
+Kai::Ah...?
+Jean::It’s like what Wolfgang said earlier. All we’re doing is investigating our surroundings.
+Jean::If everyone’s on the same page with this pharmacy, it’ll be easier to notice if something goes missing.
+Ulysses::So what you’re saying is...if we know the dangers, we’ll also know the precautions to take?
+Jean::It’s either that or be vulnerable.
+Jean::This door doesn’t come with a lock, and the shutter’s probably being operated by Tozu and his lady friend.
+Diana::Do you really think one of us would steal something dangerous from the pharmacy?
+Jean::I’d hope not, but…better to be safe than sorry.
+Diana::...
+Jean::In any case, let’s ignore this “secret” nonsense and focus on exploring the pharmacy.
+Jean::How about we return here in an hour, ay? We can share our findings then.
+Desmond::Yup…sounds good.
+Desmond::Remember guys, make sure to stay on alert for anything dangerous.
+Grace::If I catch one of you trying to pocket something suspicious, you’re dead!
+Wolfgang::Word choice, Ms. Madison...
+Damon::$With cautious yet determined expressions, the students entered the newly opened pharmacy.
+Damon::$…
+Damon::$Giving everyone unrestricted access to medication sounded like a disaster in the making…
+Damon::$…but having already evoked the group’s ire after speaking my mind before, I wasn’t about to make the same mistake twice.
+Damon::$I’ll just stay quiet…let them do their thing…
+Damon::$After all, the less people are looking for that “<gradient="HitText">very interesting secret</gradient>“…
+Damon::$…the better my chances are of finding it.
+Damon::$“The difference between life or death”, huh…

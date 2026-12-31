@@ -1,0 +1,18 @@
+Damon::$...
+Damon::^...Yeah. I sometimes get motion sickness on buses.
+Damon::Only when I’m reading, though.
+Ulysses::Yes...what you’re describing is common.
+Ulysses::When a person is inside a moving vehicle, their senses can’t decide if they are moving or stationary...
+Ulysses::...so if they try to focus on something, like text on a screen or hologram...
+Ulysses::...it exacerbates the contradiction happening inside their brain...and they become nauseous.
+Ulysses::It’s generally advised to avoid focusing on things which are *inside* the vehicle.
+Damon::Mhm.
+Ulysses::^...Unfortunately, that’s not an option for me.
+Ulysses::I have to read on my commute to work. Otherwise, I’ll fall asleep.
+Damon::$His commute better be by bus.
+Damon::$I found myself having a conversation with Ulysses about motion sickness.
+Damon::$That was surprisingly...not boring.
+Tutorial::Would you like to give Ulysses a gift?
+>>> Yes
+>>> No
+>>> 

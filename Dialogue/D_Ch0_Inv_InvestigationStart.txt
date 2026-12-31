@@ -1,0 +1,11 @@
+Damon::$Before I do anything else…I should go back over that tablet.
+Damon::“The victim is Cara Koskinen, the Ultimate Teacher’s Aide.”
+Damon::“She was stabbed in the torso twenty-eight times."
+Damon::“The victim also suffered chemical burns to the head. The most notable burns are to her eyes and scalp.”
+Damon::“Cause of death is blood loss. Time of death is unknown.”
+Damon::$...There’s a lot going on here.
+Damon::$Chemical burns…in addition to *twenty-eight* stab wounds?
+Damon::$Jesus… I don’t want to believe anything the speaker guy says, but if this murder really is based on true events…
+Damon::$Damn, the killer is totally sick in the head.
+Tutorial::"<gradient="HitText">Tablet</gradient>" has been added to the Truth Bullet section of your trinket.
+None::

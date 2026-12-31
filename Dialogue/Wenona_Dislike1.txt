@@ -1,0 +1,3 @@
+Wenona::You consider this cheap junk a “present”?
+Wenona::Tsk. It’s an insult, more than anything.
+Tutorial::Wenona disliked your present.

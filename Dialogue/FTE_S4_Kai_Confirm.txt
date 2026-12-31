@@ -1,0 +1,7 @@
+Damon::$I briefly entertained Kai's question about Tozu, taking care not to mention anything about dart-throwing.
+Kai::Yeah... I guess that makes sense...
+Damon::$...
+Tutorial::Would you like to give Kai a present?
+>>> Yes
+>>> No
+>>> 

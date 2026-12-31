@@ -1,0 +1,7 @@
+Damon::$It’s a bucket. Pretty typical thing to find inside a janitor's closet.
+Damon::$But, why is it randomly lying here?
+Damon::$…
+Damon::$There’s nothing inside it. Except…
+Damon::$...what is this smell?
+Damon::$It smelt like…bleach?
+Tutorial::"<gradient="HitText">Bucket</gradient>" has been added to the Truth Bullet section of your trinket.

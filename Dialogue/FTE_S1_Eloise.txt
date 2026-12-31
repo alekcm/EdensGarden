@@ -1,0 +1,12 @@
+Eloise::Oh, Damon…!
+Eloise::I didn’t, uh, expect to see you…
+Eloise::…Do you want something?
+Damon::^No, not really.
+Eloise::Ah.
+Eloise::Then, um…why are you here?
+Damon::Well…
+Damon::^$My extreme boredom aside…
+Damon::$...Should I *actually* spend time with Eloise?
+>>> Yes
+>>> No
+>>> 

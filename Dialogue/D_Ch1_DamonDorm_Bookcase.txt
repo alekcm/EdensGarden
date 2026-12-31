@@ -1,0 +1,4 @@
+Damon::^...Eh?
+Damon::^$These books...weren’t books at all.
+Damon::$They were <gradient="HitText">props made to resemble them</gradient>.
+Damon::$What a waste of a good bookshelf... I get that physical books are expensive, but...

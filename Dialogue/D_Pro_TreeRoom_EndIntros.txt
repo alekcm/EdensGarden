@@ -1,0 +1,5 @@
+Toshiko::Well done. We’ve exchanged formalities with everyone here.
+Toshiko::We should meet up with the others and formulate a plan of action.
+Toshiko::On our honor as Ultimates, we will not be confined any longer!
+Damon::$What a dramatic kid...
+Damon::$The others should be gathered by the <gradient="HitText">courtyard outside</gradient>. That’s where I should head next.

@@ -1,0 +1,52 @@
+Wenona::You know, I’m actually the youngest person to ever appear on the cover of “Rich People’s Digest”.
+Wenona::They gave me a five-hour interview. They didn’t even give the CEO of StellaDolla that kind of treatment.
+Wenona::Of course, he’s nothing but a caffeine peddler. My company actually contributes something to society.
+Damon::$...
+Damon::$I still don’t get it.
+Damon::$She’s the CEO of a company which owns 90% of the country’s farmland...
+Damon::$...and yet, I’ve never heard her name until now.
+Wenona::...
+Wenona::What do you usually have for breakfast?
+Damon::^...That’s a random question.
+Wenona::You don’t know?
+Damon::...Of course I do.
+Damon::It’s wheat flakes.
+Wenona::Wheat flakes, huh?
+Wenona::Not my personal go-to, but it’s a popular cereal.
+Wenona::I would know—the wheat used to make it is produced by my company’s farms.
+Damon::Eh?
+Wenona::What do you usually have for lunch?
+Damon::Hold on—
+Wenona::What? You don’t know your favorite lunch, either?
+Damon::No, I just—
+Wenona::It’s fine. Not everyone has a personality.
+Damon::...
+Damon::...Maple roasted squash.
+Wenona::That’s what you normally have for lunch?
+Damon::Yes.
+Damon::...Are you going to say your company is the main producer of squash, too?
+Wenona::You took the words right out of my mouth.
+Damon::Seriously?
+Wenona::^Almost every piece of food you’ve eaten in the last four years was produced by my company.
+Wenona::In other words, you can thank me for the food on your plate.
+Damon::$I definitely don’t remember that being mentioned on the packaging...
+Damon::^If what you’re telling me is true, how come I don’t know your company’s name?
+Damon::By all intents and purposes, it should be public knowledge.
+Wenona::^It *is* public knowledge. We just don't draw unnecessary attention to it.
+Wenona::Consumers resent business' who are too "in-their-face".
+Wenona::A successful business will quietly integrate itself into people's lives, and become an unseen part of their daily cycle.
+Wenona::Take yourself, as an example.
+Wenona::Even though you didnt know it, you've been supporting my company for years.
+Damon::$...
+Wenona::Besides, there’s enough pride to be felt in simply knowing my hard work is feeding the nation.
+Damon::$...She says that like she didn’t just gloat over a stupid digest.
+Wenona::...Unfortunately, some people choose to villainize my business anyway.
+Wenona::They say we “profitize food”, which makes us “just as mercantilist as coastal nations”.
+Wenona::Hmph. I didn’t know feeding the country through sustainable farming was such a cynical act.
+Damon::$...
+Damon::$That addition at the end was...extremely random.
+Damon::$What the heck did I say to spur it on?
+Damon::$Did she feel like she had a point to prove...?
+Damon::$…
+Tutorial::FTE complete!
+Tutorial::Page 3 of Wenona’s Report Card has been updated.

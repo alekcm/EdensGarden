@@ -1,0 +1,15 @@
+Damon::^Only the bits and pieces I retained before coming here... Why?
+Jean::You see...I believe I recognize one of these paintings.
+Damon::...Really?
+Damon::$^The pirate nodded his head and stepped aside, allowing me to see behind him.
+Jean::This painting here. I saw the original on my travels once.
+Damon::$He definitely could have said that without the dramatics.
+Damon::^I take it the original didn’t have a creepy mask?
+Jean::Aye, that it didn’t.
+Jean::I’m not entirely sure why this place is decorated with old paintings, nor why the paintings have been given strange masks...
+Jean::...but if you ask me, I reckon it’s an attempt to make us feel uneasy.
+Damon::^$That is not the groundbreaking realization he thinks it is.
+Tutorial::Would you like to give a present to Jean?
+>>> Yes
+>>> No
+>>> 

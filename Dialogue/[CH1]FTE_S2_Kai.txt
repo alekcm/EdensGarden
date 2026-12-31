@@ -1,0 +1,14 @@
+Kai::...
+Damon::$Kai was standing in the corner, his eyes glued to several framed photo mounted on the wall.
+Kai::Does that say..."picture stock"?
+Kai::Did they seriously pull these from a stock image site and forget to remove the watermark?
+Damon::$...The photos in his room have watermarks? That's kind of funny.
+Kai::...
+Kai::...Ehhh?
+Damon::^Huh?
+Kai::W-Why are you here? Is it night-time already?
+Damon::^$Crap... Why *am* I here?
+Damon::$I decided this morning that I was done "bunking" with this guy. So...why the hell am I here!?
+>>> Make up an excuse
+>>> Walk away
+>>> 

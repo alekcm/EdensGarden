@@ -1,0 +1,3 @@
+Damon::$Tall laboratory cabinets lined the walls of the room.
+Damon::$Behind the glass, I could see dozens of potted plants.
+Damon::$...Those plants aren't real, are they?

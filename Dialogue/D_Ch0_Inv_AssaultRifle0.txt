@@ -1,0 +1,18 @@
+Damon::$The initial sight of the doll shocked me so much, I completely overlooked this <gradient="HitText">rifle</gradient>.
+Damon::$Inspecting it now…I realized something.
+Damon::$If the victim was stabbed, why was a rifle near her body?
+Jean::That rifle… Could ya step back a bit? I’m curious about something.
+Damon::^…What? No, I’m—
+Damon::$Before I could finish my sentence, Jean walked over to where I was and picked up the gun.
+Damon::Hey, you’re messing with the crime scene!
+Damon::$^Ignoring me, he released the magazine of the gun with surprising ease.
+Damon::^Eh?
+Damon::$From the top of the magazine…protruded a loaded bullet.
+Jean::Huh, that’s interesting. This rifle hasn’t even been used.
+Jean::Definitely a dangerous thing to have around. I’ll put it down and guard it so nobody gets any smart ideas.
+Damon::^$…Better than him holding it.
+Damon::$Damn, a loaded gun…
+Damon::$What was going on in the killer’s head? Why bring a gun to the crime scene and not even use it?
+Damon::$Unless, that gun…was purely for intimidation?
+Damon::$It’s not very logical, but it'd be a twisted game to play with the victim…
+Tutorial::"<gradient="HitText">Assault Rifle</gradient>" has been added to the Truth Bullet section of your trinket.

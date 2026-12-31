@@ -1,0 +1,13 @@
+Damon::^The killing game is bothering me, obviously.
+Ingrid::Mmm…it sure is a mood killer, the whole thing…
+Ingrid::It’s makin’ me feel like a fresh ol’ worm caught in a midsummer night flood…
+Damon::…Which means?
+Ingrid::Y’know, startled.
+Ingrid::I’m havin’ some trouble gettin’ used to this new place of ours.
+Damon::$Can't imagine why.
+Ingrid::I try not to wear it, though. A lady like me has gotta be strong for the youngins.
+Damon::If you say so.
+Tutorial::^Would you like to give Ingrid a present?
+>>> Yes
+>>> No
+>>> 

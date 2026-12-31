@@ -1,0 +1,20 @@
+Tozu::I assure you, it’d be unwise to further test her sharpshooting ability.
+Wolfgang::…Regardless, I finally have an answer to your previous question.
+Tozu::Meh?
+Wolfgang::You asked me if I knew anything about my friends besides their names and talents.
+Wolfgang::Truthfully, I don’t...but I’ll continue to trust them as if I do...because <gradient="HitText">they're Ultimates</gradient>.
+Damon::$Huh?
+Wolfgang::They are charged with the betterment of society. They’ve proven themselves to be above simple acts of self-interest...
+Wolfgang::We will not succumb! Even if you trap us, fire guns at us, and force us to endure farcical courtroom procedures!
+Grace::H-He’s right!
+Damon::$Grace was trying to compose herself, still clearly shocked by her run-in with death.
+Grace::No matter how weird these guys are, they’re talented. Do you really think an Ultimate would fall for this bullshit?
+Diana::T-That’s right! My friends and I have too much to live for and too much to achieve.
+Diana::We won’t throw all that away for your killing game!
+Desmond::We’re all going to escape...we have to!
+Damon::$One by one, the students raised their voices in solidarity with Wolfgang.
+Damon::$All of them were so confident in what they were saying, so willing to blindly put their faith in each other...
+Damon::$...And for some reason, it made me sick.
+Toshiko::Never underestimate the strength of human connection. I am quite familiar with this idea.
+Jean::What kind of captain would I be if I can’t even handle a small crew of fifteen?
+Damon::$What is this horrible feeling of...contempt?

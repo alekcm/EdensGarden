@@ -1,0 +1,8 @@
+Damon::$Wenona was perusing the pantry, a scowl etched on her face.
+Wenona::Tsk... This new batch is just as terrible as the first.
+Wenona::These fruits have clearly been sourced overseas.
+Damon::$...
+Damon::$Speaking of food, I’m kind of hungry...
+>>> Grab a snack
+>>> Walk away
+>>> 

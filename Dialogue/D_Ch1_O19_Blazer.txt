@@ -1,0 +1,58 @@
+Damon::$Wolfgang’s suit was completely crumpled—a far cry from his once clean appearance.
+Damon::$Water had seeped into the pants, completely ruining the fabric...
+Damon::^...Eh?
+Damon::^$As I leaned in close...I spotted a folded piece of paper sticking out from his back pocket.
+Damon::$Though it was soaked, it wasn’t completely destroyed.
+Damon::^I really don’t want to touch him...but...
+Damon::^$With my thumb and index finger, I snatched the paper out of his pocket, taking care not to brush my hand against his body.
+Damon::$I gingerly folded open the paper, aware that some of the wetter spots could fall part immediately...
+Damon::$...and found a message written inside.
+Eva::...
+Eva::...That’s some very ugly handwriting.
+Eva::Do you recognize it?
+Damon::^A lot of the text is unreadable... Whoever wrote this probably used a low-quality pen.
+Damon::Although...
+Damon::^$At the bottom of the page, fragments of a message were still visible.
+Damon::^“secret...8:15 a.m....boiler room...close the door”...
+Damon::Doesn’t this...read a lot like a command?
+Eva::Hmm... It seems like someone wanted to arrange a private meeting with him here.
+Damon::...Could that “someone” be the culprit?
+Eva::8:15 a.m...that’s a long time before the time of death, though.
+Damon::Maybe there was a struggle…or maybe Wolfgang arrived late…
+Damon::…either way, this message is definitely a valuable clue. It’s our only insight into Wolfgang’s movements before his death.
+Eva::Well…now I really want to know where everyone was at that time.
+Damon::...I woke up at 8:30 a.m. this morning, so I was asleep when this meeting was scheduled to happen.
+Eva::Hm…it’s only fourty-five minutes before the tournament …
+Eva::Cassidy, Jett, Mark and I would have already been in the dining hall...
+Damon::Right, setting up equipment.
+Damon::As for the other students…directly asking them where they were at 8:15 a.m might be risky.
+Eva::Because they would wonder where we got the time from?
+Damon::…Exactly. And I'd prefer to keep this note between the two of us.
+Damon::^$At least, for now...
+Tutorial::“<gradient="HitText">Suspicious Note</gradient>” has been added to the Truth Bullet section of your Tozu Trinket.
+Damon::^Anyway, this thing about a “secret’... What do you think that means?
+Eva::Well, I’m not really sure. It could be referring to anything.
+Damon::Anything, huh…?
+Eva::You know what it means?
+Damon::...
+Damon::…I have an idea.
+Damon::The author of this letter...might be talking about Wolfgang’s blackmail.
+Eva::Huh?
+Damon::If they claimed to have it, they could have baited him here without much issue.
+Damon::After all, Wolfgang asked us to meet with the person whose blackmail we had.
+Eva::A derelict boiler room is a pretty ominous place to meet someone, though…
+Eva::It would have been Wolfgang’s first time here, too…assuming he didn’t explore this floor beforehand.
+Eva::Either he didn’t see the super obvious danger in meeting here alone...
+Eva::...or he did realize, and just didn’t care.
+Damon::Right. Does that change anything about what I said?
+Eva::^Well, duh.
+Eva::If Wolfgang knew the warning signs, his reason for coming might have less to do with integrity...
+Eva::...and more to do with <gradient="HitText">desperation</gradient>.
+Damon::^Desperation?
+Eva::To know the details of his blackmail.
+Damon::...It would stand to reason.
+Eva::^Ugh… If only Wolfgang had hidden this note somewhere safe instead of bringing it here.
+Eva::It would have been valuable evidence...
+Damon::^I doubt he could’ve envisioned something like this happening.
+Damon::He was never really on his guard during this killing game...except around you and me, I guess.
+Eva::^...

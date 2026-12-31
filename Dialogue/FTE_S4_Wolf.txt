@@ -1,0 +1,10 @@
+Wolfgang::Hello, Damon.
+Wolfgang::...No Eva, I see?
+Damon::^I'm not glued to her hip.
+Wolfgang::Hm. Of course.
+Damon::$...Was that sarcasm?
+Damon::^$...
+Damon::$This guy...is it worth continuing a conversation with him?
+>>> I guess
+>>> Walk away
+>>> 

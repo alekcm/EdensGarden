@@ -1,0 +1,17 @@
+Jett::Rehehe... Alright...
+Jett::$Saying that, Jett gave me a thumbs up.
+Jett::Let's do it — thumb war, me and you!
+Damon::^A thumb war? Seriously?
+Jett::Heh... You scared?
+Damon::...Obviously, I'm not scared.
+Jett::Then whaddaya waiting for?
+Damon::...
+Damon::^$I begrudingly played a game of thumb war with Jett.
+Jett::Uh... I won.
+Damon::^You don't look very happy.
+Jett::...Whatever...
+Damon::$...
+Tutorial::^Anticlimax aside...would you like to give Jett a gift?
+>>> Yes
+>>> Nah
+>>> 

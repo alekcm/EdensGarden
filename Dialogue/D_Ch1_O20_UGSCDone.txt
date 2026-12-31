@@ -1,0 +1,8 @@
+Eva::^Hmm... We've looked through all the closets now.
+Eva::...Did you find everything you needed?
+Damon::^Yeah, I did.
+Damon::^$The rolling pin, and that stack of extension cords...there's no doubting their relevance to this case.
+Damon::$At least, based on what I've investigated so far...
+Damon::$...
+Damon::^...Eva, let's go upstairs and collect some more testimonies.
+Eva::^Bweh... Finally.

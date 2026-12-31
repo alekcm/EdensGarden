@@ -1,0 +1,13 @@
+Damon::$If I spend a little time with him, he might feel less inclined to make the others suspicious of me.
+Damon::^There’s nothing I want to talk about… I just felt like coming here.
+Wolfgang::Hm… In that case…
+Wolfgang::Let’s discuss…Ms. Madison.
+Damon::Eh? Why her?
+Wolfgang::I would like to know your thoughts on her.
+Damon::…Alright…
+Damon::^$Wolfgang…‘treated’ me to an in-depth discussion about the golfer woman.
+Damon::$Whew… He had a lot to say, that’s for sure.
+Tutorial::Would you like to give Wolfgang a present?
+>>> Yes
+>>> Not really
+>>> 

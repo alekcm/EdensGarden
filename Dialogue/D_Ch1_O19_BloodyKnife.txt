@@ -1,0 +1,8 @@
+Damon::$A knife...?
+Damon::$Why was a knife floating in the water...?
+Damon::$...
+Damon::$On the blade and in the surrounding water...I could make something out.
+Damon::$...The unmistakable color of blood.
+Damon::$There’s no doubt about it. This knife must have something to do with the murder.
+Damon::$Why the knife was here and not actually *on* the platform...I had no idea.
+Tutorial::“<gradient="HitText">Knife</gradient>” has been added to the Truth Bullet section of your Tozu Trinket.

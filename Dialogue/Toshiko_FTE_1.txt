@@ -1,0 +1,41 @@
+Toshiko::...
+Damon::$The girl stood there in silence, looking me up and down like she was judging an art display.
+Damon::$...A mediocre one, too, considering the look on her face.
+Toshiko::...
+Toshiko::Mochi...would you consider yourself a high-brow man?
+Damon::^Uh...I’d say so.
+Toshiko::I see, I see…
+Toshiko::In that case…you should be quite familiar with the art of turtle sledding, yes?
+Damon::Turtle sledding...?
+Toshiko::You know, the act in which humans ride on the backs of turtles like a sled, down a chilly, snowswept mountain?
+Damon::…That’s not real.
+Toshiko::Of course it is! Are you not a follower of the tradition?
+Damon::It sounds like animal cruelty.
+Toshiko::Ah, worry not.
+Toshiko::The turtles gave their consent. They’re in on it, too.
+Damon::How can a *turtle* give consent?
+Toshiko::How else? Through a legal contract, of course.
+Damon::$…She can’t actually be serious.
+Toshiko::^...
+Toshiko::Eh…hehehe…
+Toshiko::Poor witless Mochi… Ensnared so easily by words of whimsy…
+Toshiko::Ehehehe!
+Damon::^W-What are you laughing at?
+Toshiko::Come now, is it not obvious?
+Toshiko::Of course there’s no such thing as turtle sledding! It is merely a bedtime story my mother used to tell me!
+Damon::…Eh? A *bedtime story*?
+Toshiko::^Hehe… When I first heard it, I was much like you.
+Toshiko::Quick to accuse my mother of falsehoods, and *terribly* sure of my conviction…
+Toshiko::To which, of course, my mother had only one response.
+Toshiko::She whisked me out of bed and took me to the mountains...
+Toshiko::...where we participated in a turtle sledding competition of our own!
+Damon::^…Didn’t you just say turtle sledding wasn’t real?
+Toshiko::The version described in my mother’s story, yes.
+Toshiko::*Real-life* turtle sledding, however, is as real as you and I.
+Toshiko::Though it does bear one notable difference from its fictive counterpart.
+Toshiko::^Can you figure out what that is? I doubt you can.
+Damon::$Sigh… Guess I’ll humor her…
+Damon::$The difference between fictional turtle sledding and real life turtle sledding is probably…
+>>> The Consent Laws
+>>> The Location
+>>> The Sleds

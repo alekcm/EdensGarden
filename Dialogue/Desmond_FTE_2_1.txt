@@ -1,0 +1,49 @@
+Desmond::…
+Damon::$Compared to the other people we were stuck with, this guy was so…normal.
+Damon::$If we had met under better circumstances, I might’ve even tolerated him as an acquaintance.
+Desmond::…
+Desmond::Are you up for going on a run around the courtyard?
+Damon::^What?
+Desmond::A 10 minute run can do wonders for clearing your head.
+Desmond::Sounds pretty good right now, yeah?
+Damon::I’ll pass.
+Desmond::Five minutes?
+Damon::I said I’ll pass.
+Desmond::Haha, sorry.
+Desmond::I just assumed…well, you know…
+Damon::Assumed what?
+Desmond::…that, uh…you were more fit than that.
+Damon::…What are you implying? That I can’t handle a five minute run?
+Desmond::Go ahead and prove me wrong, dude.
+Damon::Tch…!
+Damon::^$I made Desmond stand and watch while I ran a few laps around the courtyard.
+Desmond::Woah! Are you okay!?
+Damon::^*Puff*… Yes…
+Damon::I just…need…a break...
+Desmond::It hasn’t even been a minute, though…
+Damon::You act like…I do this regularly…
+Desmond::You’re the one who volunteered...
+Damon::$Like you didn’t coax me into it!
+Desmond::^A-Anyway, your face is really red.
+Desmond::You should really cool down… Do you want to take off your suit?
+Damon::^Now you’re asking me to strip, too…?
+Desmond::J-Just say “no” if you don’t want to!
+Damon::$I should’ve done that a lot earlier…
+Desmond::^H-Hang on…I have an idea.
+Desmond::Lemme grab something cold from the kitchen. Stay right there!
+Damon::$With those words, Desmond booked it out of the courtyard.
+Damon::$After a few minutes, he returned with a bottled drink in his hand.
+Desmond::Okay, I got this lemonade—
+Damon::$Before he could finish his sentence, I swiped the bottle from his hand and downed half of it.
+Desmond::Woah!
+Damon::^*Ahem*…
+Damon::Alright, I feel better now.
+Desmond::That’s great…
+Damon::Tsk… I don’t understand why this cardio crap matters so much to you as a marksman.
+Desmond::Haha… I just have a certain level of expectations I gotta meet as an Ultimate, you know?
+Damon::Does a marksman need to be athletic?
+Desmond::^Hmm... It’s less about being athletic, and more about being *disciplined*.
+Desmond::I know the sport may come across as a bunch of people just standing there and shooting at a wooden target…
+Desmond::…but making the perfect shot requires skill *and* resolve.
+Desmond::The more I commit myself to these exercises, the better I become at resisting distractions and maintaining my focus...
+Desmond::…and that’s exactly the mindset I want to be in during a game.

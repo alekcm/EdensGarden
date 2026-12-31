@@ -1,0 +1,20 @@
+Damon::^You didn’t use *actual* turtles, right?
+Toshiko::Indeed. We used a *turtle shaped* sled, not a *sled shaped* turtle.
+Damon::…Guess that addresses the legal issues.
+Toshiko::Hehehe…
+Toshiko::Really Mochi, you are awfully unenlightened. Did your mother never tell you stories before bed?
+Damon::Bedtime stories weren’t my thing.
+Toshiko::Oh my! Not even Precipitation Beige and the Nine Gnomes?
+Damon::No…?
+Toshiko::What a shame… Your childhood sounds absolutely miserable!
+Damon::$It wasn’t that bad...
+Toshiko::^*Sigh*… It seems we have experienced quite polarizing upbringings.
+Toshiko::You had the isolated love of a distant mother, while I dabbled in the realm of fantasy…
+Toshiko::I can only empathize with your heart. It must be bleeding!
+Damon::^It’s perfectly fine, thanks.
+Damon::^$The heck was up with this kid? Did she get a kick out of tripping me up?
+Damon::$Nothing about her tactics were even clever. They were just confusing.
+Damon::$Then again, with the way she carries herself…should I have expected anything else?
+Damon::$Jeez...so weird…
+Tutorial::FTE complete!
+Tutorial::Page 2 of Toshiko’s Report Card has been updated.

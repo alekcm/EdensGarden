@@ -1,0 +1,18 @@
+Eva::The map says this is Storage Closet B.
+Damon::^Right… The closet Cassidy and Jett explored.
+Eva::…
+Eva::…Do you see that?
+Damon::See what?
+Eva::The box in the corner over there. Look.
+Damon::^$Confused, I turned to where she was pointing…
+Damon::$…Eh? This is…!
+Eva::I think I know what it is…
+Damon::^A generator, right? The one you were referring to during the blackout?
+Eva::Yeah. Exactly.
+Eva::Since I’ve explored these rooms before, I knew one of them had a backup generator.
+Damon::If this closet has the backup generator, wouldn’t that mean the ones who restored the power...?
+Eva::Well...if Cassidy and Jett were the only people who entered this room...
+Eva::...then they’re the people who brought the power back.
+Damon::$Damn... I’m surprised those two actually knew how to navigate a generator.
+Tutorial::^“<gradient="HitText">Storage Closets</gradient>” has been updated in the Truth Bullet section of your Tozu Trinket.
+Damon::^$That seems to be all there is to this closet...

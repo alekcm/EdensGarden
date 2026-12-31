@@ -1,0 +1,18 @@
+Damon::^It's a shutter door.
+Grace::^Oi, so it is!
+Grace::Is it possible there's an exit behind this? Let's check.
+Wolfgang::I wouldn't get too excited... It doesn't seem like we can even open this shutter door.
+Wolfgang::Look, there's no handle.
+Toshiko::Mhm... My peers and I attempted to open these doors earlier...
+Toshiko::Tried as we might, we encountered the same obstacle. No handle...
+Damon::^Maybe the door is automated.
+Grace::^Well...why don’t we make a dent in it?
+Grace::You all know what battering rams are, right? We could replicate one.
+Grace::If we group together and slam against the door, one of the hinges might give in.
+Eva::If you want to break an arm, go ahead.
+Grace::Tsk... It was just an idea.
+Wolfgang::With enough force, there’s a chance these shutter doors could be torn down.
+Wolfgang::Although...these wrist watches might zap us.
+Damon::^We won't know unless we test it out... What if we used an object as a battering ram instead?
+Wolfgang::How about we discuss it with everyone later? We should organize ourselves first.
+Damon::...Sure.

@@ -1,0 +1,51 @@
+Damon::$...
+Damon::^How about...we debate the trustworthiness of the other students?
+Desmond::Huh...? What do you mean?
+Damon::Isn’t it self-explanatory?
+Damon::You and I argue whether or not the others are trustworthy.
+Desmond::Uh...I don’t know, dude.
+Desmond::I’m not really comfortable with that.
+Damon::Why?
+Desmond::W-What do you mean, why? I can’t just say my...
+Desmond::I mean, I can’t just throw doubt at people for no reason.
+Damon::...I think being in a killing game is a good enough reason.
+Desmond::...
+Desmond::...L-Look, let’s forget this whole debate thing and...talk about something else.
+Damon::That being?
+Desmond::^...
+Desmond::Well...lately, I’ve been thinking about getting into journaling.
+Damon::^Journaling?
+Desmond::Just my general thoughts, you know?
+Desmond::The desk in my dorm room has a bunch of sticky notes, so I’m considering just writing on those.
+Desmond::...If I were to start journaling on a regular basis, how much time do you think I should dedicate to it?
+Damon::Uh…how much do *you* think you should dedicate?
+Desmond::Maybe… a few hours?
+Damon::For journaling?
+Desmond::Is that too short?
+Damon::What? No. That’s way too long.
+Damon::I was expecting you to say half an hour, at most.
+Desmond::Right. That makes sense.
+Desmond::Phew... I was worried journaling would eat into my exercise time.
+Damon::How much time do you spend exercising?
+Desmond::In this courtyard....probably four hours?
+Damon::All in one go!?
+Desmond::Back home, it’s normally five, but I’m cutting myself a tiny bit of slack here.
+Desmond::Besides, this has more or less been my routine since I was seventeen, so it’s nothing I’m not used to.
+Damon::$He was seventeen and exercising for five hours straight...?
+Damon::What about school, then?
+Damon::If you went to school for, say, six hours...and trained for another five hours…
+Desmond::One hour of free time sounds good to me.
+Damon::$Only one hour of free time...?
+Damon::$Does that include the time he spends on mundane stuff, like getting changed, or eating food...?
+Damon::...I barely allow myself free time as is, and even I think that’s insane.
+Desmond::It’s not as bad as it sounds! Really.
+Desmond::This is just how I work, you know? I hate being bored.
+Damon::...Then being in this place must feel like a death trap.
+Desmond::Haha, you can say that again.
+Damon::^$...
+Damon::$He may laugh about it, but...
+Damon::$...a suffocating place like this killing game must be ten times more unbearable for an active guy like him.
+Damon::$And yet, that cool demeanor of his never falters — even when talking about his situation.
+Damon::$Is this what he means when he talks about discipline...?
+Tutorial::FTE complete!
+Tutorial::Page 4 of Desmond’s Report Card has been updated.

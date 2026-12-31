@@ -1,0 +1,8 @@
+Damon::^Are you talking about the painting with the owl mask?
+Ulysses::That painting...is of a woman.
+Ulysses::I can tell you about the artist behind it, though...if you'd like.
+Damon::I'll pass.
+Damon::^$If it's not the owl painting he's talking about, then it must be...
+>>> The Rabbit Painting
+>>> The Cow Painting
+>>> 

@@ -1,0 +1,34 @@
+Damon::Ngh!
+Eva::Sorry, I should have warned you. If you try taking it off, it shocks you.
+Damon::Thanks...for the heads up.
+Damon::$Shit... What’s going on here?
+Damon::$Why am I wearing this weird shock collar thing? Who put this on me!?
+Eva::You can touch the screen, though.
+Damon::Eh?
+Eva::See, like this.
+Damon::$She tapped the face of the device. It slowly lit up and displayed a holographic image.
+Damon::Oh...so like a watch.
+Eva::Mhm, it’s just projecting a blank screen for some reason.
+Eva::Either way...it seems we’re stuck with this device for the time being.
+Damon::...
+Eva::While you’re standing there, the least you can do is give me your name.
+Eva::We didn’t have much of a meeting on the train, anyway.
+Damon::...Damon Maitsu, Ultimate Debater. I’m a student at Eden’s Garden Academy.
+Eva::...Hm. How interesting.
+Damon::What is?
+Eva::Thank you for telling me more than I asked for.
+Damon::...
+Eva::^As for myself...you may call me Eva Tsunaka.
+Eva::It’s nice to meet you.
+Damon::^...I’m sure it is.
+Damon::$^The pain from the shock was finally subsiding...it’s as good a time as any to get a better grasp of this room.
+Damon::$Maybe there’s something in here that can explain the flooding... Or even better, that annoying mechanical noise.
+Tutorial::Welcome to Project: Eden's Garden!
+Tutorial::A lot has happened already, and I'm sure you're eager to investigate...
+Tutorial::...but there are some things you should get acquainted with, first.
+Tutorial::To access the <gradient="HitText">Trinket</gradient> — or as Damon so colloquially put it, the "watch" — simply press the <gradient="HitText">[F1]</gradient> key.
+Tutorial::To <gradient="HitText">view past dialog</gradient>, press the <gradient="HitText">[F2]</gradient> key.
+Tutorial::And to access <gradient="HitText">Observation Mode</gradient>, press the <gradient="HitText">[Enter]</gradient> key. Press the [Enter] key again to exit this mode.
+Tutorial::Oh...and use the <gradient="HitText">[W][A][S][D]</gradient> keys to <gradient="HitText">pan around the room</gradient>.
+Tutorial::If you ever need to revisit this information, check out the <gradient="HitText">Control Panel</gradient>! It's just one <gradient="HitText">[F3]</gradient> key away~
+Tutorial::That's all for now. Go forth and explore!

@@ -1,0 +1,6 @@
+Diana::Hi Damon! How are you holding up?
+Diana::Wait, don’t tell me…You actually want to talk?
+Damon::$...What should I do? Am I bored enough that I should talk to Diana?
+>>> Chat
+>>> Walk away
+>>> 

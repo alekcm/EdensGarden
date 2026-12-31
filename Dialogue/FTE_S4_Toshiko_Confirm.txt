@@ -1,0 +1,19 @@
+Damon::^Sure.
+Toshiko::Well then…
+Toshiko::…In another life, if you had the opportunity...do you think you would be a gardener instead?
+Damon::...And you’re asking this, why?
+Toshiko::I was simply inspired by the flora surrounding us.
+Damon::These flowers are clearly fake, though.
+Toshiko::...Oh.
+Toshiko::Erm, even so...are they not a sublime replication?
+Toshiko::Look at this flower here. Do you know its name?
+Damon::Is it...a lily?
+Toshiko::Hmph. A lily, he says... How uneducated can one be?
+Damon::...Uneducated?
+Toshiko::^Well...worry not. Just this once, I shall bless you with my knowledge.
+Damon::$Toshiko told me the names of the various flowers in the courtyard.
+Toshiko::…Anyway, my question from earlier still applies, Mochi.
+Tutorial::Would you like to give Toshiko a present?
+>>> Yes
+>>> No
+>>> 

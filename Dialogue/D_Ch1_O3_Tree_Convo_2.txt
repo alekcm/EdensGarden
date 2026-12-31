@@ -1,0 +1,18 @@
+Eloise::Rules for…a k-killing game?
+Tozu::Of course! We are civilized folk, are we not?
+Desmond::“Civilized folk” don’t kidnap people and force them to kill each other.
+Tozu::Ah, that’s not true at all.
+Tozu::You’re probably too young to know, but there was a funny little experiment involving twenty four students and a prison...
+Ulysses::...Even so, those fake guards didn’t kill people.
+Tozu::Shush shush shush! We’re not having this debate again.
+Mark::What was that yesterday about logic jumping ship...
+Tozu::Now for the second, more exciting news.
+Tozu::You see... A <gradient="HitText">very interesting secret</gradient> is lurking beyond this door.
+Tozu::A secret which could spell the difference between <gradient="HitText">life and death</gradient>!
+Damon::$Huh...?
+Ingrid::The difference between "life and death"...? What do you mean by that...?
+Tozu::Nope! Not telling.
+Tozu::If you're curious to know more about this secret, you'll have to find it yourself.
+Tozu::By the way, the sooner you find it, the better. I’m itching for some exciting developments.
+Tozu::Slow burn works better as a form of medieval torture than a writing style, if you ask me.
+Ulysses::A-As someone who studies deranged people for a living…you’ve outdone many of them...

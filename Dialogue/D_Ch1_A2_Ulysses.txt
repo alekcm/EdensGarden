@@ -1,0 +1,18 @@
+Damon::$Ulysses was hunched over his notebook, scribbling furiously.
+Ulysses::Hm… Acetaminophen… Ibuprofen… Diphenhydramine…
+Diana::Most of the medicine here seems to be for minor stuff like coughs and allergies.
+Diana::And others look like they’d do more harm than good…
+Diana::I hope no one gets badly injured. There’s nothing here we could use to help them.
+Damon::^Are you guys cataloging all the medicine?
+Ulysses::Trying to, at least.
+Ulysses::*Yawn*... There might be too many to take note of, even for me…
+Diana::^You look super tired... Hey, do you want me to take over?
+Ulysses::It’s fine. I shouldn’t be much longer. I'm familiar with a lot of this medication.
+Damon::^You are?
+Ulysses::Mhm.
+Ulysses::My parents…before they knew what to supplement me, they used to rotate between these.
+Ulysses::Whether or not the medication would actually work…was anyone’s guess.
+Damon::They made you take a bunch of random medicine? That sounds pretty irresponsible.
+Ulysses::To tell you the truth, I think they just wanted to stop thinking about it as soon as possible.
+Ulysses::Either way, at least the knowledge is useful to us now. If only for this niche, hyperspecific purpose...
+Damon::…

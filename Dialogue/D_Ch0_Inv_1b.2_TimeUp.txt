@@ -1,0 +1,10 @@
+Tutorial::*Ding dong, bing bong*
+Tozu::Alright everyone, that’s time!
+Tozu::Look at you all, you investigated the crime scene so well. It’s enough to bring a tear to my eye...
+Tozu::...Jokes aside, please meet by the elevator for the <gradient="HitText">Class Trial</gradient>. You should find it somewhere around the <gradient="HitText">Tree of Ignorance</gradient>.
+Tozu::Don’t make me wait too long. I might start getting zap-happy.
+Tozu::See you soon!
+Tutorial::*...Click!*
+Damon::$Class...Trial? What the hell does that mean?
+Wolfgang::Sounds like that’s the end of our investigation...
+Wolfgang::Um... If we’re done with this closet, we should go outside and talk to the others.

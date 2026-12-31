@@ -1,0 +1,15 @@
+Damon::^So, what’s your dorm room like?
+Eva::Bleh...
+Eva::The bed is okay, but the rest of the room is just mean.
+Damon::“Mean”?
+Eva::I’ve got an opisometer, but I don’t have a map, and I have an ellipsograph, but I don’t have anything to draw a circle on...
+Eva::I have a bunch of mathematical instruments, but none of the things they’re meant to be used for.
+Eva::That room is definitely making fun of me.
+Damon::^$...Making fun of her by giving her useless math supplies?
+Damon::$It sounds more like whoever decorated her dorm simply chose random things which reminded them of her talent.
+Damon::$That seems to be how they decorated mine, at least.
+Damon::$Apart from its superficial collection of math supplies and “kind of comfy” dark purple carpet, I ultimately learnt very little about Eva’s dorm.
+Tutorial::Would you like to give Eva a present?
+>>> Yes
+>>> No
+>>> 

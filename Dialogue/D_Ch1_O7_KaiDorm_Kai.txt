@@ -1,0 +1,10 @@
+Damon::$In the corner of the room, Kai was sorting through his wardrobe.
+Kai::Phew, I stink. To the shower I go.
+Damon::$Hold on...now that he mentions it...
+Damon::^Eh?
+Damon::No way, you put the bathroom on your side!
+Kai::H-Huh?
+Kai::...Oh. Chill out. You can still use it.
+Kai::Just, like, wait your turn.
+Damon::^$Cradling a bundle of clothes in his arm, Kai shut the wardrobe door and made a beeline for the bathroom.
+Damon::$Whatever... I'm too tired to shower.

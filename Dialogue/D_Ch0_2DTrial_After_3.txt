@@ -1,0 +1,20 @@
+Wolfgang::...
+Tozu::Oh, and one more thing.
+Tozu::That trial you just did? That *was* your preparation for the killing game.
+Desmond::H-How? All you did was make us play detective!
+Tozu::And for good reason!
+Tozu::If one of you is killed...
+Tozu::The remaining students will participate in the <gradient="HitText">True Class Trial</gradient>.
+Tozu::Your objective here is simple: <gradient="HitText">uncover the culprit</gradient>, if you can.
+Tozu::Using evidence you’ve gathered during the investigation, you will argue who *you* believe committed the murder.
+Tozu::The result will be decided by popular vote, and if you choose the right person...
+Tozu::<gradient="HitText">They alone will be executed</gradient> and the killing game will continue!
+Tozu::However, if you choose the wrong person...
+Tozu::The guilty party will be set free and <gradient="HitText">the rest of you will be executed</gradient> instead!
+Tozu::Those are the rules of the game. Everyone understand?
+Eloise::A-All of us will be executed!? That’s not fair!
+Tozu::Really? I think it’s one of our most beautiful rules.
+Tozu::Everyone has an incentive to participate in the game, innocent or otherwise.
+Ulysses::T-That’s insane... You’re treating us like pigs to slaughter!
+Tozu::Nonsense! All of you have the chance to survive this game! Do you think the common butcher is so merciful?
+Tozu::By the way, if no guilty party ever escapes, the killing game will end when there are only two students left.

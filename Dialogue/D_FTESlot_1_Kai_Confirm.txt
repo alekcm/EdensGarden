@@ -1,0 +1,10 @@
+Damon::$Either way…If I don’t help him now, he’ll probably bother me again some other time.
+Damon::^I can take a look...but only a quick one.
+Kai::Damn, really? Okay...
+Kai::Um…let’s find somewhere to sit.
+Damon::^$Kai and I studied the letter together.
+Damon::$There weren’t many observations I could make about such an abstract message, but Kai seemed to be satisfied.
+Tutorial::Would you like to give Kai a present?
+>>> Yes
+>>> No
+>>> 

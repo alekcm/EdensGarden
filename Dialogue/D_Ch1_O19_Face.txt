@@ -1,0 +1,29 @@
+Damon::$There didn’t seem to be any strange markings on Wolfgang’s face.
+Damon::$However, along the back of his neck…
+Damon::$…was a massive bruise.
+Eva::That looks like a really bad injury…almost his entire neck is discolored...
+Damon::^R-Right. How did he get this on the back of his neck?
+Eva::Hmm... Nothing around us seems to have left it...
+Eva::This might sound morbid, but what if it’s a sign of his body decomposing?
+Damon::Can a body really decompose this fast?
+Eva::It could...or it could not.
+Eva::It probably depends on the environment.
+Damon::As in, the temperature?
+Eva::Correct.
+Eva::Cold places are generally better at preserving things than warm, humid areas like this boiler room.
+Eva::Kind of like...dairy products. That’s a good comparison.
+Damon::$A tone deaf one, but sure...
+Eva::Wolfgang didn’t have this bruise yesterday, at the very least.
+Eva::If he did...it would have been super noticeable.
+Damon::Yeah, true.
+Damon::^$Turning my attention back to Wolfgang...I caught something else on his body.
+Damon::$Near the mark on his neck, but not directly overlapping it…
+Damon::^A red dot…?
+Eva::...Is that a beauty mark?
+Damon::Hm. Doesn’t look like it.
+Damon::The skin around the dot seems to be inflamed... It reminds me of a popped pimple.
+Damon::The sort of wound you could easily inflict on yourself...
+Eva::Then you don’t think this is related to the murder?
+Damon::It might not be, but…
+Damon::Judging by the lack of scabbing, this was inflicted pretty recently. So we may as well keep it in mind.
+Tutorial::^“<gradient="HitText">Wolfgang’s Neck</gradient>” has been added to the Truth Bullet section of your Tozu Trinket.

@@ -1,0 +1,6 @@
+Damon::$Eloise and I stood in silence, neither of us knowing what to say.
+Damon::$Maybe...I should've just taken a nap.
+Tutorial::Would you like to give Eloise a present?
+>>> Yes
+>>> No
+>>> 

@@ -1,0 +1,71 @@
+Diana::Oops... I’m really sorry for hurting your feelings...
+Diana::I'll give your content a try. Who knows, I might really like it!
+Kai::Meh... If you didn’t like me from the start, you’re never gonna like me...
+Damon::^Hey, you two.
+Kai::...Heh?
+Kai::Oh crap! New guy! Over here!
+Damon::What?
+Kai::You boarded the train before things went all crazy, right?
+Kai::Haha, check it out! Me and the new guy, together again!
+Damon::Stop acting like we’re friends. I don’t even know you.
+Kai::...
+Kai::Haha... That’s a joke, right?
+Damon::What is?
+Kai::Y-You know, that thing you just said...
+Kai::...Maybe you’ve heard my name before. Does Kai Monteago ring a bell?
+Damon::...
+Kai::Come on, Kai Monteago?
+Kai::Something of an artist, something of an entrepreneur...
+Kai::He’s an <gradient="HitText">influencer</gradient>. A really big influencer!
+Damon::Nope. Doesn’t ring a bell.
+Kai::^...Ouch, right in the ego.
+Kai::I thought I’d already lost all faith in humanity before coming to this dump, but...
+Kai::...*Sniff*.
+None::
+Grace::You don’t recognize the dumbass? Must be nice.
+Damon::^You do...?
+Grace::Guy’s the cancer of the internet. You disagree with him on one thing, and he’ll sic his army of underage followers on you.
+Grace::Pft! He’s a dictator with a trendy fit.
+Kai::^“Dictator”? Sheesh! You naysayer types are always so overdramatic.
+Kai::Don’t listen to her, new guy. This chick’s just recycling other people’s propaganda.
+Grace::You’re one to talk! Check yourself in the mirror before crying propaganda!
+Kai::Eh?
+Grace::Yuh-huh, I see you’re no stranger to photo editing.
+Grace::I’m kinda impressed. No one would ever guess you had the face of a horse.
+Kai::...
+Damon::$...And the tears returned as quickly as they vanished.
+Damon::$I’m not sure what I expected an influencer to be like in person, but...this was definitely not it.
+Diana::H-Hey, leave Kai alone!
+Diana::He may not be the nicest person in the room, but can’t you see you’re hurting his feelings?
+Kai::...
+Damon::^He can get over it.
+Damon::Anyway, what about you?
+Diana::Hm?
+Damon::Can you give me your name and talent?
+Diana::Oh, sure!
+Diana::^I’m Diana Venicia, your local <gradient="HitText">cosmetologist</gradient>. If you're ever in need of a makeover, I'll work my magic — just ask!
+None::
+Damon::^...
+Damon::Is...that it? You're just a makeup artist?
+Toshiko::Not just a makeup artist, *the* makeup artist.
+Damon::What?
+Toshiko::^Diana is the biggest beautician in Hollywood!
+Toshiko::She’s relatively new to the public sphere, but word of her talent has been dominating social media...
+Toshiko::...enough to peak the interest of the entertainment elite.
+Toshiko::Hohoho, now every A-list celebrity is scrambling to hire her!
+Wolfgang::I see this is not your first time talking about her.
+Toshiko::...I am simply quoting my friends. They are all on Diana’s waiting list.
+Wolfgang::I’m sure.
+Kai::W-Why’s it a shock that this guy doesn't recognize her? What about me?
+Eva::Why do you care what he thinks? Isn’t the demographic for people like you largely teenage girls?
+Kai::My stuff is for everyone. I’m inclusive like that!
+Wolfgang::Okay, that’s it. Let’s break this up.
+Wolfgang::Diana...could you and Kai go to the courtyard outside? We’re trying to get everyone to gather there.
+Diana::Alright! See you later!
+Kai::But...none of those guys like me either...
+Damon::$...
+Damon::$A makeup artist and an influencer...
+Damon::$Were this any other academy, I wouldn’t bat an eye.
+Damon::$The Ultimate Talent Program is a shell of itself. It’ll hand out Ultimate titles to anyone who asks.
+Damon::$But Eden’s Garden Academy...said it was above that. It said it prioritized academic talent.
+Damon::$And now...it thinks I’m on par with those two!?

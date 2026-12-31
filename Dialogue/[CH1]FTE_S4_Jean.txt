@@ -1,0 +1,5 @@
+Jean::...Say, do you know anything about classical art?
+Damon::$...Classical art? Since when does a guy like him care about that?
+>>> Answer him
+>>> Walk away
+>>> 

@@ -1,0 +1,7 @@
+Wolfgang::Ah... Funny seeing you here, Damon.
+Wolfgang::Is there something you’d like to tell me?
+Damon::^Hmph…
+Damon::^$This guy was already annoying me…but…
+>>> Chat with him
+>>> Leave
+>>> 

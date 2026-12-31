@@ -1,0 +1,9 @@
+Eva::...
+Damon::^Are there really no better places to spend your time?
+Eva::It's not so bad down here.
+Eva::When I'm bored, I just count the number of water stains on the wall.
+Damon::$...
+Tutorial::^Would you like to give Eva a present?
+>>> Might as well
+>>> No
+>>> 

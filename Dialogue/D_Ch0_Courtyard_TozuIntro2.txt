@@ -1,0 +1,64 @@
+Ingrid::Hehe, but let's not get off topic. What's your talent, Eva?
+Eva::...
+Damon::^Now that she’s mentioned it, I’m pretty sure you never told me your talent.
+Damon::What's up with that? I told you mine, it's only fair you tell me yours.
+Eva::^...
+Eva::...
+Eva::<gradient="HitText">...Ultimate Liar.</gradient>
+None::
+Damon::$Ultimate...Liar?
+Kai::Haha! That’s so funny!
+Kai::So, like, what's your actual talent?
+Eva::That's it.
+Kai::...
+Kai::...Wha?
+Jean::Didn’t know lying was something you could be the best at! Ya learn something new everyday!
+Desmond::You actually believe her? How is someone supposed to make a career out of lying?
+Wenona::Easy — get a job in marketing.
+Eva::It’s just what I am.
+Toshiko::Is...that supposed to be your explanation?
+Kai::B-But that's...
+Kai::I mean...if you're the best at lying, how are we supposed to believe anything you say?
+Damon::$As he sputtered those last few words, we all turned to Eva expectantly.
+Damon::$That was when...*it* happened.
+Tutorial::*Ding dong, bing bong*
+Tozu::Testing. Testing. One two three...
+Tozu::Can everyone hear me?
+Tozu::Yes? Great!
+Tozu::*Ahem*.
+Tozu::Good morning my amicable student friends!
+Tozu::First off, allow me to apologize. I realize the ride here was a bumpy one, especially for Ultimates such as yourselves...
+Tozu::...but expect things to be different within these halls!
+Tozu::Yes, it is my pleasure and privilege to welcome you all to <gradient="HitText">Eden’s Garden Academy</gradient>.
+Tozu::May this be the beginning of a wondrous journey!
+Cassidy::Did he just say...we’re at Eden’s Garden Academy?
+Damon::^...We can’t be.
+Jett::No kidding, this place looks nothing like a school!
+Wenona::^Stop talking so loud, I want to hear this.
+Tozu::I’m sure you’re on the edge of your seats waiting for a proper orientation,
+Tozu::but there’s one more thing to do before we can meet face to face!
+Tozu::It won’t take very long. All I ask is that you enter the building across from me.
+Tozu::From there, we can begin preparations for a formal introduction.
+Tozu::Until then, farewell!
+Tutorial::*...Click!*
+Ulysses::That was certainly...interesting.
+Cassidy::Couldn’t agree more. Wack.
+Wenona::...Do you think he’s the person that brought us here?
+Jett::Yo, what if he set up the sleeping gas on the train?
+Ingrid::In that travel bag? How do you reckon he snuck it on?
+Diana::Sorry to interrupt, but we’re not going to skip that part he said about the building, are we?
+Mark::He wants us to go inside...
+Diana::What do you think? Should we?
+Kai::Hell no! I’m not waltzing right in there just for me to die...or something!
+Eloise::D-Die...? You think we’re going to be harmed?
+Wolfgang::If our captors wanted to kill us, we’d already be dead. What would be the point in killing us now?
+Kai::Reactions, I guess? I don’t know, I’m not a psychopath!
+Ingrid::If it calls for it, what if we walk in together as one big group?
+Ingrid::When you know someone is lookin’ out for you, things can be a lot less scary.
+Jean::Aye, she’s got a point. The only way we can progress is if we face the problem head on.
+Grace::Easier said than done, soybean!
+Toshiko::I suppose that makes sense, but...isn’t it too naive?
+Diana::There’s nothing wrong with a bit of optimism from time to time! Let’s just try it, okay?
+Toshiko::Alright...
+Damon::$We gathered around the entrance, none of us willing to be the first to walk through.
+Damon::$Eventually, I mustered enough willpower to push the doors open...

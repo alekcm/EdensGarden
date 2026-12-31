@@ -1,0 +1,11 @@
+Wolfgang::Cassidy has the correct idea... We must remain united during the killing game.
+Damon::$A game tournament is one way to go about it.
+Wolfgang::...
+Wolfgang::...Damon, is there any reason you're here?
+Damon::^I just happened to wander over.
+Wolfgang::I see.
+Wolfgang::...May we have a quick chat?
+Damon::$A quick chat...?
+>>> Yes
+>>> No
+>>> 

@@ -1,0 +1,2 @@
+Damon::$I could spend all day wondering why this door's been locked.
+Damon::$Either way, it would be stupid to try and force my way in.

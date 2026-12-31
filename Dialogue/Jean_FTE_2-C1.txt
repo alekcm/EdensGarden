@@ -1,0 +1,6 @@
+Damon::^It’s the boots.
+Jean::Nah, we ain’t particular when it comes to boots.
+Damon::^$...Alright.
+>>> His pants
+>>> His headband
+>>> 

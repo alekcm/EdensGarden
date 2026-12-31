@@ -1,0 +1,13 @@
+Cassidy::One… Two… Three!
+Damon::$We whipped our hands out from behind our backs.
+Damon::^Seven.
+Cassidy::Five!
+Damon::^$…
+Damon::$My hand displayed two fingers.
+Damon::$Across from me, Cassidy’s displayed four.
+Cassidy::Two and four...that’s six.
+Cassidy::Grrrr. We were both only a digit off.
+Cassidy::Let’s try this again. Neither of us winning is boring.
+>>> Nine
+>>> Eight
+>>> 

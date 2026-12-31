@@ -1,0 +1,7 @@
+Damon::$It may be a fake sky, but it was a pretty one nonetheless.
+Damon::$I sat down and spent the next few minutes watching the clouds.
+Damon::$Huh... Mark didn’t look bothered by me being here.
+Tutorial::Would you like to give Mark a present?
+>>> Yes
+>>> No
+>>> 

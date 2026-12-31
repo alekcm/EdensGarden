@@ -1,0 +1,7 @@
+Damon::$The room was almost identical to what Eva had described earlier.
+Damon::$There was no real organization or meaning to anything. It was just filled with completely random crap.
+Eva::What did I tell you?
+Damon::^It’s...definitely a messy place.
+Eva::Yes, that’s right. Let’s move on now.
+Damon::$...I should probably listen to her. There was no reason for me to look inside this room...
+Damon::$...especially when we might have found help.

@@ -1,0 +1,11 @@
+Damon::$Ulysses was observing the janitor closet curiously.
+Ulysses::I see... So the janitor closet has been locked...
+Damon::^"Locked"?
+Ulysses::...Yes. I wanted to see for myself if Tozu was speaking the truth, and the crime scene from yesterday had been cleaned...
+Ulysses::...but, I can't enter the room.
+Damon::...I guess there's something in there we aren't supposed to see.
+Ulysses::That would be...the most reasonable conclusion.
+Damon::^$Of course, now we're left with the obvious question. What exactly was inside the janitor closet?
+Damon::$I could probably spend all day trying to figure it out... For all I know, the dummy's being stored in there.
+Damon::$...Either way, we clearly weren't allowed inside, and I wasn't about to challenge that decision.
+Damon::$Not after watching that golfer woman come so close to death...

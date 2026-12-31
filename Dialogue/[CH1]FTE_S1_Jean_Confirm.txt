@@ -1,0 +1,6 @@
+Damon::$Trying to ignore Jean as best I could, I looked for something in the room to entertain myself with.
+Damon::$Jean and I didn’t exchange a single word...
+Tutorial::Would you like to give Jean a present?
+>>> Yes
+>>> No
+>>> 

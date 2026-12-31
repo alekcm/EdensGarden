@@ -1,0 +1,1 @@
+Damon::$Entering another person's room would be a bad idea.

@@ -1,0 +1,8 @@
+Damon::$...I’m still grappling with what Eva and I discussed earlier.
+Damon::$Trust in a “game” like this seems pointless...and yet…
+Damon::$...
+Damon::$Eva and I spent some time together.
+Tutorial::Would you like to give Eva a present?
+>>> Yes
+>>> No
+>>> 

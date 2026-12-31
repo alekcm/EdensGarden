@@ -1,0 +1,5 @@
+Toshiko::Ah! Absolutely not!
+Damon::$The girl ran over and swatted my hand away from the door.
+Damon::^Hey!
+Toshiko::Have some patience, will you? There are still people you need to meet.
+Damon::Alright... Just don’t smack me again.

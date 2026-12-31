@@ -1,0 +1,21 @@
+Eva::This is Storage Closet D.
+Damon::^Yeah. Mark and Jean explored this one.
+Damon::^$Let’s see what I can find here...
+Eva::Hmm... Is there anything weird about this room...?
+Damon::^...
+Damon::I think...I see something behind this pile of boxes.
+Damon::^$I stood on my tiptoes to get a better look, and...
+Damon::^Ah, so they really are here!
+Eva::What’s here?
+Damon::Extension cords. A whole bunch of them!
+Eva::Oh.
+Damon::Yeah...these are definitely the same type of cord I saw in the boiler room.
+Damon::$Only difference is, these still have their other half intact.
+Damon::^$Huh... The internal plugs are pretty slim compared to other kinds of cords.
+Damon::$The fact these cords matched the one in the boiler...means the killer must have rummaged through these closets for equipment.
+Damon::$For what reason they needed the cord, I had no idea...but this was still a step in the right direction.
+Tutorial::“<gradient="HitText">Extension Cord</gradient>” has been updated in the Truth Bullet section of your Tozu Trinket.
+Damon::^...
+Damon::Besides that box of cords...nothing else about this room is standing out to me...
+Eva::Do you want to move on?
+Damon::...Yeah, let’s go.

@@ -1,0 +1,60 @@
+Damon::$Eva and I made the short trek to the room with the tree.
+Damon::$Once there, we waited for the others to arrive.
+Damon::$Eventually...everyone had shown up.
+Cassidy::So…how are you guys feeling?
+Desmond::…Words wouldn’t do it justice.
+Jett::Nyeh... I’m feeling pretty bad.
+Toshiko::*Sniff* I can’t tell you how I feel…when I don’t even know what I feel...
+Wenona::Tsk. I’d rather we save the talking for the trial.
+Damon::$The trial…
+Damon::$In just a few moment’s time, we were going to be down there.
+Damon::$Down there in the trial room…fighting for survival...using only our words...
+Damon::$...
+Damon::$...Dammit, Damon. Get a grip already.
+Damon::$Before the door in the tree opens, I need to ask Desmond if he has any new information about the taser gun.
+Desmond::...
+Damon::^Hey.
+Desmond::...
+Desmond::...Hey.
+Damon::^$...
+Damon::$His voice was steady, but his eyes kept darting around the room...
+Damon::^...
+Damon::Did you check the taser?
+Desmond::...Right. I did.
+Damon::Any findings?
+Desmond::Just one.
+Desmond::The gun’s <gradient="HitText">blast doors</gradient> were missing.
+Damon::...Blast...what?
+Tutorial::^*Rumble...*
+Damon::^E-Eh?
+Damon::^$All of a sudden, the ground...!
+Ingrid::Aw, no! Not again!
+Diana::H-Hold onto something, everyone!
+None::
+None::
+None::
+Tutorial::*Bzzzz...*
+Tozu::The Tree of Knowledge. A symbol of sentience, intuition, and understanding...exists here only as a barren replica.
+Tozu::The Tree of Ignorance emulates the wonder of nature but does not achieve it.
+Tozu::And justly so...for ignorance often aspires to be seen as wisdom.
+Tutorial::...*Click!*
+Damon::$Dammit...
+Desmond::...
+Desmond::Well...guess we gotta cut this conversation short.
+Desmond::I’ll explain everything during the trial. Let’s not keep this goat guy waiting.
+Damon::$...
+Kai::O-Oh man… T-This is really happening…
+Kai::We’re so screwed…we’re totally gonna die…
+Jean::If you go in expecting to fail, chances are you will.
+Kai::Uuuu! I’m gonna think of failure even more because you said that!
+Jean::…Look at it this way: who here are the cards more stacked against?
+Jean::Fourteen people working together to solve a murder, or one person trying to lead everyone else astray?
+Jean::If anyone’s in for a struggle, it ain’t the group of fourteen.
+Ulysses::Y-You make a good point… Statistically, the odds are in our favor here…
+Ingrid::Exactly! Luck will be on our side!
+Mark::…If luck was on our side, we wouldn’t be in a killing game to start with.
+Damon::^...
+Diana::^…
+Diana::U-Uh…I...
+Diana::Can I...say something first? Before we go?
+Eloise::Oh… What is it?

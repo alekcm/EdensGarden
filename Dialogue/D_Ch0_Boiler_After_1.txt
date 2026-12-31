@@ -1,0 +1,42 @@
+Damon::$That seemed to be it. The room's too run-down for me to investigate anything else.
+Eva::...
+Damon::$Out of the corner of my eye, I saw Eva approach the pile of boxes and fish out a lightbulb.
+Damon::$Then, without hesitation...
+Tutorial::*Plop!*
+Damon::$...she chucked it into the water.
+Damon::^What are you doing?
+Eva::Hmm...
+Damon::^$All of a sudden, she jumped off the platform we were standing on and into the water.
+Damon::^Seriously, what the hell are you doing?
+Eva::Exploring.
+Damon::You're not worried about the generator?
+Eva::Look at the lightbulb I threw into the water. Notice how it isn't flashing?
+Eva::That means the water isn't conductive.
+Damon::$Fair enough... I guess she’s not worried about getting her shoes wet, either.
+Damon::Okay, just give me a second.
+Damon::$^I took off my socks and shoes and quickly rolled up my pants.
+Damon::$Trying to hide my discomfort behind a cool face, I descended the stairs into the murky water.
+Damon::$The mechanical noise was even louder now.
+Damon::$...It sounded like it was coming from the direction of the vent.
+Damon::^Yep, it definitely must be the generator.
+Damon::We’re lucky the water isn't conductive. Those exposed wires would be bad news otherwise...
+Eva::For such a small generator, it sounds like it’s running a lot of power.
+Eva::It’s surprising how this noise alone wasn't enough to wake us up.
+Damon::Whatever knocked us out on the train must have been pretty strong.
+Damon::$Anyway, that explained the whirring noise.
+Damon::$I wonder where all the power is going to...
+Damon::^$High up on the wall was a vent.
+Damon::$What could be on the other side...?
+Eva::Do you want to look through that?
+Damon::^Yeah, I do.
+Eva::Alright... I have an idea, but it will take some physical effort.
+Damon::Like what?
+Eva::Like getting on my shoulders.
+Damon::...I’m not doing that.
+Eva::If you get on my shoulders, it will give you a boost and you can look through the window.
+Damon::Fair...but shouldn’t I be the one giving you a boost?
+Eva::^Mmm. I don’t think you could handle it.
+Damon::$Saying that, she stooped in front of the generator and motioned for me to come over.
+Eva::...Make sure to tuck your feet behind my back.
+Damon::$...
+Damon::$I waded over to Eva and awkwardly positioned myself on her shoulders.

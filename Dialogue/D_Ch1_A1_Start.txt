@@ -1,0 +1,7 @@
+Damon::$Entering the pharmacy was like being transported to early modern Europe.
+Damon::$Instead of retail shelves, dozens of cabinets lined the walls. Through the glass, I could see old bottles and vials.
+Damon::$To the back of the room, two exits framed either side of the wall.
+Damon::$Although the floor wasn't tiled, it had been painted to look that way...
+Damon::$...and the ceiling above had been engraved with complicated patterns.
+Damon::^Definitely unlike a modern pharmacy...
+Damon::^$The map indicated there were rooms beyond this area... Where should I go first?

@@ -1,0 +1,7 @@
+Damon::^...Fine. If I have to choose...
+Damon::^$Before I knew it, Jett had dragged me into a discussion about race car beds and arcade machines.
+Damon::$I should have just stayed in my dorm.
+Tutorial::Would you like to give Jett a gift?
+>>> Yes
+>>> Hell no
+>>> 

@@ -1,0 +1,32 @@
+Damon::^Water is the most important.
+Ingrid::Mhm. Staying hydrated is the key to a healthy mind and body.
+Ingrid::*That’s* where I gotta give this place some props — the tap water here has to be the best water I’ve ever drunk.
+Ingrid::^And the *food*! Gosh, it’s like a lil’ party in my mouth!
+Damon::$Ingrid was practically bouncing with excitement at this point.
+Damon::^I don’t see how you can maintain your muscles through diet alone.
+Ingrid::Tsk tsk. That’s why I said a healthy diet *and* a lil’ exercise.
+Ingrid::Just gimme twenty minutes and a floor to sit down on, and I’ll do the whole one-two.
+Ingrid::Squats, push-ups, sit-ups… You don’t need gym equipment for a good workout.
+Damon::What about weightlifting?
+Ingrid::Oh, I just look for the heaviest thing I can find.
+Ingrid::Which is usually one of our classmates, hehe.
+Damon::…What? Have you actually been using people here as barbells?
+Ingrid::Mhm!
+Ingrid::Let me tell you, they’ve some of the politest barbells I’ve ever met!
+Damon::$And those same people are completely okay with it...?
+Ingrid::Hm… Now that I think about it, I’ve never asked *you*, have I?
+Damon::…Huh?
+Ingrid::Damon, how much do you weigh again?
+Ingrid::…Actually, let me take a look at your student profile.
+Damon::If this is about the barbell stuff, don’t even bother trying to convince me.
+Ingrid::Really? I’ll treat ya to lunch if you help me out.
+Damon::Nope.
+Ingrid::Hmph. Such a party pooper!
+Ingrid::Well, I’ll respect your wishes. Can’t be crossing another person's boundaries, after all.
+Ingrid::…Also, it says here you’re “145 lbs”, which is just shy of what I’m looking for.
+Damon::…Thanks for the compliment.
+Damon::^$Jeez… I say one thing to this lady, and next thing I know she’s asking me to be a human barbell.
+Damon::$She’s definitely way too cordial for someone stuck in a killing game. Though I guess she can be, considering how fit she is.
+Damon::$If anything, I need to be more cautious around her. She could overpower me instantly if she wanted…
+Tutorial::FTE complete!
+Tutorial::Page 2 of Ingrid's Report Card has been updated!

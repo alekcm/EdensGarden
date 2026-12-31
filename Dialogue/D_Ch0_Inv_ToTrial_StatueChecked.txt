@@ -1,0 +1,3 @@
+Damon::$It’s the creepy statue with a chunk missing from its face.
+Damon::$I didn’t notice this the first time, but the edges along the missing section were surprisingly clean.
+Damon::$It looked less like the chunk naturally fell off...and more like someone carved it out.

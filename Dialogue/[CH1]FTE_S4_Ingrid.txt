@@ -1,0 +1,13 @@
+Ingrid::*Sigh* I’m feelin’ a lil’ guilty…
+Damon::^Guilty?
+Ingrid::For not payin’, of course.
+Damon::Paying for what?
+Ingrid::These cleanin’ supplies.
+Damon::Eh?
+Ingrid::Back home, I got all my supplies from a sweet old granny runnin’ the local corner shop.
+Ingrid::And I know there’s no granny to be found here, but I can’t stop picturin’ her.
+Ingrid::Takin’ somethin’ from here feels like takin’ somethin’ from her, y’know?
+Tutorial::^Poor Ingrid looks glum... Would you like to give her a present?
+>>> Yes
+>>> No
+>>> 

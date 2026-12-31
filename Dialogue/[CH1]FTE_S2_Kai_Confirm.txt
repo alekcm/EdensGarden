@@ -1,0 +1,13 @@
+Damon::^Calm down, it's not even close to being evening.
+Damon::I'm just here to collect something I left behind yesterday.
+Kai::C-Can't you wait until tonight?
+Damon::...Why wait when I can just do it now?
+Kai::Eugh, fine... You win.
+Kai::Just...don't take forever.
+Damon::^$You don't have to tell me twice.
+Damon::$I pretended to search Kai's room, making sure to feign annoyance when I inevitably came up empty handed.
+Damon::$By the time I was done, Kai's intial apprehension had cooled to a begruding acceptance.
+Tutorial::Would you like to give Kai a present?
+>>> Yes
+>>> No
+>>> 

@@ -1,0 +1,26 @@
+Ingrid::Hi-ya. Mind talkin’ for a sec?
+Damon::^I’m surprised you want to talk to me at all.
+Ingrid::Cause of what happened yesterday? Nonsense!
+Ingrid::I don’t let the past affect today’s judgements. It would drive me crazy!
+Damon::...
+Damon::Anyway, what do you want?
+Ingrid::Could ya start leavin’ your dirty laundry outside your room every morning?
+Damon::...What? Why?
+Ingrid::So I can collect it!
+Ingrid::There’s a laundry room here, isn’t there? May as well use it.
+Damon::Oh, okay… I can do that.
+Ingrid::Mmm…
+Damon::What now?
+Ingrid::Well, I’d like to propose a question.
+Ingrid::Errr… It’s a bit of an embarrassin’ one, but…
+Ingrid::Do ya’ think you could help? With the laundry, I mean.
+Ingrid::There’s a lot of you, so I know I could use an additional hand…
+Damon::Why me?
+Ingrid::Well, that cute little suit of yours is very well kept.
+Ingrid::You must have plenty of experience under your belt, right?
+Damon::You…you don’t need to word it like that…
+Ingrid::Hehe… So, what do ya say?
+Damon::^$…What should I do? Should I help Ingrid with laundry duties?
+>>> Yes
+>>> No
+>>> 

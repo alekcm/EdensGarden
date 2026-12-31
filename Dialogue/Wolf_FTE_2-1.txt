@@ -1,0 +1,50 @@
+Wolfgang::Another day, another ponderation.
+Damon::^Is that even a word?
+Wolfgang::Of course. Though I don’t blame you for not knowing.
+Wolfgang::By the way, I’m still investigating the other students and asking them about their talents.
+Damon::Any luck with that?
+Wolfgang::Mhm. Our peers have been sharing some wonderful stories.
+Wolfgang::It gets a bit exhausting, though, listening to some of them talk...so I’m currently taking a break.
+Damon::When do you plan to leave?
+Wolfgang::In a little bit. Why?
+Damon::...I want to ask you something.
+Wolfgang::Is that so...
+Wolfgang::Very understandable. It would help to have myself investigated, too.
+Damon::Sure.
+Damon::Anyway, what’s your favorite court case?
+Wolfgang::My favorite court case...?
+Wolfgang::...
+Wolfgang::I don’t know.
+Damon::Are you serious?
+Wolfgang::...Out of countless court cases, how is it possible that I can only pick one?
+Wolfgang::As my mother would say: we are only human after all. The very idea of favorites can stump even the smartest individuals.
+Damon::^$Really? While I’ve scrubbed most debates from memory, the more interesting ones always managed to stick.
+Wolfgang::Also...lawyer work is a repetitive process. Cases start to blend together as time goes on.
+Wolfgang::Every day I have to read dozens, if not hundreds, of documents, hoping to find the one detail I can exploit.
+Wolfgang::A logical inconsistency, a missing piece of information...or just something unsavory about the prosecution.
+Damon::^...And after you find that one detail, I’m guessing you run with it?
+Wolfgang::Yes. Those are special days.
+Wolfgang::I get to prove my worth, not only by saving my client, but also showcasing my life’s work…
+Wolfgang::…and in doing so, I am able to uphold the Akire name.
+Damon::Eh? You have family in the profession?
+Wolfgang::^...Just one.
+Wolfgang::A very prolific defense lawyer with an unwavering resolve…
+Wolfgang::@My mother@.
+Damon::$Huh... Was that why he’d been exposed to court cases so early?
+Wolfgang::Not only did she win most of her cases, she drew a lot of attention due to her unorthodox handling of her clients.
+Wolfgang::That being, she only represented women and children.
+Damon::^Sounds pretty counterintuitive from a business standpoint.
+Wolfgang::For my mother, values were more important than monetary gain.
+Wolfgang::…Although payment isn’t an issue if you work smart. I know that from experience.
+Damon::Do you…also only accept certain clients?
+Wolfgang::Yes.
+Wolfgang::^I only represent clients...@I trust are innocent@.
+Damon::$Eh…?
+Damon::$Was this guy saying...he accepted cases based on simple *gut feeling*?
+Wolfgang::...
+Wolfgang::...Ah. I forgot. This was only meant to be a break, wasn’t it?
+Wolfgang::Best I be on my way now. See you.
+Damon::$...
+Damon::$His mom was strict about who she represented, but at least her point of reference was something tangible.
+Damon::$Gut feeling, though? That’s way too dubious to reject a client over!
+Damon::$Did Wolfgang mean to say he accepted cases where evidence pointed in the client’s favor...?

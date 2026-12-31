@@ -1,0 +1,38 @@
+Damon::^You’re talking about the painting beside the janitor closet, right? The one with a man wearing a rabbit mask?
+Ulysses::Precisely.
+Ulysses::I’m curious why the paintings here are all of European origin.
+Ulysses::Pick any one from this particular room, and the name of its creator won’t be known.
+Ulysses::Only those who managed to flee Europe, like Goldino, can have a name put to their work.
+Damon::^$…It made sense for a killing game. Nothing said “tragedy” like paintings from a war-torn past.
+Damon::$That could explain the rest of the architecture, too.
+Damon::$I always thought the European styling was an aesthetic choice, but with this context in mind…
+Ulysses::Actually, Goldino’s story was rather unique.
+Ulysses::Despite having lost contact with his commissioners, he vowed to complete what he had been tasked.
+Ulysses::For the paintings he managed to bring with him, he completed within a span of a few days.
+Ulysses::For the paintings that had not been started, he started here.
+Ulysses::And for the paintings that had been left behind in Italy, he spent the rest of his life recreating.
+Damon::$This guy really did have a good memory when it came to historical facts…
+Ulysses::Goldino once said that his recreations would never capture the heart of the originals, which were forever lost to time…
+Ulysses::…but he was still grateful to have a reminder of them.
+Ulysses::For him, true peace of mind meant living amongst memories of the past.
+Ulysses::…I feel similarly about my work. And my books.
+Damon::^The library books?
+Ulysses::The books I’ve collected, actually.
+Damon::Huh?
+Ulysses::…It’s become a hobby of mine. Collecting real books, that is. Not the digital kind.
+Damon::Ah.
+Damon::How does that work? The only physical ones I’ve seen were kept in libraries or museums.
+Damon::$Well, in addition to my dorm...but those books were only props.
+Ulysses::You can still find them. They’re usually at special auctions…or garage sales.
+Ulysses::Which may be hard things to come by…but I can’t make the transition to digital.
+Ulysses::^A physical book is tangible...and it ages with you... Even if it’s less convenient to have, it feels more like a friend.
+Damon::^Sounds like you’re a nostalgic person.
+Ulysses::Yes, I think that’s a nice way to put it.
+Damon::^$...Well, I don’t know about that.
+Damon::$It’s okay to be a little nostalgic for something, sure...but this guy was actively trying to live in the past.
+Damon::$What will he do when the past becomes unattainable?
+Damon::$And the way he talks about books like they’re people…the *only* people in his life, in fact…
+Damon::$I understand why he feels that way, but...
+Damon::$...that still sounds like a pretty lonely way to live.
+Tutorial::FTE complete!
+Tutorial::Page 4 of Ulysses' Report Card has been updated.

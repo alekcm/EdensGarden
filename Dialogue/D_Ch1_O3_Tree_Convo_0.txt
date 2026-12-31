@@ -1,0 +1,23 @@
+Jean::...Hn?
+Jean::Why is the shutter closed? I was sure I left it open…
+Damon::$The pirate pressed both his hands against the shutter door, and attempted to heave it open with only his strength...
+Damon::$...but the door didn't budge an inch.
+Jean::Ngh...!
+Jean::Without something to grip onto...there's no getting past...!
+Kai::S-So this was all for nothing?
+Jean::Tch...
+Jean::I could try kicking it down, but that'll surely get me a zap. Or worse, catch the attention of—
+Tozu::I’ve been upstaged!
+Jean::Ah?
+Jett::Wah!!
+Eloise::Y-You! Stay away, villain!
+Tozu::It seems the pirate went ahead and told everyone about the shutter door...
+Tozu::Vagabond! Attention seeker!
+Tozu::As the host, I’m supposed to be the one who introduces new areas!
+Tozu::Now, anything I say will seem like an afterthought...!
+Jean::I wasn’t expecting basic etiquette from the likes of you...
+Jean::...but I’m a ship captain, not a pirate.
+Damon::^*That’s* what you focus on?
+Tozu::^Oh well... I should look on the bright side...
+Tozu::There are still two <gradient="HitText">very important</gradient> pieces of information that none of you know about.
+Wenona::...Go on then. Tell us.

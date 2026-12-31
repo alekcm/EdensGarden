@@ -1,0 +1,13 @@
+Diana::…
+Diana::Oh, Damon.
+Damon::^Hi.
+Diana::Um, how are you doing?
+Damon::Same as ever.
+Damon::Are *you* alright, though?
+Diana::H-Huh? What do you mean?
+Damon::You’re not as…bubbly as usual.
+Diana::Ohhhhhh.
+Diana::It’s nothing, haha. I’m just not feeling the greatest.
+Diana::Don’t worry about me, silly!
+Damon::^$...I wasn’t worried to begin with.
+Damon::$But, that considered, I’ll leave her alone.

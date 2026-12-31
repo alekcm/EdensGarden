@@ -1,0 +1,87 @@
+Jett::Come on man, just say something!
+Mark::...
+Jett::Come on, please? Pretty please?
+Mark::...
+Jett::So harsh... All I wanted was your name...
+Damon::^Hey.
+Jett::A-Ah!
+Jett::...Oh, it’s more people.
+Jett::Hey there!
+Mark::^...
+Grace::What’s the matter with him?
+Jett::Nghhh... I don’t know...
+Jett::I’ve spent ages trying to get this guy’s name, but...
+Jett::He won’t say anything!
+Damon::^If he’s being a weirdo about it, just ignore him.
+Damon::Who are you, anyway?
+Jett::^...Who am I?
+Jett::Harumph! The name’s Jett Dawson, <gradient="HitText">Ultimate Drag Racer</gradient>. Nice to meet ya, shrimp!
+None::
+Damon::$A drag racer... Given his outfit, that comes as no surprise.
+Eva::...
+Eva::Aren’t you warm in that suit?
+Jett::Rehehe...are you confused?
+Jett::There’s a fan inside the back of my helmet that emits cool air — kinda like the fans in car seats that cool your butt.
+Jett::Isn’t that super rad!?
+Damon::$With the way he yells every word, he could make anything sound like a big deal.
+Jett::Only issue is...they don’t extend to the rest of my suit.
+Grace::Then stop wearing the suit.
+Jett::And walk around naked!?
+Grace::I meant wear different clothes!
+Mark::...
+Eva::You should also have an Ultimate talent, correct?
+Eva::Would you mind sharing it?
+Mark::...
+Eva::...
+Mark::...
+Mark::...My name’s Mark Berskii... I produce music.
+Damon::^So a <gradient="HitText">music producer</gradient>?
+Mark::^...Yeah.
+None::
+Mark::But...um...it’s mostly bad remixes...and stuff.
+Jett::No man, your music is wicked good!
+Mark::...You know my songs?
+Jett::Nope!
+Jett::Do I even have to? You're the Ultimate Music Producer — that just about says it all!
+Mark::...
+Eva::I assume you two also woke up in this place, right?
+Eva::Do you have any idea what might be going on?
+Jett::Nyeh. This whole shebang did come out of the blue, but...
+Jett::To be honest, it feels a lot like an <gradient="HitText">extreme haunt</gradient>. Do you know what that is?
+Damon::^No, I don’t.
+Jett::Figures. You don’t look the type.
+Damon::Meaning...?
+Jett::Anyway, extreme haunts are really intense horror attractions. Think a haunted house crossed with a survival horror game.
+Jett::Staff'll chuck you into underground tunnel systems, trap you in coffins...anything to scare you!
+Jett::I’m pretty good with the coffins, not so much the tunnels.
+Damon::...What’s this got to do with us?
+Jett::Y'see, there’s a couple places that are known for starting their haunts with a <gradient="HitText">simulated kidnapping</gradient>.
+Damon::Eh?
+Jett::To make it feel as real as possible, they’ll even take you when you least expect it!
+Jett::The thing is, they can’t just jump anybody. You gotta consent first.
+Grace::^The hell? I’d never agree to being kidnapped!
+Grace::“Extreme haunts”, ey? Heh, people know better than to involve me in that crap!
+Eva::...
+Eva::Maybe...we consented to our kidnapping without realizing?
+Grace::Huh?
+Eva::For example, the letters we received from the academy.
+Eva::Is it possible those invitations were actually consent forms in disguise?
+Damon::^Don’t tell me...you actually believe this guy?
+Eva::Given what we’ve seen so far, I’d wager anything is possible.
+Damon::^$...
+Damon::$Is that really what’s happening here?
+Damon::$In accepting that letter asking me to join Eden’s Garden Academy, did I unknowingly agree to this crap?
+Jett::Well, that’s just a theory. We won’t know what’s going on until we explore some more.
+Wolfgang::I know some people who might be interested in your theory.
+Wolfgang::They’re gathering by the courtyard outside. You can join them if you want.
+Jett::Sure thing. Let’s go, Mark!
+Mark::...
+Damon::$Though he looked less than enthused, he let the drag racer take him by the arm and lead him away.
+Damon::$Could it really be possible...?
+Damon::$Were the letters we received...actually consent forms in disguise? Is this some kind of messed up attraction?
+Damon::$What does that say about Eden’s Garden Academy? Is it a part of the charade?
+Damon::$Is Eden’s Garden Academy...even <gradient="HitText">real</gradient>?
+Damon::$...
+Damon::$I should know better...than to think nonsense things like that.
+Damon::$If the academy was fake, someone would have already blown its cover.
+Damon::$It’s more likely...that this is happening unbeknownst to the academy.

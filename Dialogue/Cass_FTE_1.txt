@@ -1,0 +1,47 @@
+Cassidy::You got any friends, Damo?
+Damon::^It’s Damon…and why do you want to know?
+Cassidy::I’m just wondering what sort of people would hang around a guy like you.
+Damon::…
+Cassidy::Welllll? Who do you hang out with?
+Damon::…
+Cassidy::No way…don’t tell me… You don’t have friends!?
+Damon::…I don’t have *time* for friends.
+Cassidy::You don’t have time!? What the heck are you doing everyday!?
+Damon::Studying.
+Cassidy::For what!?
+Cassidy::Ohhh. Debates.
+Damon::...
+Cassidy::Still, you must be part of a debate club, right? No way you haven’t befriended other debaters there.
+Damon::It’s a purely work based relationship.
+Damon::I do most of the work, anyway.
+Cassidy::Hmmm, shame. I should hook you up with some of my friends.
+Cassidy::There’s this one guy I know — I call him “Blondie”. He’s super cool!
+Damon::“Blondie”?
+Cassidy::Yeah. You wanna meet him?
+Damon::I wasn’t expressing interest.
+Cassidy::Well, you should! He helped me through a really tough time in my life, so he’s one of my closest friends.
+Damon::$A tough time in her life…?
+Cassidy::Hm… There’s this one game he and I really like playing.
+Cassidy::Have you ever heard of Micatio?
+Damon::What?
+Cassidy::It’s a hand game.
+Cassidy::To play, you first have to hide your hand behind your back. Like this!
+Damon::^$Cassidy clenched her hand into a fist and put it behind her back.
+Cassidy::C’mon, put your hand behind your back!
+Damon::$...
+Damon::$...I really didn’t want to play hand-games, but if I say no here, she’ll probably just keep hassling me to play…
+Damon::^…*Sigh*.
+Damon::^$Mimicking Cassidy’s example, I hid my hand behind my back.
+Cassidy::First, you pick a number between one and five. The number you chose is the amount of fingers you’re gonna show.
+Cassidy::Next, you gotta guess how many fingers *I’m* gonna show, and add those two numbers together.
+Cassidy::So if you decide to show three fingers, and think I’m going to show two, the sum of our fingers would be five.
+Damon::^…Alright.
+Cassidy::Then, on the count of three, we reveal our hands, and you have to yell out the sum you had in your head.
+Cassidy::Whoever guesses the sum correctly wins. Did you get all that?
+Damon::Yeah.
+Cassidy::^Awesome! I’ll do the countdown!
+Damon::$Cassidy seems like the type to go all out and use every finger, so there’s a good chance the final sum will be higher than five.
+Damon::$In which case, the sum I should go with is…
+>>> Nine
+>>> Eight
+>>> Seven

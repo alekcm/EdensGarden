@@ -1,0 +1,16 @@
+Damon::^What are you doing?
+Eloise::My…laundry?
+Damon::How come? I thought Ingrid volunteered to do everyone’s.
+Eloise::I…don’t want Ingrid washing my clothes.
+Damon::Huh?
+Eloise::I’d rather do it myself…
+Damon::...Do you not trust her?
+Eloise::It’s not about…*trust*.
+Eloise::I just…personally…like doing things myself.
+Eloise::...Laundry included.
+Damon::I see.
+Eloise::^…
+Tutorial::This is awkward... Would you like to give Eloise a present?
+>>> Yes
+>>> No
+>>> 

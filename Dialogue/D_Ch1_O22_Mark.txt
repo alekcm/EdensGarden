@@ -1,0 +1,45 @@
+Mark::...
+Damon::$Mark had returned to his position by the equipment.
+Damon::^Hey. Desmond and Eloise told me you planned to investigate Wolfgang’s dorm.
+Damon::Grace isn’t guarding it anymore, so you can go inside now.
+Mark::...
+Damon::Let me guess. You don’t want to investigate?
+Mark::I just came here to make sure...my interface wasn’t damaged.
+Damon::^$This investigation could spell the difference between life and death, yet his priority was his stupid music equipment?
+Damon::^Don’t you think it looks suspicious, what you’re doing?
+Mark::…Ngh?
+Damon::I heard people are already giving Grace the side-eye for being uncooperative.
+Damon::What might they say if they find out you’ve ditched the investigation?
+Jett::^Y-Yo, hold on!
+Damon::$Jett called out to us from the other side of the room and ran over.
+Jett::Can’t ya see broskii isn’t feeling well? Give the guy some space!
+Damon::^I don’t care. I’m working on a time limit.
+Damon::Who are you to talk, anyway?
+Jett::Nyeh?
+Damon::Judging by the look on “broskii’s” face whenever you guys are together…
+Damon::…out of everyone here, I think you’d know the least about personal space.
+Jett::W-Wha? No way!
+Jett::Sure, Mark might not talk a whole lot...but if he wasn’t having fun, do ya really think we’d be hanging out so much?
+Jett::C’mon broskii, back me up here!
+Mark::^...
+Mark::…
+Mark::…Time.
+Jett::Uh… Huh?
+Mark::What time...did the murder happen?
+Damon::^...9:35 a.m?
+Mark::^...
+Mark::...Check this.
+Damon::$He pointed to a small digital clock at the top of the music pad.
+Damon::^Huh!?
+Damon::This is...the time of the murder!
+Mark::...It was like this when I came back here.
+Mark::I think...the clock got screwed over by the blackout..
+Mark::So now it’s frozen on whatever it was displaying before it lost power...
+Damon::^$Then...that confirms my suspicions!
+Damon::$The blackout, and, by association, the destruction of the generator...
+Damon::$...occured at the time of Wolfgang’s murder!
+Tutorial::“<gradient="HitText">DJ Pad Clock</gradient>” has been added in the Truth Bullet section of your Tozu Trinket.
+Jett::Nice going, bro! You hit the jackpot!
+Jett::Bet it’s ‘cause I was here with ya, huh?
+Mark::...
+Damon::$Sheesh... This was getting hard to watch.

@@ -1,0 +1,43 @@
+Damon::$That seemed to be everything I could gather.
+Eva::...
+Eva::Hey. Damon.
+Eva::Since we’ve inspected the boiler room, we should find the students who left and ask them for their testimonies.
+Damon::^They went upstairs to investigate Wolfgang’s dorm, right?
+Eva::Yes, because of what I said earlier.
+Eva::The victim’s last known whereabouts are the best places to search for clues.
+Damon::Alright... Let’s see what they’ve been up to.
+Damon::^$Apart from collecting testimonies, there were two other matters on my mind.
+Damon::$One, getting Desmond to inspect the taser gun...
+Damon::$And two, pinpointing exactly *when* the blackout occurred, in case it happened at the time of the murder.
+Damon::$I walked over to the boiler room door, which had been left slightly ajar.
+Damon::$But as I began to pull it the rest of the way open...
+Damon::^Eh?
+Damon::$...I noticed it.
+Damon::$The door knob...something about it…
+Damon::$…<gradient="HitText">looked different</gradient>.
+Damon::H-Hey, Eva...
+Damon::The door knob…I think…it’s been <gradient="HitText">flipped</gradient>.
+Eva::...Flipped? Are you sure?
+Damon::Take a look for yourself.
+Damon::The first time we woke up here…I’m pretty sure this lock was on the inside, *not* the outside.
+Eva::...How would someone be able to flip a doorknob, though?
+Damon::By unscrewing it, probably.
+Eva::Hmm… Okay…
+Eva::Why didn’t you say something earlier?
+Damon::…What do you mean? This is the first time I’ve noticed it.
+Eva::Really? You didn’t notice it back when you entered the boiler room with Kai?
+Damon::...No. Not even then.
+Damon::It might have been because of the darkness, or my own nerves...
+Damon::But back then, I wasn’t paying attention to small details like the doorknob. All I wanted to do was enter the boiler room.
+Damon::...I know that makes me sound stupid.
+Eva::It’s okay.
+Eva::I mean, I probably would’ve noticed the doorknob had I been there, but that’s besides the point.
+Damon::$...Alright.
+Damon::^$Anyway...this discovery paints an interesting picture.
+Damon::$Since the lock was now accessible from the hallway...
+Damon::$...you could technically lock the boiler room shut without ever stepping foot in it.
+Damon::$Meaning…that if you wanted to <gradient="HitText">lock someone inside the boiler room</gradient>...
+Damon::$…all you have to do is lure them in and close the door behind them.
+Tutorial::“<gradient="HitText">Boiler Room Doorknob</gradient>” has been added to the Truth Bullet section of your Tozu Trinket.
+Eva::Come on, we need to collect people’s testimonies before the investigation ends.
+Damon::^…Right. Let's go.

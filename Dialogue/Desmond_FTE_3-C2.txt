@@ -1,0 +1,11 @@
+Damon::$...
+Damon::^The lemonade you gave me last time... Have you tried a bottle of it yourself?
+Desmond::Nope. Why?
+Damon::...Nevermind.
+Desmond::No, I’m curious.
+Desmond::Was there something about the lemonade you wanted to debate?
+Damon::Obviously not.
+Damon::^$I wouldn’t hold a debate over something insignificant like that... At least, not willingly.
+>>> Current economic issues
+>>> The students
+>>> 

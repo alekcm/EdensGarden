@@ -1,0 +1,10 @@
+Kai::Man, what would Cassidy even make of this?
+Kai::Foolish nerds? Spiders selling pastries? It’s like a weird nursery rhyme.
+Damon::$Kai appeared to be mulling over the blackmail motive.
+Kai::…O-Oh, hey Damon.
+Kai::Yeah…I’m still confused over the letter I got.
+Kai::Since you’re a debater, you’re pretty smart, right? Have you been able to figure it out?
+Damon::$…That’s assuming I was actively thinking about it.
+>>> Help him anyway
+>>> Spend time elsewhere
+>>> 

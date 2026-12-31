@@ -1,0 +1,8 @@
+Damon::^You became a lawyer to protect the innocent.
+Wolfgang::That is my duty as a practicing lawyer.
+Wolfgang::As a child however...it was not at the forefront of my mind.
+Wolfgang::There was something I desired *even more*.
+Damon::^$Alright…let me rethink this…
+>>> Power
+>>> His mom
+>>> 

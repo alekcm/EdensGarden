@@ -1,0 +1,6 @@
+Damon::$Trying my hardest not to look embarrassed, I played a few games of pachinko.
+Eloise::…
+Tutorial::Would you like to give Eloise a present?
+>>> Yes
+>>> No
+>>> 

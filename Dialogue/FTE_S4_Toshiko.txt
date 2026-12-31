@@ -1,0 +1,7 @@
+Toshiko::Oh, Mochi. I have an earnest inquiry for you.
+Damon::^An…inquiry?
+Toshiko::Indeed. Would you mind if I asked?
+Damon::^$Good question…
+>>> Accept her inquiry
+>>> Walk away
+>>> 

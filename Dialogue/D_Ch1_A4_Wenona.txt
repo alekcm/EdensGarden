@@ -1,0 +1,14 @@
+Wenona::This really is a death game. Such squalid medical facilities…
+Damon::$That's putting it nicely... This place looks like it's been abandoned for years.
+Damon::$The floor looked especially rough... Were chemicals spilled here or something?
+Damon::$...
+Damon::$Wait a minute....
+Damon::$On closer inspection, that strange patchy texture...
+Damon::$...was actually part of the design?
+Damon::$What the heck? Why make a floor look damaged on purpose?
+Wenona::Enamoured with the place, are you?
+Damon::^..."Enamoured"?
+Wenona::With the floor in particular, it seems.
+Wenona::Well, better that than something valuable. If you broke one of the machines here, your insurance probably wouldn’t cover it.
+Damon::$Was that her idea of a joke?
+None::^

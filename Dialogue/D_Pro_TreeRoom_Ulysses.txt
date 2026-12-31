@@ -1,0 +1,56 @@
+Damon::$A boy was silently observing the space around him and jotting things down into a notebook.
+Damon::^Hey, you...
+Ulysses::...
+Ulysses::...Zzz...
+Damon::What the hell?
+Ulysses::Zoh...sorry... I dozed off for a bit there.
+Wolfgang::^You have terrible eye bags...Have you not been getting enough sleep?
+Ulysses::*Yawn*...Getting knocked out on that train was the most sleep I’ve gotten in a week.
+Ulysses::Thankfully...that little girl woke me up before I wasted too much time...
+Toshiko::If I’d known better, I wouldn’t have. Your terrible sleep schedule has diminished your already meager natural beauty!
+Ulysses::...
+Damon::$The guy paused for a few seconds, then began furiously scribbling in his notebook.
+Ulysses::Interesting...a boy with a snake tie...a girl with a white uniform...a man with a dapper suit...
+Grace::Oi, what are you doing?
+Ulysses::...A very loud woman with a visor...
+Grace::...!?
+Eva::Are you...writing about us?
+Ulysses::...I make sure to record all of my daily happenings. There’s no way I’d remember it all otherwise.
+Ulysses::In some fashion...note-taking is just one of my many responsibilities.
+Ulysses::*Yawn* My name is Ulysses Wilhelm, and I’m the <gradient="HitText">Ultimate Historian</gradient>. Please make note of that for future reference.
+None::
+Wolfgang::Interesting! A fellow scholar, much like myself.
+Damon::^Shouldn’t an Ultimate Historian be good at memorizing stuff?
+Ulysses::^Yes, I’m perfectly proficient at remembering historical facts.
+Ulysses::This notebook is just for more frivolous information. Stuff like shopping lists, classmate birthdays, when to brush my teeth...
+Toshiko::Such excellent memory wasted on menial trivia...
+Toshiko::You probably couldn’t even remember the date of your wedding anniversary unless you wrote it down.
+Wolfgang::I think that’s the same for most men...
+Eva::So? What do you do as the Ultimate Historian?
+Ulysses::As of now, I work at the Patawomeck River Museum in Tsenacommacah.
+Ulysses::I direct one of the exhibits there...the Cold War-era.
+Ulysses::When I’m not giving tours, I’m studying primary source documents in my office.
+Grace::No wonder you can’t get any sleep!
+Grace::If you can stay awake while reading all those boring history books, there’s definitely something wrong with you!
+Ulysses::History isn’t for everyone, I’m aware...but it’s important knowledge nevertheless.
+Ulysses::Those who fail to learn from history are doomed to...sound stupid when arguing on the internet.
+Eva::That’s not how the saying goes.
+Ulysses::It isn’t, but I updated it to coincide with more modern values.
+Ulysses::...I thought it was funny.
+Damon::^Humor is subjective.
+Ulysses::...
+Toshiko::^Anywho...people have begun gathering outside.
+Toshiko::The plan is to discuss our next course of action. Could you please join them?
+Ulysses::...Yes, right. Thank you, Miss...
+Ulysses::Ah...
+Damon::$He hurriedly fumbled through the pages of his notebook.
+Ulysses::...Toshiko Kayura.
+Toshiko::D-Did you seriously forget my name?
+Toshiko::This is a most egregious offense! Take solace in the fact that I am a mere matchmaker, and not your romantic partner!
+Ulysses::In a large world, run by even larger ideas...small things can be easily overlooked.
+Toshiko::Hmph!
+Damon::$Fanning herself indignantly, Toshiko stormed off.
+Wolfgang::Should we follow her?
+Damon::^Yeah. This guy we just met probably won’t...
+Ulysses::...Zzzzzzzz...
+Damon::...

@@ -1,0 +1,10 @@
+Damon::"Aye, matey"?
+Cassidy::Woah! So you *do* know!
+Damon::It's pretty easy to guess.
+Cassidy::Hmmm... Well, I bet you won't figure out the answer to this next one...
+Damon::^$I guessed the answer to Cassidy's next joke. And the next...and the next...
+Damon::$None of those were even funny...
+Tutorial::Would you like to give Cassidy a gift?
+>>> Yes
+>>> No
+>>> 

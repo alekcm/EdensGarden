@@ -1,0 +1,3 @@
+Damon::$The woman was wearing a strange mask in the shape of a bear’s head.
+Damon::$...A bear that also happened to be crying.
+Damon::$Eugh... It almost looks like a sad clown.

@@ -1,0 +1,26 @@
+Tutorial::“The victim is Wolfgang Akire, the Ultimate Lawyer.”
+Tutorial::“He was discovered in the Boiler Room on the Underground Floor.”
+Tutorial::“He is kneeling in the water, and his upper body is slumped over the concrete platform.”
+Tutorial::“Estimated time of death is approximately 9:35 a.m.”
+Damon::$...
+Damon::^This...is different from the first tablet we got.
+Tozu::No, I’m quite confident you’re holding the same brand of tablet.
+Tozu::Look. The shape and size are identical.
+Damon::I mean...why is there information missing from this tablet?
+Tozu::Hm?
+Damon::The cause of death... When we investigated the dummy's murder, the tablet explicitly said she died from blood loss...
+Damon::But this tablet...it doesn't list Wolfgang's cause of death anywhere.
+Tozu::Of course. Saying otherwise would make things too easy.
+Damon::...Come again?
+Tozu::^You see, the tablet’s information has been divulged in such a way...
+Tozu::...that both the killer and the spotless have equal chance of success.
+Damon::^…Huh? What does that mean?
+Tozu::Nope. That’s all you’re getting from me.
+Tozu::Tally ho!
+Damon::—Hey, wait!
+Damon::^$Dammit, he’s already out of here! How nimble was this guy!?
+Eloise::M…Make what too easy? Solving…Wolfgang’s death?
+Desmond::No way... Is he saying the cause of death is <gradient="HitText">part of the mystery</gradient>?
+Kai::Aaaa… Aaah…!
+Kai::F…Fuck this… Who cares…
+Kai::I'm not investigating shit… Keep…keep me out of this!

@@ -1,0 +1,7 @@
+Damon::^What about…tomatoes?
+Jett::Tomatoes? Why make 'em when there’s a bunch in the fridge?
+Jett::...Not saying we should eat tomatoes, though. Stuff’s way too sour.
+Damon::^$They’re more sweet than sour, but alright...
+>>> Beef Stroganoff
+>>> Pasta
+>>> 

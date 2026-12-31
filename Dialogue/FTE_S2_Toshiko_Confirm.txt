@@ -1,0 +1,13 @@
+Damon::^Alright, what’s the issue?
+Toshiko::Hm... It concerns the conversation you and I had in the pharmacy.
+Damon::The needle one?
+Toshiko::Yes.
+Toshiko::…Could you please forget about it?
+Toshiko::My head was still hurting from the night before, so I had not been thinking clearly.
+Damon::^$...And I thought we were going to discuss something serious.
+Damon::$Toshiko gave me a lengthy talk about her fear, or supposed lack thereof, of needles.
+Damon::$Heh... While it hadn’t been a productive conversation, it was definitely an entertaining one.
+Tutorial::Would you like to give Toshiko a present?
+>>> Yes
+>>> No
+>>> 

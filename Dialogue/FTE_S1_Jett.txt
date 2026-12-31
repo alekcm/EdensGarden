@@ -1,0 +1,8 @@
+Jett::Hey, shrimp!
+Damon::^...
+Jett::You listening? I need help deciding something.
+Jett::...C'mon. Please?
+Damon::^$He seems...oddly subdued.
+>>> Hear him out
+>>> Leave
+>>> 

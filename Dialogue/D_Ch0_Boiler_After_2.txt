@@ -1,0 +1,31 @@
+Damon::Are you sure you can do this?
+Eva::I’m...fine... Just look through the window already...
+Damon::Alright...
+Eva::...Well? Do you see anything?
+Damon::Yeah, another vent...and a room just beyond it.
+Damon::I can't see what's inside the room, though. Both these vents are in the way.
+Damon::$Taking a closer look at the boiler room vent, I noticed there were hinges bolted to the upper corners.
+Damon::$Does this mean the vent can be opened?
+Damon::$Wrapping my fingers around the grate in front of me, I pulled as hard as I could.
+Damon::Hey, I got it open!
+Eva::...Can you see better now?
+Damon::$Although the second vent still obstructed a lot of the room, I was able to make out the legs of tables and chairs.
+Damon::$They were pretty fancy looking.
+Damon::It's the floor of some fancy room. We must be in a building with multiple levels.
+Damon::Weird that this vent opens into another room instead of outside...
+Damon::...Eh?
+Damon::$Just beyond the chairs, in the very corner of the room...there was something peeking out.
+Damon::A...person’s legs?
+Damon::$I felt my chest tighten.
+Damon::$Is he...also passed out?
+Damon::Uh, hello? Can you hear me?
+Damon::$...No response.
+Damon::$Dammit. There’s gotta be a way inside this room!
+Damon::Eva, can you let me down?
+Eva::There’s someone in there?
+Damon::^I-I think it’s a guy. He’s lying on the floor and I’m pretty sure he’s passed out.
+Damon::He might know something we don’t. If we’re not there when he wakes up, we might lose him!
+Eva::The room’s on the level above ours, you said?
+Damon::Right, which means there must be stairs somewhere.
+Damon::I have to find them!
+Tutorial::To <gradient="HitText">leave an area</gradient>, press the <gradient="HitText">[R]</gradient> key. I’ll confirm the choice with you, just in case you get any second thoughts!

@@ -1,0 +1,12 @@
+Damon::^Yeah, I live along the coast.
+Wenona::Let me guess: east coast?
+Damon::...Right.
+Wenona::Hmm... If that's the case...
+Damon::$To my bewilderment, Wenona casually guessed the town I lived in.
+Damon::W-What the hell...? Have you...searched my name before, or something?
+Wenona::Nope. I could just glean it from the accent.
+Damon::^$...I've always been told I didn't have one.
+Tutorial::Would you like to give Wenona a present?
+>>> Sure
+>>> Hell no
+>>> 

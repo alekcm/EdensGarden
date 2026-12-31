@@ -1,0 +1,51 @@
+Damon::^...Ingrid, I’ve got a question regarding your family business.
+Ingrid::Ask away!
+Damon::You said it’s been around for two-hundred years, right?
+Ingrid::That I did!
+Damon::How?
+Ingrid::Eh?
+Damon::Blacksmithing is old fashioned. I find it hard to believe a business like yours could generate enough profit to stay afloat.
+Ingrid::Hmph. Whatever happened to havin’ a lil’ faith?
+Damon::Huh?
+Ingrid::^Back in the day, our family business used to be a real hotspot. Everyone in town was a regular.
+Ingrid::The only reason things changed was ‘cause all that mass-production nonsense started happenin’.
+Ingrid::People decided it was more convenient to buy somethin’ slapped-together by a robot...
+Ingrid::...than wait a few couple days for a quality Grimwall product.
+Damon::$...That’s exactly my argument.
+Ingrid::But, as mucky as everything is right now, it’ll all come out in the wash.
+Ingrid::I know I can make the world appreciate us blacksmiths again!
+Damon::^How are you going to do that?
+Ingrid::Well, I’ve been introducin’ a lotta changes since takin’ over the business.
+Ingrid::For starters, expectin’ people to commission us for basic goods just wasn’t realistic anymore.
+Ingrid::I noticed the clients we *did* get always wanted somethin’ quirky. Things like armor, weapons…
+Ingrid::It made me think...if people were wantin’ novelty items, why not make novelty items our brand?
+Damon::So you turned the business into a novelty store?
+Ingrid::“A provider of novelty services”, is what it is.
+Damon::$Sounds the same to me.
+Ingrid::But lemme tell you...when I told my siblin’s about my plans, they knew just the thing to help.
+Ingrid::Auction websites!
+Damon::Eh?
+Ingrid::^Y’see, I didn’t know much about sellin’ things online, but my siblin’s...oooh, they’re very savvy with the internet!
+Ingrid::They showed me the whole one two. How to search up a site, how to make an account for our business...
+Damon::$What the hell was preventing her from learning this stuff before?
+Damon::^...And none of the owners before you had the idea to do any of this?
+Ingrid::…Their folks always discouraged them. Changin’ how things were run was seen as a betrayal of sorts.
+Damon::How so?
+Ingrid::^My family’s business has a motto: serve anyone and everyone.
+Ingrid::Appealin’ to a niche group of people meant, well...ignorin’ the rest of the world.
+Ingrid::But, the business was in a tight squeeze.
+Ingrid::‘Cause of how fast things’ve been changin’, the rest of the world had already gone and forgotten about us.
+Ingrid::If our workshop goes under, our family history does, too. So I was left with a choice....
+Ingrid::Either I sacrifice one tradition to save the rest, or the entire Grimwall legacy faces the choppin’ block.
+Damon::^I see.
+Damon::$This family sure places a lot of importance in upholding traditions.
+Ingrid::^To be honest, I felt real guilty at first.
+Ingrid::The things my siblin’s and I got up to were so weird and wacky, and completely unlike anything our relatives had done before...
+Ingrid::Then, though...my first auction happened.
+Ingrid::An old fella won one of my fireside accessories, and he drove all the way from up north to come collect it.
+Ingrid::When he first saw our workshop, his eyes got as wide as saucers, and he begged me for a tour!
+Damon::^...Sounds like you found your demographic.
+Ingrid::Teehee.
+Ingrid::Right before he left, he thanked my siblin’s and I for givin’ him an authentic blacksmith experience.
+Ingrid::And the regret I’d been feelin’ up until then....I swear on my soul it eased just a lil’ a bit.
+Ingrid::^After that, I began receivin’ a steady stream of online buyers.

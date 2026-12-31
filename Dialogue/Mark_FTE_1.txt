@@ -1,0 +1,46 @@
+Mark::...
+Damon::$…
+Damon::$...Why did I choose to hang out with this guy again?
+Mark::…
+Mark::What’s up...Damian?
+Damon::^What?
+Mark::That’s your name, right...?
+Damon::...No?
+Damon::My name is Damon. Damon Maitsu, the Ultimate Debater.
+Mark::^Oh... Damon...
+Mark::...
+Mark::Do you...know *my* name?
+Damon::^You’re Mark Berskii, the Ultimate Music Producer. You said this back when we first met.
+Mark::^...
+Mark::Do you…*like* my name?
+Damon::$What sort of question is that?
+Damon::^Uh, sure. It sounds fine.
+Mark::…Ngh. No, it doesn’t.
+Damon::What?
+Mark::^“Mark” doesn’t sound cool.
+Mark::It’s a boring, average name…for boring, average people.
+Damon::$Why ask for my opinion if you’re just going to turn it down?
+Mark::Anyone with a crappy name like that...would want to change it.
+Damon::^Then change it. You’re an adult, aren’t you?
+Mark::…
+Mark::...It doesn’t matter.
+Mark::I usually go by a nickname, anyway.
+Damon::That being…?
+Mark::^My…<gradient="HitText">online alias</gradient>.
+Mark::It’s how most people know me.
+Mark::It’s just…
+Damon::^“Just”…?
+Mark::^…
+Mark::It’s Mayhem.
+Damon::^What is?
+Mark::My name.
+Damon::Your alias is “Mayhem"? Like the noun?
+Mark::^…Yeah.
+Mark::But, at this point… It’s less of a name…and more like…a brand, sorta.
+Damon::$His alias…is a brand?
+Damon::$…
+Damon::$Hold on... If that’s true, then…
+Damon::$Was what he called a “nickname” actually…?
+>>> His stage name
+>>> His real first name
+>>> His middle name

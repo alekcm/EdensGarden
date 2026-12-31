@@ -1,0 +1,7 @@
+Damon::^Your...pants...binds your crew together?
+Jean::...Do you not see the state of my pants?
+Jean::These are ripped and tattered after many long weeks at sea… They cannot possibly hold a crew together.
+Damon::^$Worth a shot.
+>>> His boots
+>>> His headband
+>>> 

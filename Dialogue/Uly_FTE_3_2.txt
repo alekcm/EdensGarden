@@ -1,0 +1,20 @@
+Ulysses::Hmm…
+Damon::$Humming aloud to himself, Ulysses walked over to the painting on the left wall.
+Damon::$He looked it up and down, only ever pausing to scribble something in his notebook.
+Ulysses::Interesting…
+Damon::^What is it?
+Ulysses::This is a recreation of a painting excavated in Spain some sixty years ago.
+Ulysses::Apparently, the original dates back to the nineteenth century.
+Damon::...Do you recognise all of these paintings?
+Ulysses::So long as I take a close enough look, then yes.
+Ulysses::Whoever decorated this building is well versed in their European artists... There's even a Goldino painting displayed in the dorm hallways.
+Damon::Goldino…?
+Ulysses::^Agnolotti Goldino. An Italian artist from the early 16th century.
+Ulysses::His clientele were mostly high-profile figures, and his paintings were usually portraits or scenes from ancient mythos.
+Ulysses::Ironically, the subject of his best known painting is neither part of nobility or mythos...
+Ulysses::...but a young, unknown man holding a book of poetry.
+Ulysses::And a recreation of it...is displayed in the hallways outside.
+Damon::$A painting of a young man holding a book...that’s probably...
+>>> The Rabbit Painting
+>>> The Owl Painting
+>>> The Cow Painting

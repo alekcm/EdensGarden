@@ -1,0 +1,31 @@
+Kai::Sooo, anyone got ideas on how to do this?
+Wolfgang::How about we take turns picking our partners and discuss it from there?
+Jean::No need to fret. I’ve got a proposition.
+Jean::Let’s play an old and simple game of rock, paper, scissors!
+Jean::My crew and I do it all the time. Leave the decision making up to lady luck, no?
+Desmond::Sure, that could work. How would we split it up between all eight of us?
+Ulysses::Well…we could form four groups, with two pairs in each.
+Ulysses::The winners of each group share a room, as do the losers.
+Jett::Nyeh. Sounds real complicated.
+Jean::Just treat it like two separate games.
+Jean::As for groups…Mark, Jett, Wolfgang, and Ulysses can go to the right side of the room.
+Jean::Desmond, Kai, Damon and I can stay here on the left.
+Desmond::I guess it does the trick.
+Wolfgang::Mhm. Sounds great.
+Damon::^Doesn’t that make it so I can’t be paired up with anyone on the other side?
+Jean::Ngh? Is that a problem? We can switch people around if you want.
+Wolfgang::...There’s no need to worry about that. The setup is perfectly fine as is.
+Damon::…
+Jean::^Any opposition? No?
+Jean::Alright then, let’s get this underway.
+Ulysses::I’ll make sure to keep track of the final pairs.
+Damon::$We quickly split up into our two groups and went to either side of the room.
+Damon::$Desmond agreed to partner with Kai, leaving me with the pirate man.
+Jean::Gaha! You wish to challenge me?
+Damon::^Not like I have much of a choice.
+Jean::Good enough for me. No cheating, alright? Captain's honor?
+Damon::You’ve got my word.
+Damon::^$The two of us raised our fists...
+>>> Rock
+>>> Paper
+>>> Scissors

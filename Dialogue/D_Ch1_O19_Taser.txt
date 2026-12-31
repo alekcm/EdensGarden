@@ -1,0 +1,14 @@
+Damon::$Ah…a taser gun?
+Damon::$Pretty random thing to be lying around a crime scene... It definitely wasn’t in the boiler room prior to the murder, either.
+Damon::$Did that mean this taser gun was involved in the murder...?
+Damon::$On closer inspection, nothing about the gun looked particularly strange.
+Damon::$…Had it even been used? I’m pretty sure taser guns dispense some kind of wire when fired.
+Damon::$Nearby were some yellow pieces of plastic on the floor.
+Damon::$They were the same shade of yellow as the taser gun…had these originally been attached to it?
+Damon::$I can’t tell where they would fit on the gun, though…
+Damon::$...
+Damon::$…Nevermind.
+Damon::$What’s the point in making guesses...when I can just get <gradient="HitText">him</gradient> to confirm?
+Damon::$After all, someone who’s a pro at wielding guns...
+Damon::$...should know them <gradient="HitText">better than anyone else</gradient>.
+Tutorial::“<gradient="HitText">Taser Gun</gradient>” has been added to the Truth Bullet section of your Tozu Trinket.

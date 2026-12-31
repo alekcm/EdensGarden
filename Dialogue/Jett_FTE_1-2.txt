@@ -1,0 +1,13 @@
+Jett::Okay, what are we cooking?
+Damon::^…You don’t already know?
+Jett::Why would I?
+Damon::It was you who suggested we come here.
+Jett::Heh… One thing you gotta know about me is that I’m an indecisive guy.
+Jett::I can barely order at a drive-through, let alone whip up a dish out of thin air. Unless we’re counting buttered toast.
+Jett::But…*you’re* pretty smart, aren’tcha? Last I remember, smart people know how to make decisions on the spot.
+Damon::...
+Damon::…Tch, fine. I’ll decide.
+Damon::^$Alright... What should I make?
+>>> Tomatoes
+>>> Beef Stroganoff
+>>> Pasta

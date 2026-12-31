@@ -1,0 +1,19 @@
+Damon::$Half of the generator’s internals had melted away, and what still remained was almost completely singed.
+Damon::$Yeah... This was definitely the cause of the power outage.
+Damon::$What could have melted the wires, though? It looked like a bomb had gone off in there...
+Damon::^Now that I think about it, during the game tournament...
+Damon::^Taking a deep breath, I steadied my grip on the controller...
+Damon::...and pushed both joysticks as hard I could!
+Tutorial::*KA-BOOM!*
+Damon::…Huh?
+Damon::$All of a sudden, the world around me turned pitch black.
+Damon::$There had been a loud “boom” right before the blackout happened.
+Damon::$Similar to a firework going off...or someone firing a gun...
+Damon::^Did I overhear the sound of the generator being destroyed?
+Damon::$Nothing else near the dining hall could’ve made that kind of noise, I don’t think...
+Tutorial::^“<gradient="HitText">Generator</gradient>” has been added to the Truth Bullet section of your Tozu Trinket.
+Damon::$If my assumption is correct, the generator would have been destroyed around the same time the murder was committed.
+Damon::^That’s suspicious as hell... There’s no way the two events aren’t connected...
+Damon::^$But...I’m also working purely off my memory of the “boom”.
+Damon::$To be absolutely sure, I need to know when exactly the blackout occurred.
+Damon::$Was there any way for me to find that out...?

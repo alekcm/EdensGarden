@@ -1,0 +1,12 @@
+Eloise::...
+Eloise::.....
+Damon::^What?
+Eloise::...Nothing.
+Damon::Is there a problem?
+Eloise::...No.
+Eloise::...I just don’t...feel great.
+Damon::Why?
+Eloise::^I-I mean…why do you think…?
+>>> Bored
+>>> Sick
+>>> Killing Game

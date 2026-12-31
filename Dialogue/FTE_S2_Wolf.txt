@@ -1,0 +1,6 @@
+Wolfgang::Good day, Damon.
+Damon::$…
+Damon::$Should I…talk to Wolfgang?
+>>> Yes
+>>> No
+>>> 

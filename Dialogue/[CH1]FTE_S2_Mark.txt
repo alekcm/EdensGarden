@@ -1,0 +1,6 @@
+Mark::…
+Mark::…
+Damon::$Mark was sitting on the steps, gazing at the artifical clouds circling above.
+>>> Cloud gaze as well
+>>> Do something else
+>>> 

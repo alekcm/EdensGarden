@@ -1,0 +1,4 @@
+Diana::Awww! This is so cute!
+Diana::I think I’m gonna name it...hm...”Taco”! That’s a funny name, right?
+Diana::...Mmm? Is it weird to name an object?
+Tutorial::Diana liked your present.

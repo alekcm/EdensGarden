@@ -1,0 +1,25 @@
+Damon::$Inside the dining hall...chaos had erupted.
+Grace::Hand it over!
+Eloise::U...Um...!
+Damon::$Grace was screaming at Eloise, who stood cowering in the corner.
+Grace::I said hand it over!
+Wolfgang::Grace, please! You don’t even know if she actually has it!
+Grace::I’ve already ruled out the rest of you! Don’t try to stop me!
+Wenona::What, you know whose blackmail we have?
+Grace::Feh... Not everyone’s, but most people’s.
+Grace::Jett has Toshiko’s, Mark has Ingrid’s—
+Mark::That doesn’t sound like “most people”.
+Kai::H-How are you so chill!? She just revealed who you have!
+Mark::It’s not like there’s anything to hide... Ingrid’s “blackmail” is that she uses some out-of-date cleaning supplies...
+Wenona::Hm. Hardly a revelation, if you ask me.
+Ingrid::Blackmail this, blackmail that — what does it matter when people are fightin’!?
+Grace::That fencer girl has been giving me the side-eye ever since the blackmail was announced. There’s no other explanation!
+Grace::Give it!
+Desmond::H-Hey, stop that!
+Eloise::It’s okay... I’ve got it...
+Damon::$Eloise reached inside her pocket and pulled out a crumpled envelope.
+Damon::$Grace immediately snatched it out of her hands and ripped it open.
+Grace::…I was right. This is mine.
+Grace::You’d better not have shown this to anyone!
+Eloise::…
+Damon::$Grace stomped straight into the kitchen.

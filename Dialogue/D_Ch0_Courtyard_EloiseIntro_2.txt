@@ -1,0 +1,34 @@
+Eloise::A-Actually, it doesn’t focus as much on courage as people think.
+Eloise::Um... The key to fencing is the ability to predict your opponent’s moves, along with having the agility to avoid them.
+Eloise::Acting brash may get you the first move, but it’s a steady, analytical mind that secures the win.
+Damon::^That’s...kind of impressive.
+Eloise::Oh...thank you.
+Eloise::I get really excited when it comes to the subject, so I can't help but gush.
+Eva::^But I have to ask, why were you hiding from us?
+Eloise::...
+Damon::$She stood there quietly, deep in thought.
+Eloise::When I woke up...I had no idea where I was or why I was here...
+Eloise::There were several strangers around me, and they were all so panicked as well...
+Eloise::I felt like a mouse caught in a trap. Everything around me was so suffocating...
+Eloise::That’s...why I ran away immediately.
+Eloise::I really don’t like it when people can see me like that.
+Eloise::I can’t even call my mom. My phone wasn’t on me when I came to...
+Wolfgang::If it’s any reassurance, it seems my friends and I are in the same situation.
+Damon::^That’s probably the last thing she wants to hear...and since when were we friends?
+Eva::^Was there anyone with you when you woke up?
+Eloise::Yes, but...I didn’t get to talk to them before I went into flight mode.
+Eloise::Sorry...
+Damon::$So this girl is just as clueless as us...and it seems she also passed out on that train.
+Damon::$Dammit, what the hell is going on here?
+Eloise::Um... Were you the only people in that building, by the way?
+Wolfgang::Mhm. Ms. Kayura is currently introducing us to everyone else.
+Wolfgang::Would you like to join?
+Eloise::...
+Eloise::I think...I want to stay where I am.
+Wolfgang::Very well. When I meet the others, I’ll tell them to gather here. That way you won't be alone.
+Wolfgang::Also, if everyone’s together we can discuss our next course of action.
+Eloise::Yeah. I'll wait here if it makes things easier for everyone.
+Wolfgang::Many thanks, Ms. Taulner.
+Damon::$Compared to before, she looked a lot calmer.
+Damon::$Wolfgang knew how to handle the situation pretty well. Or maybe he just knows how to handle people in general.
+Damon::$...I guess it’s admirable.

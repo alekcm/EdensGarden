@@ -1,0 +1,6 @@
+Desmond::Oh, hey Damon.
+Desmond::I was actually hoping our paths would cross. There’s something I wanted to ask you.
+Damon::$Something he wants to ask me…?
+>>> Stay and listen
+>>> Walk away
+>>> 

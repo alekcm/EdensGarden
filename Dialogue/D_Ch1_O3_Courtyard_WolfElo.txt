@@ -1,0 +1,5 @@
+Wolfgang::Eloise, are you alright?
+Eloise::Y-Yeah… I just need to relax...
+Wolfgang::If you’d allow it, I’d be happy to walk you over to the room.
+Eloise::Um... It’s fine. You can go ahead without me.
+Damon::$If it were up to her, she’d be going nowhere.

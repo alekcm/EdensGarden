@@ -1,0 +1,38 @@
+Wolfgang::…
+Wolfgang::Damon...there’s another question I would like to ask you.
+Damon::^What is it now?
+Wolfgang::It’s nothing to do with Ultimate research, just my own curiosity.
+Wolfgang::You see… We’ve already discussed *when* you began debating, but...
+Wolfgang::I still have no idea *why*.
+Damon::As in, why I joined the debate club?
+Wolfgang::Yes. What compelled you down that path?
+Damon::…Haven’t I already given an answer?
+Wolfgang::Hm?
+Damon::Debate is valuable. It lets me discuss things which are meaningful to society.
+Damon::I said this ages ago, after the mock trial...
+Wolfgang::...So you did.
+Wolfgang::Hm... How strange...
+Wolfgang::You only discuss debating as it relates to broader society. Never as it relates to you as an individual…
+Damon::Not every reason needs to be personal.
+Damon::I debate because I can argue politics and ethics. What about that is hard to understand?
+Wolfgang::...
+Wolfgang::Then...let me ask a different question.
+Wolfgang::You clearly value your talent because of its worth to society...but why is that particular aspect so important to you?
+Damon::Does it really need an explanation?
+Wolfgang::Well...I can certainly provide one.
+Damon::Eh?
+Wolfgang::^I think the reason you chose to debate isn’t because of the subject matter...
+Wolfgang::...but because it elevates your voice above everyone else’s.
+Damon::$The hell? Who did he think he was?
+Damon::$Of course I debate for the subject matter! If debate *didn’t* instigate discussions that were valuable to society...
+Damon::$...I wouldn’t be pursuing it!
+Wolfgang::No need to glare. It’s nothing to be ashamed of.
+Damon::^Tch... Are you trying to undermine me on purpose?
+Damon::Don’t forget you studied law because of some random courtroom recordings.
+Wolfgang::You misunderstand. Those recordings were not why I wanted to become a lawyer.
+Wolfgang::Rather…they were a subset of the *actual* reason.
+Damon::^$Alright then…in that case…
+Damon::$If it wasn’t the recordings, his actual reason for becoming a lawyer…
+>>> Protecting the innocent
+>>> Power
+>>> His mom

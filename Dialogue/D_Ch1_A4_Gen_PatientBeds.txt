@@ -1,0 +1,3 @@
+Damon::$Patient beds were arranged next to each other like a run-of-the-mill hospital ward.
+Damon::$...There’s no way these were placed here just to enhance the room’s aesthetic, right?
+Damon::$Jeez... I really hope these sheets are clean.

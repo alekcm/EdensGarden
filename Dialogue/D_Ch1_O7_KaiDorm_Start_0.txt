@@ -1,0 +1,21 @@
+Damon::$Aside from the color scheme and a couple ornaments, Kai’s dorm looked a lot like my own.
+Damon::$Do all the dorms share a similar floor plan?
+Kai::Hey, uh…
+Kai::Before we go to sleep, I need to find something real quick.
+Damon::$Kai approached a nearby desk and reached into one of the drawers.
+Damon::$After a moment, he returned with something in his hand.
+Kai::‘K, here it is.
+Damon::^A tape dispenser?
+Damon::Why were you looking for that?
+Kai::^...Just watch.
+Damon::$Gripping the dispenser close to his chest, Kai walked over to the door.
+Damon::$There, I watched as he taped a vertical line across the floor, starting at the door and ending at the closet.
+Damon::What am I looking at?
+Kai::Um… This will act as our marker.
+Damon::A…marker?
+Kai::To divide the room.
+Kai::See where you're standing? That's your side of the room.
+Kai::This side is mine. If you step over the tape, you’ll be in my territory.
+Damon::^Are you serious? You're splitting the room in two?
+Damon::You realize this tape can't stop me from stepping over, right?
+Kai::No! Don't you dare!

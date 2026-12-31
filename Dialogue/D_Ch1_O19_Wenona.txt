@@ -1,0 +1,23 @@
+Damon::^Wenona? You’re still here?
+Wenona::Is there a problem with that?
+Damon::$Why does she need to frame everything I say in the worst light...?
+Wenona::^I’m preparing to hold a one-on-one session with Ulysses.
+Wenona::I was consulting him about something important, before we were interrupted by the announcement.
+Damon::^Is that what you were doing before the blackout?
+Wenona::Repeat that?
+Damon::...The blackout. Were you still with Ulysses when it happened?
+Wenona::You’re not speaking any sense. There was no power outage.
+Damon::^$Eh? She can’t be serious.
+Damon::$That blackout affected the *entire* building... Unless...
+Damon::^L-Let me rephrase. Where were you when the murder happened?
+Wenona::Where were *you*?
+Damon::...At Cassidy’s game tournament in the dining hall.
+Wenona::Really? Hm... Not what I expected.
+Wenona::^Ulysses and I spent this morning by the large tree. We stayed there up to and including the time of Wolfgang’s murder.
+Damon::$Sounded like she had an alibi then.
+Damon::$As for the location she mentioned...
+Damon::$I assumed this entire building complex connected to the one generator...
+Damon::$...but it made more sense for that tree area to have its own separate system.
+Damon::$Hence, why it didn’t lose power.
+Damon::$What about the courtyard, though? Was anyone there at the time of the blackout?
+Tutorial::“<gradient="HitText">Blackout</gradient>” has been added to the Truth Bullet section of your Tozu Trinket.

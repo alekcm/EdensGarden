@@ -1,0 +1,7 @@
+Damon::^Eva...what are you doing?
+Eva::What?
+Eva::I’m just standing here.
+Damon::^$...So she is.
+>>> Talk to her
+>>> Walk away
+>>> 

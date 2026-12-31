@@ -1,0 +1,20 @@
+Damon::$Standing before us, bathed in sunlight, was a massive, Romanesque courtyard.
+Grace::Finally, some sunlight!
+Damon::^This courtyard… I wonder if we can escape by climbing over the hedges.
+Damon::The hedges are tall, but if we try looking for a rope...
+Wolfgang::^I doubt it’s that easy. The devices we’re wearing will probably shock us.
+Grace::Hmph, let’s see if you’re right.
+Grace::Go on, soybean. Climb the hedge.
+Damon::^What the—?
+Toshiko::^Unfortunately, it’s pointless to climb the hedges.
+Grace::How do you know?
+Toshiko::...If you take a closer look at the sky, you should understand.
+Damon::^The...sky?
+Toshiko::^Yes. Do you see anything strange?
+Damon::…Anything strange?
+Damon::No… There’s nothing standing out to—
+Damon::Wait…huh?
+Damon::$As my eyes tried to adjust to the glare of the sun, I noticed it.
+Damon::$The shape of the clouds...weren’t normal at all.
+Damon::$No... It’s almost as if...they were *concave*.
+Eva::The sky...is curving inwards.

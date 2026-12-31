@@ -1,0 +1,60 @@
+Jean::Glad to see you’re alright, kid.
+Toshiko::Of course I’m alright!
+Jean::You gave everyone a scare, running away like that.
+Jean::I really thought we could catch you, but...
+Toshiko::How fortunate that the door came equipped with a lock.
+Jean::*Sigh*
+Toshiko::However, it was all worth it. Look at these people I befriended during my exploration!
+Jean::...I’ll give credit where credit’s due. You came back with plenty o’ spoils.
+Toshiko::Hehe...
+Grace::Oi, I want to talk for a sec!
+Jean::Huh?
+Grace::You’re a pirate, right?
+Grace::“Shiver me timbers”! “Ahoy matey”! That kinda pirate, right?
+Jean::...Ngh!
+Grace::Heh?
+Jean::I’m not a pirate, I’m a <gradient="HitText">ship captain</gradient>. There’s a huge difference!
+Damon::$Huh? A ship captain?
+Eva::You don’t need to be so loud. She was just asking a question.
+Jean::“Just” a question?
+Jean::Hah. For guys like me, that “pirate” nonsense is a tired stereotype.
+Jean::Pirates live off stealing and causing trouble. We ship captains are nothing like those low lives!
+Damon::^If you’re not a pirate, then...explain the clothes.
+Jean::Ngh? Do these look like the clothes of a pirate to you?
+Damon::Maybe not a real one, but an exaggerated stereotype, sure.
+Jean::...!
+Wolfgang::^It's...probably best you leave this man alone. I take it he's dealt with our kind before.
+Jean::Tch...
+Jean::I never like to soil the mood, but a man can only stand so much.
+Jean::...Sorry for losing my cool.
+Damon::^Okay, whatever... You said you were a ship captain, right?
+Damon::$This guy was acting weird, but I wanted to get more out of him.
+Damon::$I never pictured a ship captain receiving an invitation from Eden’s Garden Academy, especially not someone like this guy.
+Jean::^Hmph, that’s right...
+Jean::I know the seas like the back of my hand — every river and waterway within the north and southern waters.
+Jean::I’m the king of the seas, hero of the storms... I am Jean DeLamer!
+None::
+Damon::$“King of the seas”? “Hero of the storms”?
+Damon::$Do people actually call him that? Or did he come up with those names himself?
+Eva::You know every river and waterway? Is that really true?
+Jean::Yep, I’ve studied every map I possibly can.
+Jean::‘Course, I haven’t actually been *everywhere*.
+Jean::According to a stingy little thing called “border patrol”, that’s known in some parts as “trespassing”.
+Jean::I may be king of the seas, but I’m not above the law! Gwahaha!
+Eva::...I suppose that’s good enough.
+Jean::Either way, it’s not like it matters much here. From the looks of it, we’re nowhere near the ocean.
+Jean::...Fortunately, life as a captain has accustomed me to the unexpected.
+Jean::You lads can trust in me. I will protect you as if you were my own crew!
+Damon::^Protect? Protect us from what?
+Jean::I suppose...from whoever put these wrist watches on us.
+Jean::Then again, there doesn’t seem to be anyone else in this place apart from us.
+Jean::Guess that means our only obstacle is finding an escape. Not too big of an ask, ay?
+Jean::All we need to do is find where we entered, then voilà! Sweet freedom!
+Damon::$For such a simple conclusion, he sure was making a big deal out of it.
+Wolfgang::^It may interest you to know that people are gathering outside the building Ms. Kayura explored.
+Wolfgang::We want everyone together so we can discuss what to do next... Would you like to join?
+Jean::Always good to keep people on the same wavelength. See you there, mate!
+Grace::Pft...
+Grace::That guy’s a prick... Not at all what I expected...
+Damon::$Funny. He was every bit as dumb as his appearance.
+Damon::$What was the academy thinking, inviting someone like him...?

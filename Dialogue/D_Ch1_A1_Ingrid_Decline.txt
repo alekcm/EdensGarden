@@ -1,0 +1,6 @@
+Damon::^No thanks.
+Ingrid::Mmm, what a shame. It coulda’ been fun.
+Damon::Having “fun” isn’t a priority of mine right now. I’m focused on investigating and figuring out what’s happening.
+Damon::It doesn’t help that we have so little information to begin with.
+Ingrid::You ought to relax a little. Getting yourself worked up won’t help anyone.
+Damon::I’m fine, thanks.

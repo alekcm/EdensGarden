@@ -1,0 +1,8 @@
+Damon::...Fine.
+Wolfgang::Hm... Let's see here...
+Damon::^$Wolfgang spent the next few minutes...asking me if I was good at video games.
+Damon::$That's definitely not where I expected the conversation to go...
+Tutorial::Would you like to give Wolfgang a present?
+>>> Yes
+>>> Not really
+>>> 

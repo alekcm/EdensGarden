@@ -1,0 +1,15 @@
+Tozu::First of all, I see you have noticed the new map feature.
+Tozu::Well done for being on the ball! As a token of appreciation, allow me to introduce its sister feature…
+Tozu::...the <gradient="HitText">Rules and Regulations</gradient>! Any self-respecting game needs them, after all.
+Damon::$Rules...and regulations?
+Tutorial::*Beep beep beep*
+Tutorial::1. All Students, or unwilling participants of the Killing Game, must live at Eden’s Garden Academy until the Headmaster grants them release.
+Tutorial::2. Students are not allowed to vandalize any official Killing Game property, such as the cameras and the Tozu Trinkets. Exceptions may apply.
+Tutorial::3. Students are prohibited from harming Tozu or Mara. Students will not be harmed if they obey the Rules and Regulations.
+Tutorial::4. Any Student who is responsible for another Student’s death is considered <gradient="HitText">"Blackened"</gradient>. All other Students are considered <gradient="HitText">"Spotless"</gradient>.
+Tutorial::5. Once a Student is killed, a Class Trial will begin shortly thereafter. Participation is mandatory for all surviving Students.
+Tutorial::6. At the end of the Class Trial, a vote will take place to determine who is the Blackened. All Killing Game participants will have one vote.
+Tutorial::7. If the majority vote goes towards a Blackened Student, then they alone will be executed, and the Killing Game will continue for all remaining Students.
+Tutorial::8.  If the majority vote goes towards a Spotless Student, then all Spotless Students will be executed, and the remaining Blackened will be granted release.
+Tutorial::9. Students who violate the Rules and Regulations will be punished accordingly.
+Tutorial::10. New rules may be added at any time and will come into effect immediately.

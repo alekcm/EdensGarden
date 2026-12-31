@@ -1,0 +1,37 @@
+Damon::^I’ll go get the ingredients. You can take out the equipment.
+Jean::Sounds like a plan.
+Damon::^$Jean turned his back to me and began sorting through the cabinets.
+Damon::$…
+Damon::$I opened the pantry door and began to search the shelves for fruit.
+Damon::$Within moments, my eyes landed on a basket of pears.
+Damon::$Hm... They feel soft when I touch them...
+Damon::$On the other side of the kitchen, Jean still stood with his back to me — absorbed in a cord he was trying to untangle.
+Damon::$Alright. Now's my chance.
+Damon::$Keeping my eyes on him, I grabbed one of the pears and squished it in my hand.
+Damon::$Then, I drew my arm back...
+Damon::$…and threw the pear at Jean!
+Tutorial::Splurt!
+Damon::^...
+Damon::…...
+Damon::<gradient="HitText">W...What...?</gradient>
+Damon::^$Just as the pear was about to hit him, Jean spun around on the spot…
+Damon::$…and, without even blinking…caught the fruit with one hand.
+Jean::...
+Jean::...Why did you throw a pear at me?
+Damon::^-I-I....
+Jean::^...
+Jean::Ahh, that’s right. Friendly fire.
+Jean::Gahaha! A good effort, mate, but you’ll have to try harder than that to one-up me!
+Damon::^...
+Jean::Mm? What is it?
+Damon::H...How did you move so fast? How did you *hear* me!?
+Jean::A ship captain’s always gotta be ready for anything.
+Jean::Wouldn’t wanna be slow on the draw when the weather decides to be unpredictable — I learnt that the hard way.
+Damon::...Like when you got thrown overboard?
+Jean::Hah, so you do remember.
+Damon::Only because you alluded to it.
+Jean::Well, regardless...case in point, ey?
+Damon::...
+Damon::No... There’s a world of difference between being a ship captain and...doing what *you* just did.
+Jean::I’d say it all stems from the same school of thought.
+Damon::$That doesn’t even make any sense!

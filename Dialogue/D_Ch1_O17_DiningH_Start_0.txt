@@ -1,0 +1,27 @@
+Damon::^…Eh?
+Cassidy::^Bargain bin, right on time! We’ve almost finished setting up!
+Damon::$The original furniture had been stacked and pushed to the walls, making room for a totally unexpected scene.
+Damon::$Sofas arranged around a massive TV...an impressive looking DJ pad flashing colorful patterns...
+Damon::$...and loudspeakers almost everywhere I looked.
+Damon::$When Jett mentioned equipment, I imagined a handheld console...something tiny that could be won from the gachapon...
+Damon::$Anything but…this.
+Jett::Rehe… Impressed, are you?
+Damon::^Where did you find this stuff?
+Jett::Where d’ya think? Mark’s bro-cave!
+Damon::His…dorm?
+Mark::…Yeah.
+Damon::$The hell? Did that also include the TV?
+Cassidy::^If you think that’s cool, you should check out my room. It’s got a whole arcade machine!
+Jett::Pft…what’s an arcade machine to a race car bed?
+Damon::$...
+Damon::$And yet, perhaps even more curious than the equipment…
+Damon::$…was <gradient="HitText">her</gradient>.
+Eva::...
+Damon::^...Here for breakfast, Eva?
+Cassidy::We’ve already had it!
+Damon::“We”?
+Cassidy::Obviously, us tournament hosts.
+Cassidy::Eva helped the guys and I set everything up. For her contributions, she has been bestowed the title of...
+Cassidy::“Honorary Host”!
+Damon::Really?
+Eva::^It looked like they needed an extra pair of hands.

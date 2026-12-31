@@ -1,0 +1,23 @@
+Kai::There’s no one here… A-Are the others still searching their closets?
+Kai::If they found something, I don’t know why they’d run off without telling us first…
+Damon::^If it *was* one of them, we should have heard a door opening…
+Kai::Y-Yeah...
+Kai::Um, maybe…we could peek inside one of the closets?
+Kai::J-Just to make sure, y’know?
+Damon::…
+Kai::Uh…hello? Damon…?
+Damon::^$I couldn’t focus on anything he was saying.
+Damon::$My attention was concentrated entirely…
+Damon::$...on <gradient="HitText">that place</gradient>.
+Damon::^Those footsteps…sounded like they came from the boiler room.
+Kai::^Hold on, I don’t—
+Kai::H-Hey, what are you doing!?
+Damon::$His words were barely comprehensible.
+Damon::$I couldn’t hear anything. I couldn't even think.
+Damon::$All my brain could register was the tightening in my chest.
+Damon::$Suddenly, my legs began moving forward.
+Damon::$It’s like my body was possessed — under the control of something completely ambivalent to reason.
+Damon::$…My heart.
+Damon::$My heart was puppeting my every move.
+Damon::$It brought me to the door, told my hand to turn the knob…
+Damon::$And then…I was inside.

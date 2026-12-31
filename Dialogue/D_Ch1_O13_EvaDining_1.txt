@@ -1,0 +1,25 @@
+Damon::$She tore the envelope, and the photo it contained, to shreds...and then flushed everything down the sink.
+Wolfgang::...
+Wolfgang::Eva, Damon...why were you two late?
+Damon::^Is this an interrogation?
+Wolfgang::We need to keep track of everyone to make sure they’re not in any danger.
+Wolfgang::Besides, you shouldn’t be slinking off to strange corners of the building, especially with all the suspicion you’re already under.
+Eva::^Ugh.
+Damon::^We were just discussing the blackmail motive in private. That *is* what you told everyone to do, right?
+Wolfgang::Ah... Yes, I did.
+Damon::Then there should be no problems.
+Wolfgang::…
+Damon::Hmph.
+Damon::^$Pleased by Wolfgang’s look of defeat, I redirected myself to the pantry.
+Damon::$As I weighed up what to eat, ignoring the golfer girl still heaving over the sink nearby...
+Tutorial::*Bang!*
+Damon::$The entrance doors flung open, and an energetic voice broke the silence.
+Cassidy::Hey guys!
+Damon::$Slung over Cassidy’s shoulder was a bright red carry bag.
+Damon::$Following right behind her, with a carry bag of his own…
+Jett::Yo!
+Eloise::…
+Grace::…
+Cassidy::Huh? What’s the matter? You all look super down in the dumps.
+Grace::Tch... Just forget about it...
+Cassidy::If you say so.

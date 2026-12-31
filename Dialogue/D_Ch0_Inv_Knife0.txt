@@ -1,0 +1,3 @@
+Damon::$A bloody knife lay next to the victim.
+Damon::$It's safe to say that this must be the murder weapon.
+Tutorial::"<gradient="HitText">Bloody Knife</gradient>" has been added to the Truth Bullet section of your trinket.

@@ -1,0 +1,24 @@
+Damon::$As more panicked shouts filled the corridor, Eva silently walked over to the body.
+Grace::Oi, what are you doing?
+Eva::...
+Damon::$Ignoring Grace’s question, she crouched down beside the dead girl...
+Damon::$...and poked her in the face.
+Wenona::What the—!?
+Grace::T-The fuck is wrong with you!? Stop that!
+Eva::It’s not real.
+Grace::Eh...?
+Eva::This girl...
+Eva::She’s just a <gradient="HitText">dummy</gradient>.
+Damon::$A...dummy?
+Cassidy::Nuh-uh, that’s definitely a real body!
+Kai::D-Didn’t you just say you were a liar? Why should we believe you!?
+Eva::If you don’t believe me, inspect it yourself.
+Kai::...
+Cassidy::...
+Jean::...*Sigh*.
+Jean::If no one else is offering, I can do it.
+Damon::$Wait, *him*?
+Jean::Well? How does that sound to everyone?
+Damon::$He turned to look at each of us.
+Damon::$I had my reservations, but when his gaze met mine, my lips instantly sealed shut.
+Damon::$The look he gave me... It was unexpectedly intense.

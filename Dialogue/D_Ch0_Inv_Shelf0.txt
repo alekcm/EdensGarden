@@ -1,0 +1,3 @@
+Damon::$The shelf was packed with an assortment of towels.
+Damon::$I briskly inspected them, lifting each towel to check for anything underneath.
+Damon::$Many had gathered dust, but that was it. Nothing looked suspicious about them.

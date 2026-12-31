@@ -1,0 +1,6 @@
+Damon::$Giving in to my frustration, I bickered with Cassidy over who was more appropriately dressed.
+Damon::$...Did I really let her provoke me into a conversation?
+Tutorial::Would you like to give Cassidy a present?
+>>> Yes
+>>> No
+>>> 

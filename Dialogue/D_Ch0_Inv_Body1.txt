@@ -1,0 +1,3 @@
+Damon::$If the victim died from blood loss, what does that say about the killer?
+Damon::$Did they want her to die that way just so she could suffer a slow death?
+Damon::$That’s really messed up.

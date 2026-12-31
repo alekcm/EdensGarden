@@ -1,0 +1,14 @@
+Jean::I admire Jett and Cassidy’s vigor. Bringing people together in times like these is no easy task.
+Jean::Those two would make fine additions to my crew. Especially Cassidy.
+Jean::Much as I love my mates, too much testosterone can be a problem...
+Damon::^You have no women in your crew?
+Jean::Strangely enough, no.
+Jean::It's 'cause my crew is... hmm, what do people say...? "YMCA at sea"?
+Jean::...Eh, I don't understand any of it.
+Damon::...
+Jean::^Anyway, that game tournament sounds like a mighty fine idea.
+Jean::There’s just one issue I have...
+Damon::$One issue...?
+>>> Question him
+>>> Walk away
+>>> 

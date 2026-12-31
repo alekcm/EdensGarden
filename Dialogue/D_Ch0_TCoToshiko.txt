@@ -1,0 +1,18 @@
+Toshiko::You’re late.
+Damon::^You’re waiting?
+Grace::Only cause the gremlin insisted. I didn’t even realize you fell behind until she said something.
+Wolfgang::I’m ashamed to say the same...
+Damon::...
+Eva::^By the way, what are the others doing right now?
+Toshiko::Exploring something else...probably.
+Damon::^You don’t sound very sure of yourself.
+Toshiko::Hmph. They had the nerve to tell me to “stay put” while they inspected the area.
+Toshiko::If they don't want me exploring, then I suppose I’ll explore by myself!
+Damon::$Alright... Sounds like she just wanted to show off.
+Grace::^Who cares about that? The guy’s here now, let’s go already!
+Toshiko::Yes...and then the others will realize their foolishness...
+Toshiko::Onwards, to the great outdoors!
+Damon::$The little girl turned to face the door, but instead of pushing it open...
+Damon::$...she reached for a lock I hadn’t even noticed before.
+Tutorial::*Click*
+Damon::$The door opened with a long, shrill creak...and we finally saw what was waiting outside.

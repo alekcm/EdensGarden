@@ -1,0 +1,21 @@
+Kai::Damon, hey! Are you excited for the tournament tomorrow?
+Damon::^...Not really. I’m planning to just skip it entirely.
+Damon::I’ve never played those types of games, anyway.
+Kai::Seriously? *Never*? You’re so boring!
+Damon::$It’s not like it was by choice...
+Kai::^Well, since you’ve never played a fighting game before, that’s all the more reason to try now, right?
+Kai::...Come on! You gotta come to the tournament!
+Damon::$He’s...being oddly persistent about this.
+Damon::^...Fine, I’ll go.
+Damon::But in return...
+Damon::...I get to share the bed.
+Kai::The bed? Ouch. You drive a hard bargain.
+Kai::*Sigh*... Alright, deal... Just…don’t do anything weird, okay?
+Damon::Wouldn’t dream of it.
+Damon::^$If it meant no longer sleeping on the sofa, then I could handle whatever tomorrow had in store.
+Damon::$Kai, though... His excitement almost made me feel bad.
+Damon::$After all, no matter how many parties you throw, or how many people you try to befriend...
+Damon::$…it won’t bring you any closer to escaping the killing game.
+Damon::$If anything, it’s the perfect opportunity for a would-be murderer to earn people’s trust.
+Damon::$This game tournament wasn’t a bonding experience...it was the <gradient="HitText">illusion</gradient> of one.
+Damon::$And the other students had fallen for it hook, line, and sinker.

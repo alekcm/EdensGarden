@@ -1,0 +1,21 @@
+Damon::$As a million questions rattled away in my mind, I followed Eva out of the boiler room.
+Damon::$…
+Damon::^Actually, Eva...before we go upstairs…
+Damon::It’s probably worth checking out the storage closets first.
+Eva::Why?
+Damon::I found something in the boiler room that might be related to them.
+Damon::$Judging by the length...I think it’s an <gradient="HitText">extension cord</gradient>.
+Damon::$But, what the hell happened to the other end of it?
+Damon::$There was no internal plug, just a frayed tip lined with a black substance.
+Damon::$Had the internal end been severed off...and the cord burnt after?
+Damon::$I didn’t see this cord in the boiler room earlier, so it probably came from someplace else. One of the storage rooms, maybe…
+Damon::That extension cord...we should confirm if it did indeed come from a storage closet.
+Eva::Okay.
+Eva::...But first, I want to talk to Cassidy.
+Damon::You want to talk to *her*?
+Eva::Yes. I want to talk to her.
+Eva::Is that bad?
+Damon::She wasn’t much help last investigation.
+Eva::Well, any help is better than no help.
+Damon::...Fair.
+Damon::^$Alright... I’ll talk to Cassidy first, and then I’ll investigate the storage closets on this floor.

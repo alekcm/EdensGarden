@@ -1,0 +1,11 @@
+Damon::My name is Damon. Damon Maitsu.
+Ulysses::...
+Ulysses::Zzzz…
+Damon::$He fell asleep again!?
+Damon::^$After some trial and error, I managed to snap Ulysses back awake.
+Ulysses::...Ah...yes... Damon Maitsu.
+Damon::^Mhm.
+Tutorial::^Would you like to give Ulysses a gift?
+>>> Yes
+>>> No
+>>> 

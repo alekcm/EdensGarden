@@ -1,0 +1,8 @@
+Damon::$I discussed the blackmail motive with Desmond, curious to see what I could extrapolate from his replies.
+Damon::$He condemns Tozu, that much is obvious.  And he *really* wants everything to resolve peacefully.
+Damon::$No comment on his own stakes in the situation, though...
+Damon::$He’s clearly nervous about his blackmail, given what I overheard earlier...but it seems he won’t talk about it now that I’m here.
+Tutorial::Would you like to give Desmond a present?
+>>> Yes
+>>> No
+>>> 

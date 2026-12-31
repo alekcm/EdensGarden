@@ -1,0 +1,13 @@
+Damon::$Ignoring Wenona, I treated myself to one of the snacks in the fridge.
+Wenona::...
+Wenona::There’s still some food on your face.
+Damon::^I-Is there?
+Wenona::On your left cheek.
+Damon::$...Crap.
+Damon::^$Using the fridge’s reflective surface as my mirror, I wiped my cheek with the back of my hand.
+Wenona::...
+Damon::^...
+Tutorial::^Would you like to give Wenona a present?
+>>> Yes
+>>> No thanks...
+>>> 

@@ -1,0 +1,54 @@
+Damon::$Toshiko and Ingrid had retreated under the bandstand at the center of the courtyard.
+Damon::$The larger girl was comforting the smaller girl, who’d completely hidden her face behind her fan.
+Toshiko::*Sob*… *Sob*…
+Damon::$…
+Damon::^Hey…have either of you been investigating?
+Toshiko::I...Investigating?
+Damon::$Toshiko lowered her fan to reveal a pair of puffy eyes.
+Toshiko::I...I don't know! What are you expecting me to do?
+Damon::…To look for clues.
+Toshiko::C-Clues?
+Toshiko::How am I meant to do that? It's not like I've had to solve a murder before, you know!
+Ingrid::^Er…
+Ingrid::My hands have been a bit full, so…no luck findin’ any clues.
+Damon::$I can see why.
+Eva::Okay, well… Did you at least notice anything suspicious this morning?
+Eva::It could be a person acting odd, or a strange sound…that’s what most real-life testimonies talk about, anyway.
+Ingrid::Hmm…a person actin’ odd?
+Ingrid::Maybe not *at the time*…but lookin’ back, it definitely seems a little strange.
+Ingrid::Do you wanna tell them, Toshiko?
+Toshiko::*Sniff*…
+Toshiko::Okay…fine…
+Toshiko::Um… This morning…I saw <gradient="HitText">Wolfgang</gradient>.
+Damon::^H-Huh?
+Eva::…When did you see him?
+Toshiko::…In the dorm hallway, on my way back from the pharmacy.
+Damon::$The dorm hallway…?
+Toshiko::Just as I was about to enter my room…I saw Wolfgang leave his.
+Toshiko::Oh...Wolfgang...
+Toshiko::What a coincidence, running into each other like this.
+Wolfgang::Are you already on your way to the tournament, Ms. Kayura? It’s rather early...
+Toshiko::O-Of course not. A professional like myself knows better than to attend some silly party.
+Wolfgang::Right. My apologies.
+Toshiko::...What about you? Are you going to the tournament?
+Wolfgang::...
+Wolfgang:: …That's correct. I'm going to the tournament.
+Wolfgang::I'm just heading to the laundry room right now. There’s a batch of clothes I accidentally left behind in there.
+Damon::Wolfgang said he was going to attend the tournament...?
+Eva::Yesterday he told everyone he was too busy to attend.
+Toshiko::I assumed he’d changed his mind. I had no reason to question him...
+Ingrid::Mhm, I heard bits and pieces of their conversation from inside my dorm. The whole thing couldn’t have lasted longer than a minute.
+Ingrid::Toshiko and I are bunk buddies by the way — thought I’d mention that in case Damon didn’t know.
+Damon::...Okay. Thanks.
+Ingrid::^Anyways, when I heard what Wolfie said, my first thought was: “Leftover clothes? I don’t remember any leftover clothes!”.
+Ingrid::But, I figured I must’a been misrememberin’ — what with my achin’ head and all.
+Damon::^Aching head…?
+Ingrid::Hmph. I was sufferin’ a terrible headache this mornin’.
+Ingrid::Couldn’t even see two steps in front of me, let alone get up from my bed!
+Toshiko::T-That’s why I had gone to the pharmacy… I was hoping to procure some medication for Ingrid…
+Ingrid::*Sigh*… Not my proudest moment, I’ll admit…but I knew I could trust Toshiko with the job.
+Eva::^Do you know what time the interaction with Wolfgang happened?
+Ingrid::Mmm…10 past 8, I think?
+Ingrid::The conversation happened just a lil’ after the morning announcement, that I can tell you with confidence!
+Toshiko::Y-Yes…10 past would make sense…
+Toshiko::When the announcement initially played, I was just about to leave the pharmacy.

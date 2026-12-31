@@ -1,0 +1,3 @@
+Damon::$A camera hung from the roof of the passageway.
+Damon::$No matter where I stood in the room, it swiveled around to look at me.
+Damon::$Must be equipped with a motion detector...

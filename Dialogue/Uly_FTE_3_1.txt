@@ -1,0 +1,6 @@
+Ulysses::Um...
+Ulysses::If it’s not too much to ask... Could we…go to the dining hall?
+Damon::^Feeling hungry?
+Ulysses::Nothing like that. I’d just like to look at the paintings.
+Damon::Oh... Sure.
+Damon::^$Ulysses and I made our way over to the dining hall.

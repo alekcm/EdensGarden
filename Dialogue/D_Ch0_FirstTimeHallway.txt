@@ -1,0 +1,8 @@
+Damon::$The upper floor was in a lot better condition than the one below....but that wasn't saying much.
+Damon::$Water stains covered some parts of the walls and ceiling. I could only guess a pipe had broken and started leaking.
+Damon::$There didn't seem to be any mold, at the very least.
+Eva::...
+Eva::The room with the unconscious man should be above and adjacent to that boiler room.
+Eva::That means it must be on the other side of this hallway, correct?
+Damon::^Yeah, given we walked *away* from the boiler room to get here.
+Eva::Alright. Let’s investigate.

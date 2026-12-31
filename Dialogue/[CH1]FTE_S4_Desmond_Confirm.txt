@@ -1,0 +1,12 @@
+Damon::^And a ‘painted bunting’ is...?
+Desmond::Uh, it’s a type of bird. They’re pretty uncommon where I’m from.
+Desmond::Their coloring is kinda similar to macaws. You know, those fancy red and blue parrots?
+Damon::I see.
+Damon::^$Desmond told me about the various animals he has seen while hiking.
+Damon::$I suppose it would make sense that he has an interest in animals. A good marksman would need to have a sharp eye...
+Damon::$...especially for things that move.
+Damon::$Then again, didn’t he say he doesn’t shoot moving targets?
+Tutorial::Would you like to give Desmond a present?
+>>> Yes
+>>> No
+>>> 

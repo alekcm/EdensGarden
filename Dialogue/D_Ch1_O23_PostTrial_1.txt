@@ -1,0 +1,67 @@
+Tozu::I mean, seriously? “Ultimate Liar”? Talk about on the nose.
+Tozu::No...Eva is just as much of a kidnapee as the rest of you.
+Grace::Shut up! You let her get away with breaking the rules — that's proof enough you're in cahoots!
+Kai::H-Huh? E-Eva broke the rules!?
+Grace::Yeah, when she <gradient="HitText">blew up school-fucking-property</gradient>!
+Grace::Why the fuck was I punished for chucking a rock at a camera, but Eva wasn't punished for destroying a fucking generator!?
+Desmond::Shit... Is Eva the "exception" that rule was talking about...?
+Grace::What!?
+Damon::$Desmond tapped the screen of his trinket and conjured a familiar square-shaped hologram.
+Damon::$With a few swipes of his finger, he located the killing game's rules.
+Desmond::...Okay, yeah. Everyone, take a look at the second rule.
+Tutorial::"2. Students are not allowed to vandalize any official Killing Game property, such as the cameras and the Tozu Trinkets. Exceptions may apply."
+Desmond::Do you see how it says "exceptions may apply" at the end?
+Desmond::Since Eva wasn't punished for breaking the generator...could that mean she counts as an exception?
+Grace::A-Are you gonna explain how? Or are you just trying to be a fucking contrarian!?
+Desmond::W-Well, if I had to make a guess...
+Desmond::...it's probably because Eva destroyed the generator while committing a murder.
+Grace::Eh!?
+Ingrid::Are you sayin' Eva has special privileges...!?
+Eloise::Um... I-I think it's more like...her method of murder was what destroyed the generator.
+Eloise::Meaning...the generator is...technically tied to Wolfgang's death...
+Desmond:: ...Yeah. Which is why Eva was excused for breaking it.
+Jett::Y-Yo! That can't actually be the reason, can it!?
+Tozu::Hm, hm, hmm...
+Tozu::And if it were...?
+Jett::W-Wha!?
+Grace::Y-You!
+Jean::I see... Eva believed she would count as an exception to the rule...
+Jean::...which is why she didn't take any steps to avoid destroying the generator.
+Mark::She risked getting shot in the head...over something she just *assumed*?
+Jean::...Nah. With how confidently Eva executed the murder, she must've known *for sure* she wouldn't be penalized.
+Jean::...How about it, Tozu? Did you ever share that information with her?
+Tozu::Phuhu... A desperate killer is much like a hungry seagull, ready to pounce upon the slightest crumb of substance.
+Tozu::The mere implication of a loophole ignites their senses, and they, as desperate people always do...
+Tozu::...will shred their dignity in pursuit of confirmation.
+Tozu::So, to answer your question...yes, Eva approached me with the same questions your friends are asking now.
+Tozu::And yes, I confirmed her suspicions were true.
+Kai::S-Seriously!? That's so unfair!
+Tozu::"Unfair"? Answering a reasonable question is far from unfair.
+Tozu::Have you never asked a professor for help on an assignment? Sure, your professor won't do the work for you...
+Tozu::...but they'll be happy to clear up any confusion you might have.
+Eloise::T-Then...why did Eva say...y-you made her kill Wolfgang?
+Eva::…
+Tozu::Hmm, hmm~
+Tozu::I suppose you could say…Eva and I made a deal.
+Jean::A deal? What kind of deal?
+Tozu::A deal...to <gradient="HitText">begin the killing game</gradient>.
+Toshiko::E-Eh!?
+Tozu::In exchange for agreeing to perform the first kill, she would receive a special perk.
+Tozu::The traitor perk!
+Kai::W-What do you mean, “traitor perk”!?
+Eloise::Is it...the tablet Eva has?
+Eloise::I-I mean...she...refused to show it to us when we asked...
+Eva::...
+Tozu::Mind you that a host cannot simply *hand over* a traitor perk to anyone who asks.
+Tozu::For a student to be eligible for a perk, they must first <gradient="HitText">earn it</gradient>.
+Ulysses::W-What do you mean by “earn it”...?
+Tozu::...Do you recall that little tidbit I shared with you about the pharmacy?
+Tozu::You know, the one about a secret lurking inside?
+Tozu::You see... A <gradient="HitText">very interesting secret</gradient> is lurking beyond this door.
+Wenona::That secret... Were you referring to the traitor perk?
+Tozu::Indeed I was!
+Tozu::Phuhuhu... When I said a very interesting secret was lurking inside, I meant that quite literally.
+Tozu::The only thing separating you from the perk was a few inches of stainless steel and a PIN pad!
+Ingrid::...PIN pad?
+Ingrid::Oh gosh! You’re talking about that big door I found tucked behind a shelf!
+Jean::I see...it was hiding the traitor perk all along...

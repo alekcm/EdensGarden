@@ -1,0 +1,31 @@
+Toshiko::...
+Damon::$The moment the little girl spotted me, a scowl appeared on her face.
+Damon::^What’s that expression for?
+Toshiko::Hmph.
+Toshiko::...
+Damon::^$She went quiet for a moment, seemingly mulling over something in her head.
+Toshiko::...
+Toshiko::Doesn’t this place make your blood run cold, Mochi?
+Damon::^…Mochi?
+Toshiko::It’s a nickname. Does it not suffice?
+Damon::You can just call me by my name. Not some dumb alias.
+Toshiko::How rude. Don’t you understand how layered it is? It’s a reference.
+Damon::To what?
+Toshiko::To you, silly.
+Toshiko::You’re cold on the outside, yet perfectly soft on the inside.
+Toshiko::Oh, and you melt a lot, too.
+Damon::That’s surprisingly surface level.
+Damon::Also, what you’re describing sounds more like ice cream.
+Toshiko::…Not everything in life has to be deep.
+Toshiko::Simplicity is the key to living, Mochi.
+Damon::$Aren’t you the one who called it “layered”?
+Toshiko::More importantly, does this place not frighten you to your core?
+Toshiko::It reeks of sickness and disease. This is a place where people live out the rest of their days.
+Toshiko::Oh, and the cold injections. They are ever so sharp. I can almost feel the pain now.
+Damon::You mean…needles?
+Damon::Don’t tell me, you’re scared of *needles*?
+Toshiko::Huh? No, that’s not what you were supposed to—
+Toshiko::—I-I mean...of course not! Wherever did you get that idea?
+Toshiko::Needles? Haha! I’m not scared of silly things like that!
+Damon::$Heh. Her face tells a different story.
+None::^

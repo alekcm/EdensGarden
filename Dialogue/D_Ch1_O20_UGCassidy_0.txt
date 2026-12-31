@@ -1,0 +1,50 @@
+Cassidy::Hmm… Hmm…
+Damon::$Cassidy was pacing around the hallway with a finger on her chin, seemingly doing nothing.
+Cassidy::...Hmm?
+Cassidy::Oh, hey guys!
+Cassidy::Sorry for not noticing you sooner, I was performing a <gradient="HitText">super sweep-down</gradient> of this here hallway!
+Damon::$That’s a lot of words for “wandering around aimlessly”.
+Eva::Can you put your sweep-down on hold? I have a really important question.
+Cassidy::Let’s hear it!
+Cassidy::Just don’t drag it on too long, k? Gotta finish my sweep-down before time’s up!
+Eva::Do you remember who attended the tournament?
+Cassidy::The game tournament? Huh...
+Cassidy::Everyone who was slated to join kept their word, so we had a full house.
+Cassidy::There were eight people in total: Jett, Mark, Grace, Jean, Kai…and the three of us.
+Eva::Hmm…
+Damon::^Something on your mind?
+Eva::Well…since the murder happened in the boiler room…
+Eva::Wouldn’t that mean everyone in the dining hall has an alibi?
+Cassidy::^Ooo, that’s a good point!
+Damon::$I didn’t even think of that. She’s totally right.
+Eva::Also, since we split into pairs while investigating those rooms down the hall, every pairing can vouch for each other.
+Damon::^Right, we all split up… What were the groups again?
+Cassidy::Jett and I explored Storage Closet B!
+Damon::Storage Closet B?
+Cassidy::Mhm, that's what it’s called on the map.
+Damon::^$Does she mean the map of the Tozu trinket?
+Damon::$I activated my trinket, and sure enough…
+Cassidy::See? Storage Closet B!
+Cassidy::There’s also Storage Closet A, Storage Closet C, and Storage Closet D.
+Cassidy::Those are definitely the rooms we explored!
+Damon::^…I see.
+Damon::In that case, Kai and I must have explored Storage Closet C.
+Damon::I remember it clearly…. The two of us checked the closet *above and opposite* the one Cassidy searched.
+Damon::According to this map, the only closet to fit those perimeters…is Storage Closet C.
+Eva::Grace and I investigated the closet directly next to Damon’s, so we must have been inside Storage Closet A.
+Damon::…Which leaves Mark and Jean with Storage Closet D.
+Damon::Yeah… That makes sense.
+Tutorial::^“<gradient="HitText">Storage Closets</gradient>” has been added to the Truth Bullet section of your Tozu Trinket.
+Cassidy::Hm… Hmmm…
+Cassidy::You know, Damo… Since you’re here…
+Cassidy::What’s the deal with you and the boiler room?
+Damon::^What?
+Cassidy::When Kai told us party peeps about Wolfie, he said you two went inside the boiler room.
+Cassidy::The heck did you do that for? You were supposed to check out the storage closet!
+Damon::…You’re not casting suspicion on me, are you?
+Cassidy::Me? No way!
+Cassidy::As far as Cass is concerned, “everyone is innocent until proven otherwise”!
+Damon::Tsk…
+Damon::I investigated the storage closet with Kai…we just didn’t find anything inside.
+Damon::Although…we *did* hear <gradient="HitText">someone run down the hallway</gradient>.
+Cassidy::Huh? For real?

@@ -1,0 +1,53 @@
+Desmond::...
+Damon::$A guy was leaning against the hedge with his hands in his pockets.
+Desmond::...Looks like you found some friends.
+Toshiko::Indeed. Why don’t you say hello?
+Damon::$He looked at us and waved.
+Damon::$I resisted the urge to wave back.
+Toshiko::Have you no manners? Talk to them!
+Desmond::Alright, my bad.
+Damon::$Clearly amused, he stood up straight and faced us.
+Desmond::Sorry about that. I didn’t mean to act like a dick.
+Desmond::Today’s just been all over the place for me. Not an excuse, I know.
+Toshiko::Hmph.
+Toshiko::I suppose we can forgive you...if you give us your name.
+Desmond::Easy enough.
+Desmond::Hm... I’m Desmond Hall. They call me the <gradient="HitText">Ultimate Marksman</gradient>.
+None::
+Grace::A marksman, ey? That must mean you’re really good at shooting stuff, right?
+Desmond::That’s right. I have a really good eye for my targets.
+Desmond::Guns, bows, slingshots... You name it, I’ve hit bullseyes with it.
+Wolfgang::With all of those weapons, I must ask...
+Wolfgang::You...haven’t killed anyone, have you?
+Desmond::Woah, never!
+Desmond::I realize my talent may leave some people on edge...but I only practice on stationary targets.
+Desmond::Moving targets are really outside of my comfort zone.
+Desmond::Believe me, I’ve never taken a human life.
+Damon::^I see... Good to know.
+Damon::$For such a serious question, he composed himself pretty quickly. Guess this guy knows how to keep his cool.
+Eva::^...So where’s your partner? We all had one to my knowledge.
+Desmond::Oh, you mean the pirate guy?
+Desmond::He was, well...
+Desmond::...He was fine. Harmless, for the most part. Just a little too extreme for me to be around.
+Desmond::In situations like this, I prefer to keep to myself. I know that sounds less cooperative, but...y’know.
+Damon::^Yeah... I know what you mean.
+Grace::^Wait just a second!
+Desmond::Huh?
+Grace::You...did you just say a *pirate*?
+Desmond::It sounds dumb, I know. I wouldn’t buy it either if I hadn’t spoken to the guy myself.
+Grace::It’s gotta be that one freaky dude on the train, right? The buff one with the dragon tattoo?
+Desmond::...Yup, that’s your man.
+Desmond::He went through the door over there, so...
+Grace::Hah! I gotta see him!
+Desmond::...You have fun with that. Just saying, the guy’s a little out there.
+Wolfgang::By the way, Desmond...do you see that girl in the gray uniform over there?
+Wolfgang::I told her I’m going to bring everyone here...I think it’s important we discuss the current situation as a group...
+Wolfgang::Could you give her some company while I’m gone?
+Desmond::Oh, sure thing.
+Desmond::The others are an odd bunch, so...good luck convincing them.
+Damon::$...
+Damon::$He may act casual, but being the *Ultimate* Marksman must take a lot of diligence.
+Damon::$Always keeping a steady hand, always thinking on your feet...
+Damon::$There's probably a lot to learn from someone like that.
+Toshiko::Everyone else must be in the building up ahead. Perhaps they are discussing something...
+Toshiko::Let's head over and find out, shall we?

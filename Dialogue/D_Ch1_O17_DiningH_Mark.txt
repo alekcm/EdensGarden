@@ -1,0 +1,13 @@
+Damon::$Mark was leaned over his equipment, fiddling with the various controls.
+Damon::^All this stuff is turned on, yeah? Shouldn't music be playing?
+Mark::…
+Mark::…The volume's turned down on purpose.
+Mark::I'm just making sure everything works.
+Damon::How will you know it's working if you can't hear anything?
+Mark::...
+Damon::^$Glaring at me from under his beanie, Mark reached for a sound dial and rotated it.
+Damon::$On cue, the speakers on either side of us began playing music.
+Damon::^Huh.
+Mark::...*Sigh*.
+Damon::^$Muttering something to himself, the boy returned to fiddling with the controls.
+Damon::$Seemed this conversation was over.

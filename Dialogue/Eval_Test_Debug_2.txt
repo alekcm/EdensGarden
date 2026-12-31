@@ -1,0 +1,3 @@
+Tozu::It seems the games understood a pathway call to direct dialogue.
+Tozu::We could use this to set up an FTE System to possibly save and load at any FTE regardless of the normal structure.
+Tozu::Lets hope we'll be able to save here.

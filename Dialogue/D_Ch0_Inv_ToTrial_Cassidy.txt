@@ -1,0 +1,2 @@
+Cassidy::New objective: find the elevator!
+Cassidy::It can’t be that hard, can it? C’mon, let’s investigate!

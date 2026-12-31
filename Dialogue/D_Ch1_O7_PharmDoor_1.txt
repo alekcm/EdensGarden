@@ -1,0 +1,57 @@
+Damon::$...Huh?
+Toshiko::W-Well, you are incorrect! The profile speaks for itself.
+Toshiko::Um...this means you will treat me like a fellow teenager, yes?
+Jett::Nope.
+Toshiko::Gah!
+Grace::Speaking of gremlins…
+Grace::I was right about you, Wolfgang.
+Wolfgang::…Excuse me?
+Grace::<gradient="HitText">22 years old</gradient> and already a lawyer. That confirms it — you *did* start college as a teenager!
+Ulysses::Studying law that young? Perhaps Toshiko isn’t so strange after all...
+Wolfgang::…
+Wolfgang::Hm… Yes, all this information is accurate.
+Wolfgang::They got all the details about my talent correct.
+Damon::$...
+Damon::$What...is everyone doing?
+Damon::$Why do they look so unconcerned?
+Damon::$...
+Damon::$Despite my earlier reservations about speaking out, seeing everyone act so casual about this new information…
+Damon::$...it was too much for me to stay quiet.
+Damon::^What are you guys so happy about? Doesn’t it worry you that they know all this stuff about us?
+Eloise::“They”? Are you talking about...Tozu and Mara?
+Damon::It could be them who made the watches, or it could be someone else.
+Damon::This whole killing game *is* pretty complex for two people to organize…
+Damon::Regardless, someone found our personal info. How the hell did they manage that?
+Mark::^...It’s not like any of us know.
+Kai::M-Maybe they stalked us online? Like, through our social media?
+Ulysses::For some people, possibly... I don’t maintain much of an online presence, though...
+Kai::...What kinda neanderthal doesn’t use social media?
+Cassidy::It’s creepy our kidnappers have this info, but what can we even do?
+Cassidy::Asking Tozu to remove the report cards probably won’t work, even if we’re nice about it.
+Jett::...Guess we just gotta deal with it.
+Jean::Shouldn’t be an issue... We’ve shouldered worse...
+Eva::…
+Eva::...…
+Eva::...Everyone. Stop right now.
+Damon::^...Ah?
+Damon::^$Surprised by Eva’s command, we all looked up from our trinkets.
+Eva::Stop reading and listen to me carefully.
+Eva::These trinkets…have put us in a <gradient="HitText">life or death</gradient> situation.
+Toshiko::W-What?
+Eva::Don’t you realize what these profiles are for?
+Eva::The creators of this killing game want us to know each other’s backstories, and in turn…
+Eva::...what our <gradient="HitText">strengths and weaknesses</gradient> are.
+Eva::They clearly want us to plan murders using this information.
+Eva::Hey, you. Turn that off. Now.
+Cassidy::Jeez, okay!
+Desmond::T-That does sound like something the masked people would want us to do…
+Jett::I dunno. There doesn’t seem to be anything *that* crazy written here.
+Eva::Not *yet*.
+Jett::Nyeh?
+Eva::You’re assuming they won’t add more information to these profiles in the future.
+Eva::What if they start adding personal secrets? Or worse, things like medical records?
+Eva::There’s a lot of private information that can be used against us in this killing game.
+Jett::I-I didn’t think of it like that…
+Eva::It's extremely important that we avoid looking at these profiles.
+Eva::I’ve only looked at my own so far. I need you all to do the same.
+Eloise::U-Um...I don’t know...

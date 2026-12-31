@@ -1,0 +1,4 @@
+Wenona::You’re not too bad when it comes to gift-giving.
+Wenona::Maybe there’s something you’re useful for, after all.
+Damon::$The hell is that supposed to mean!?
+Tutorial::Wenona loved your present.

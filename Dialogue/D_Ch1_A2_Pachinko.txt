@@ -1,0 +1,40 @@
+Damon::$This looked a lot like...a pachinko machine.
+Damon::$Definitely out of place for a pharmacy.
+Tozu::Ahaha! You’ve discovered it!
+Damon::^Gahh!? Where did you come from!?
+Tozu::Beneath the floorboards, where the tell-tale heart lies!
+Damon::$Jeez, he should have stayed there!
+Tozu::^Anyways, this <gradient="HitText">pachinko machine</gradient> is vital to your killing game experience.
+Tozu::It is the only source of <gradient="HitText">Marabucks</gradient> in the entire academy!
+Damon::^Marabucks...?
+Tozu::Marabucks are a <gradient="HitText">physical currency</gradient> which can be used to win prizes from the <gradient="HitText">gachapon</gradient> next door over.
+Tozu::However, students looking to obtain this currency must first brave the pachinko machine!
+Tozu::^To start a game, simply slide two Marabucks into the machine.
+Tozu::With luck, the ball will drop into the correct hole, and you’ll win more Marabucks.
+Tozu::Without luck...well, you get nothing! Easy as that.
+Tozu::Since everyone’s wallets are currently empty, the first game is free for all students.
+Damon::^Why would you put something like this in a pharmacy?
+Tozu::Buying medicine is sort of like gambling, in a way.
+Tozu::There’s no way to tell what’s *really* in the bottle — you can only trust in the process.
+Tozu::That bag of over-the-counter cough drops could be laced with arsenic, for all you know.
+Damon::$What sort of world does this guy live in?
+Damon::Well, I don’t see why I would take my chances with a machine like this.
+Damon::Seems like a quick way to lose money.
+Tozu::Ah...fear not. The pachinko is merciful as it is arbitrary.
+Tozu::Should you fail to win after a certain number of attempts...the pachinko will grant you a special consolation reward!
+Tozu::A little bit of pity for the fortuneless few. Generous, isn’t it?
+Damon::Sorry. Still not interested.
+Tozu::Such a tough audience!
+Tozu::How about this, then? Every few weeks, the pachinko will receive a new patch...
+Tozu::...and the consolation reward guarantee carries over!
+Tozu::However, the guarantee won’t carry over if there’s a lunar eclipse in the coming three weeks...
+Tozu::...or if the name of the current month ends in “y”...
+Tozu::...or if Mercury is in retrograde.
+Tozu::Well? What do you think? Sounds compelling, no?
+Damon::Nope. Not convinced.
+Tozu::^Truly? Hm... Maybe I should have tried a different approach.
+Tozu::Fewer penalties, maybe? No, then it loses the thrill factor...
+Tozu::The kinder the system, the less alluring it becomes...
+Damon::$Tozu wandered out of the room, clearly deep in thought.
+Damon::$...
+Damon::$Maybe...I’ll try out this pachinko later.

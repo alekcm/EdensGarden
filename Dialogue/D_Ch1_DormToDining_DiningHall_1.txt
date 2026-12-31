@@ -1,0 +1,25 @@
+Jean::The tree’s a bit of a hike to reach, but if we leave now we can—
+Tutorial::*Beep beep beep*!
+Jean::—Ngh?
+Damon::$His words were interrupted by an unexpected series of high-pitched beeps.
+Desmond::H-Hey...did everyone’s watches just make a high-pitched noise?
+Jett::Nyeh!? Are we aboutta get zapped!?
+Diana::...I think we would have felt an electric shock by now.
+Ingrid::So...what was that little ding for?
+Damon::$We looked at each other with puzzled expressions, then cautiously activated our watches.
+Grace::Feh? Am I looking at a map?
+Damon::$Sure enough, each watch had been fitted with an interactable map.
+Damon::$Was this some kind of automated update...?
+Diana::Look! If you zoom in close enough, the names of the rooms will load!
+Wenona::How thoughtful of our kidnappers.
+Desmond::“Dining Hall”, “Laundromat”...
+Desmond::Yep, it really is a layout of this building.
+Jett::Woah...turns out we were right on the money, calling this room a dining hall...
+Cassidy::Oooh, is this the place Jean’s acting so hush-hush about?
+Damon::$She pointed to a region of the map which resembled the building with the tree.
+Damon::$All five shutter doors were outlined, and behind one of them…appeared to be a large, multi-room area.
+Damon::^“Alpha Sanctuary”…?
+Jean::^Hm…the position *does* line up.
+Jean::Odd choice of name, though. “Alpha Sanctuary”…
+Damon::$…So the room he found doesn’t match its description?
+Damon::$Considering our captors are the ones assigning names, I’m not sure whether to be relieved or concerned…

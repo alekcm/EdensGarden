@@ -1,0 +1,26 @@
+Kai::Wait, don’t tell me you’re actually going to—
+Tutorial::Drrrrrrrr...
+Kai::E-Eh?
+Damon::$All of a sudden...the elevator behind us began to churn alive.
+Damon::$The whir of machinery could be heard from the other side of the doors — raw and loud and rhythmic, like a mechanical symphony.
+Tozu::*Ahem*... Do not avert your eyes, ladies and gentlemen! I hear a lot of the budget went into this!
+Eva::No... I don’t...
+Jett::W-What’s going on!?
+Toshiko::This isn’t happening... This isn’t happening...
+Tozu::To the victor go the spoils! Hail the honorable dead, avenged at last!
+Eva::I don’t...deserve this...
+Eva::Even if you hate me...I don’t deserve this...
+Tozu::May our charitable justice inspire fear and humility within these wretched souls...
+Eva::This isn’t fair... I don’t deserve to die!
+Eva::I...deserve to live! I deserve to live!
+Tozu::...and stir the hearts and minds of all those bearing witness!
+Tozu::Ready everyone? <gradient="HitText">Let the show...begin!</gradient>
+Eva::I want to live... I deserve to live...
+Eva::I’m...*going* to live...
+Eva::I’m...GOING TO LIVE!!
+Tutorial::
+Damon::
+Damon::
+Damon::
+Tutorial::
+Kai::EEEEAAAAAAAAAAHHH!!

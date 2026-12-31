@@ -1,0 +1,14 @@
+Damon::^...I think the tournament is pretty stupid.
+Wenona::Is that so?
+Damon::Yeah.
+Damon::The longer we keep pretending we’re all friends, the more people will lower their guard around each other.
+Damon::What if someone decides to take advantage of that?
+Wenona::Hm. The possibility is certainly there.
+Wenona::If only you could strike a balance. Something that distracts people from the killing game...
+Wenona::...but doesn’t encourage blind trust.
+Wenona::^...Oh well. You can’t have everything.
+Damon::$...
+Tutorial::There's not much else to talk about... Would you like to give Wenona a present?
+>>> Yes
+>>> No
+>>> 

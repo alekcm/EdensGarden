@@ -1,0 +1,4 @@
+Damon::$Like the rest of the room, the kitchen looked really nice.
+Damon::$It was clean and fully equipped with utensils...and the cupboards were stocked with all kinds of food.
+Damon::$The question is, who is this kitchen even for?
+Damon::$It...can’t be for us, can it?

@@ -1,0 +1,9 @@
+Damon::$As nonsensical as it all sounded, I highly doubt she has what it takes to pull off a lie.
+Damon::$So...I have no other option but to believe it.
+Damon::$...
+Damon::$Two hundred years of blacksmithing, huh?
+Damon::That’s a pretty intimidating legacy to live up to — let alone bring into the modern age.
+Damon::$Ingrid may have passion for her craft, sure, but considering how fast the world moves...
+Damon::$Well, I think her ancestors’ pride will be short-lived.
+Tutorial::FTE complete!
+Tutorial::Page 3 of Ingrid’s Report Card has been updated.

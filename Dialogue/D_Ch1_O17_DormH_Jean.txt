@@ -1,0 +1,4 @@
+Jean::Damon! Are you ready for the tournament today?
+Damon::^Ready as I’ll ever be.
+Jean::Get a little pep in your step! We’re here to have fun!
+Damon::^$Hard to have fun when I’m doing something against my will.

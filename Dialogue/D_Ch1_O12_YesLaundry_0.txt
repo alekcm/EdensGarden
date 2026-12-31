@@ -1,0 +1,25 @@
+Tutorial::*Knock knock*...
+Kai::Who the heck is that...?
+Tutorial::*Knock knock knock*!
+Kai::Eek!
+Kai::Ohhh crap! Is that a murderer coming to kill us!?
+Damon::^The door’s unlocked. If they came here to kill us, they’d have entered by now.
+Kai::W-What are you trying to act all stoic for?
+Kai::If you’re so brave, then...open the door!
+Damon::...Fine.
+Damon::^$I walked over to the door and opened it.
+Damon::$Waiting on the other side...
+Ingrid::Good mornin’ you two. Had a good sleep?
+Damon::^Ingrid? What are you doing here?
+Ingrid::Why do you think I’m here? It’s laundry day.
+Damon::^$Laundry day...?
+Damon::$...That’s right. I agreed to help her do the laundry.
+Damon::$Dammit, why the hell did I do that?
+Kai::Laundry day...?
+Ingrid::Back at the pharmacy, I told everyone to leave their laundry outside their rooms.
+Ingrid::Seems ya don’t remember, cause I’m not seeing a pile of clothes anywhere...
+Kai::N-No, I remember!
+Kai::I was *just* about to dump my laundry outside. Lemme go grab it...
+Kai::I-In the meantime, if it’s Damon you’re looking for, feel free to take him. I won’t complain.
+Damon::$...And just like that, he wanted nothing to do with me.
+Ingrid::Don’t try and weasel your way out of this. You’re coming along, too.

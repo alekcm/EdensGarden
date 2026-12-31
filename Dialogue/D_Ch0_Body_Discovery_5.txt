@@ -1,0 +1,28 @@
+Tozu::It was quite emotionally draining to craft that dummy...it served as a strong reminder of what was lost...
+Tozu::*Sniff* She was such a nice girl...so much potential, lost to violence.
+Damon::$What is this man playing at?
+Tozu::Anyway, it is your responsibility to figure out the details of her death.
+Tozu::The surrounding area, the murder weapon, how she reacted in her final moments...et cetera.
+Tozu::Oh, but don’t worry about finding the murderer’s identity. He’s already right in front of you.
+Tozu::See that gray man on the tablet screen? Yup, that’s your guy.
+Tozu::Please <gradient="HitText">investigate</gradient> the crime scene and gather as many clues as you can.
+Tozu::After a certain period of time, you will be asked to present your findings...to me!
+Tozu::Believe me, it’s in your best interest to put your full effort into this.
+Tozu::Have fun everyone!
+Tutorial::*...Click!*
+Kai::I-Investigation? What the hell!?
+Grace::Fuck! Enough of this already!
+Grace::I don’t want any part in this. Stop telling me what to do!
+Damon::$Grace grabbed a large chunk of rock from the floor and ran over to the speaker.
+Damon::$Screaming an obscenity, she pulled her hand as far back as she could...
+Tutorial::*Zap*
+Jett::No way, was that the watch!?
+Tozu::Trying to destroy private property? That’s a zap!
+Grace::F-Fuck...
+Grace::Fuck!
+Kai::Is he for real? Is this school really trying to make us solve an old murder!?
+Diana::H-Hold on, you guys! You can’t just believe everything that strange man claims!
+Diana::Why would Eden’s Garden Academy — *any* academy for that matter — do something like this?
+Diana::Even if it tried to, the Ultimate Talent Program would have stopped them!
+Wenona::I wouldn’t underestimate the school board executives.
+Wenona::Money can get to people’s heads and make them take risks they shouldn’t.

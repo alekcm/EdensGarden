@@ -1,0 +1,6 @@
+Tutorial::*Rattle rattle*
+Damon::^It's locked.
+Eva::Let’s worry about that later. We need to find the room that man is in.
+Damon::What if this is it?
+Eva::You think we are above and adjacent to the boiler room?
+Damon::...No, I don’t. Let’s move on.

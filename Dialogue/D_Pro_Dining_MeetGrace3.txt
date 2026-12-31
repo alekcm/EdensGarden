@@ -1,0 +1,92 @@
+Wolfgang::Well, what’s the purpose behind these straps?
+Grace::Are you daft? It’s to shock us!
+Wolfgang::The thing is, we seem to receive a shock if we try to remove it.
+Wolfgang::So...why aren’t we allowed to remove these wrist-straps?
+Damon::^...What I want to know is, who even put these things on us?
+Eva::^...
+Eva::The answers to those questions...might be something we have to figure out ourselves.
+Damon::...
+Damon::$It doesn’t make sense.
+Damon::$For me to be abducted and taken somewhere I don’t know...
+Damon::$Surrounded by a bunch of strangers...and forced to figure out why...
+Damon::$It doesn’t make any sense... Why is it happening?
+Wolfgang::...
+Wolfgang::Hello there.
+Damon::^...Are you talking to me?
+Eva::No, look behind you...
+Damon::Huh?
+Damon::$Confused, I turned to see what had captured everyone’s attention.
+Damon::$For a second, I thought I was seeing things.
+Damon::$Peeking at us from the corridor...was a small girl.
+Damon::Who are you...?
+Grace::^What the—!? Is that a fucking gremlin!?
+Wolfgang::Ms. Madison! You’ll scare her if you shout like that!
+Toshiko::...
+Wolfgang::Hm?
+Damon::$The girl had left her position by the corridor and slid into the room.
+Damon::$Now I could see for certain that she was a kid...
+Damon::$What the hell? Why is there a kid here?
+Toshiko::...For your information, I am not a gremlin.
+Toshiko::Did your mother never teach you manners? It’s rude to backtalk strangers you haven’t met.
+Grace::No way, the gremlin can talk!?
+Toshiko::I just told you, I’m *not* a gremlin!
+Toshiko::If we must make comparisons, I’d rather you liken me to something more elegant.
+Toshiko::For example...a kappa.
+Damon::^...That’s not much better.
+Wolfgang::^P-Please be careful what you say to her. This girl seems awfully young...
+Eva::She doesn’t *seem* young, she *is* young.
+Eva::What’s going on here? Why is there a child wandering around?
+Toshiko::...
+Damon::^You know, now that I think about it...I’m pretty sure I also saw you on that train.
+Damon::You were hidden behind some other people, so you were pretty hard to see.
+Damon::I assumed you were sitting down or something. It didn’t even cross my mind that you might have been an actual kid.
+Grace::^Cowering behind a bunch of strangers, huh? Figures I didn’t see it.
+Grace::Still, what the hell was it even doing on that train?
+Damon::^That’s what I’m wondering. A kid’s got no business with people like us.
+Toshiko::...I do not appreciate your misguided comments about my age. I am a professional, just like the rest of you.
+Damon::You mean, you’re an *Ultimate*?
+Eva::^I didn’t think children could qualify as Ultimates.
+Toshiko::Must I keep repeating myself? I’m not a child, I’m a professional!
+Damon::^Well, what is it that you’re so good at?
+Toshiko::Hmph... So you desire to know my talent, do you?
+Toshiko::Normally I’d decline further conversation with rude people like you...
+Toshiko::...but given our circumstances, I shall be sanguine on the matter.
+Toshiko::^*Ahem* I am Toshiko Kayura, the <gradient="HitText">Ultimate Matchmaker</gradient>. Nice to meet you, I suppose.
+None::
+Damon::^A...matchmaker? Aren’t you a bit young for something like that?
+Grace::^The gremlin's obviously lying about having a talent. I bet it snuck its way onto the train because it saw all the commotion.
+Grace::Tsk, now the little bastard is stuck with us!
+Toshiko::...
+Wolfgang::Now look at what you’ve done. You’ve made her upset!
+Toshiko::...Upset?
+Toshiko::Of course not. I know better than to take a gremlin seriously.
+Grace::Oi! Don’t think you can just use my own insult against me!
+Wolfgang::Grace.
+Grace::What!?
+Eva::So if I have things right, all five of us were on that train.
+Eva::What about the other people who boarded it? Do you think they’ve been kidnapped as well?
+Toshiko::...That is correct.
+Eva::Hm?
+Toshiko::Apart from us, there are eleven other people.
+Damon::^Eleven... Counting us, that makes sixteen.
+Eva::^That’s the same number of people who were on the train.
+Toshiko::Mhm, I’ve become well acquainted with them.
+Toshiko::The only person I’ve been avoiding is the frustrating boy I woke up with. You wouldn’t believe his manners!
+Eva::And she also woke up with another person. I’m starting to see a pattern here.
+Toshiko::...As does everyone else.
+Toshiko::Speaking of, would you like to meet the others? I think they should know about you four.
+Wolfgang::That would be helpful, yes.
+Toshiko::Very well. I shall serve as your guide as we embark on this new journey!
+Damon::^Don’t sound so happy about this...this is a kidnapping, not a college orientation.
+Damon::$Then again, it’s not like I would go to most orientations willingly. Maybe those two events aren’t that different after all.
+Eva::^Where are the others right now?
+Toshiko::Obviously, they are outside this building.
+Toshiko::There’s an exit not too far from here. Follow me!
+Wolfgang::She seems to know more than us...it wouldn’t hurt to entertain her.
+Grace::Feh, let’s see what this thing has up its sleeve.
+Eva::...
+Damon::$...
+Damon::$“Outside this building”... So there’s even more to this place than we've already seen?
+Damon::$Are there other buildings just like this one? Exactly how big of an area are we exploring?
+Damon::$...
+Damon::$Standing here won’t give me an answer. I should find the exit already.

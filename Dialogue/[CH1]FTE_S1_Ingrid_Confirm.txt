@@ -1,0 +1,13 @@
+Damon::^Maybe it connects to our Tozu Trinkets?
+Ingrid::Gosh, now aren't you clever?
+Ingrid::Let's try it out!
+Damon::^$Ingrid and I tried to see if a connection could be established between the printer and the Tozu Trinket.
+Damon::^...Doesn't seem like the Tozu Trinket can do anything.
+Damon::Maybe the printer is just for show.
+Ingrid::Tsk... Whoever's behind this is one nasty prankster.
+Ingrid::Gettin' our hopes up just for it to be load of applesauce...
+Damon::^$...Was a printer really that exciting?
+Tutorial::Would you like to give Ingrid a present?
+>>> Yes
+>>> No
+>>> 

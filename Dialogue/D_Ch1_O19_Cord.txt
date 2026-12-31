@@ -1,0 +1,12 @@
+Damon::$...Eh?
+Damon::$There’s...a cord in the water.
+Damon::$Judging by the length...I think it’s an <gradient="HitText">extension cord</gradient>.
+Damon::$But, what the hell happened to the other end of it?
+Damon::$There was no internal plug, just a frayed tip lined with a black substance.
+Damon::$Had the cord…been burnt?
+Damon::$I didn’t see this cord in the boiler room earlier, so it probably came from someplace else.
+Damon::$One of the storage rooms, maybe…
+Damon::$It wasn’t always in this condition, that’s for sure.
+Damon::$All the items we’ve been provided so far — lightbulbs, speakers, a fridge...they’ve worked perfectly well.
+Damon::$So...what happened to this cord? And why was it even in the water?
+Tutorial::“<gradient="HitText">Extension Cord</gradient>” has been added to the Truth Bullet section of your Tozu Trinket.

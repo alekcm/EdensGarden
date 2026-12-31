@@ -1,0 +1,27 @@
+Tozu::How could I? You tickle me, Eloise.
+Tozu::You must remember, this is a killing game between <gradient="HitText">students</gradient>.
+Tozu::Unless the rules state otherwise, a student can only be murdered by *another* student.
+Tozu::The undeniable truth is that <gradient="HitText">one of you killed Wolfgang</gradient>!
+Damon::$”One of you killed Wolfgang”.
+Damon::$That’s right... A person we’ve been living with...who I’ve spoken to before...
+Damon::$That person is in this room right now, staring at their own crime scene.
+Wenona::So we are going to completely disregard the fact you showed each of us another person’s blackmail?
+Tozu::I was simply…pushing you all in the right direction. Do not take it personally!
+Toshiko::*sniff*... B-But...W-Wolfgang...
+Toshiko::He...he was so nice to everyone...
+Toshiko::Why...would someone...
+Toshiko::Waaah...! Why would someone do this!?
+Damon::$...
+Tozu::...
+Tozu::Well...if it is any consolation...
+Tozu::I have a gift prepared.
+Ulysses::A-A gift…?
+Tozu::Behold...the Tozu Tablet!
+Tozu::The *second* Tozu Tablet, to be more precise!
+Ingrid::You’re...even naming the tablet after yourself...?
+Tozu::It’s always been called this — you just didn’t know until now.
+Tozu::Anyway, I trust you all remember how this tablet operates, yes?
+Tozu::If not, allow me to briefly run you through it again.
+Tozu::This tablet contains a summary of the <gradient="HitText">crime scene</gradient>.
+Tozu:: Certain special details, like the <gradient="HitText">victim’s time of death</gradient>, have been oh-so-thoughtfully provided for you.
+Tozu::Go on, take a look!

@@ -1,0 +1,8 @@
+Desmond::Damon, hey.
+Damon::^What’s wrong?
+Desmond::I’ve been trying to make the rounds and talk to everyone, you know? Get to know them a little.
+Desmond::Do you want to talk?
+Damon::^$...Do I?
+>>> Yes
+>>> No
+>>> 

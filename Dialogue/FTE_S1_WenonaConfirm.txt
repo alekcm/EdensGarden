@@ -1,0 +1,15 @@
+Damon::^Are these emails in relation to your job?
+Wenona::Yes and no.
+Damon::Eh?
+Wenona::^About a third of them are actually worth my time.
+Wenona::Otherwise, it’s startup companies trying to strike a partnership...or my clan leader ragging about my work ethic.
+Damon::^Is your clan leader involved in your company?
+Wenona::Barely.
+Wenona::That doesn’t stop her from having an opinion, though.
+Damon::^$...Not sure what exactly I should say to that.
+Damon::$Wenona complained about the various ways her clan leader would nag her.
+Damon::$In all honesty, this lady just sounds like a doting grandma...
+Tutorial::Would you like to give Wenona a present?
+>>> Yes
+>>> Not really
+>>> 

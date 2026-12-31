@@ -1,0 +1,6 @@
+Damon::$It’s an important subject, and one I have general knowledge in...
+Damon::$With a bit of prep time, I’ll be able to construct a good argument...
+Damon::$...but, it’s also really boring to talk about.
+>>> The taste of lemonade
+>>> The students
+>>> 

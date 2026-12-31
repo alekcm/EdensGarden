@@ -1,0 +1,6 @@
+Mark::…
+Damon::$Mark was relaxing in one of the sofa chairs.
+Damon::$He sure looked comfortable...maybe I should sit down, too...
+>>> Nab the last chair
+>>> Do something else
+>>> 

@@ -1,0 +1,32 @@
+Ingrid::So, what have you been up to since we got stuck in this place?
+Damon::^…Nothing productive. Mostly sitting around thinking to myself.
+Ingrid::Being productive in a place like this does seem next to impossible…
+Damon::It’s slightly annoying. I don’t want to lose my edge.
+Ingrid::Erm…edge?
+Damon::In my abilities.
+Ingrid::Ooh, like your debating abilities!
+Damon::Among other things, yes.
+Damon::I took a break from debating competitions in order to attend Eden’s Garden academy,
+Damon::but that didn’t mean I was going to take a break from training.
+Damon::If I don’t train, I’ll start to deteriorate.
+Ingrid::Nonsense! Whatever training you’ve done won’t just go away in the blink of an eye!
+Ingrid::Unless you’re kept in here for a few years…although that won’t happen.
+Damon::…What about you? Blacksmithing must be physically assertive.
+Damon::If you don’t maintain the physique you currently have, it’ll be harder to pound metal. You should worry about yourself more.
+Ingrid::Oh please, I’ll never stop worrying about others. It’s in my blood!
+Damon::So you’re not concerned about staying in shape?
+Ingrid::Eh? Of course I am!
+Damon::Then how do you intend to stay in shape?
+Damon::It’s not like there’s a gym in this building.
+Ingrid::Now why would I need a gym?
+Damon::Hm?
+Ingrid::I don’t need some fancy gym to stay big and strong. Just a healthy diet and a lil’ exercise.
+Damon::This place doesn’t exactly have a wide range of foods.
+Ingrid::...Lemme ask you somethin’. What’s the most important nutrient your body needs?
+Damon::Do you not know?
+Ingrid::Tsk! Of course I know! I’m just curious ‘bout your answer!
+Damon::…Alright.
+Damon::^$The most important nutrient for the body… That’s an easy enough question.
+>>> Calcium
+>>> Potassium
+>>> Water

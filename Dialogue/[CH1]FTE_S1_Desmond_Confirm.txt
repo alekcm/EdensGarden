@@ -1,0 +1,7 @@
+Damon::^...Fine. We can talk.
+Desmond::Sweet!
+Damon::^$Desmond attempted to hold a conversation with me...but our time together was more awkward silence than anything else.
+Tutorial::Would you like to give Desmond a present?
+>>> Yes
+>>> No
+>>> 

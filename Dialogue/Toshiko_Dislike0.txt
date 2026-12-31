@@ -1,0 +1,3 @@
+Toshiko::You…you consider *this* a gift?
+Toshiko::Your taste is positively undistinguished!
+Tutorial::Toshiko disliked your present.

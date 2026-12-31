@@ -1,0 +1,18 @@
+Jett::Oi, shrimp! Help me out, will ya?
+Damon::$Jett called out for me from a row of cabinets.
+Damon::^What do you want?
+Jett::It’s these darn cabinets. I’m trying to sort through them, but the bottom one’s stuck like a camel in a sandpit.
+Jett::Nghhh…and I really don’t wanna ask that golfer lady for help…
+Jett::I know you aren’t that strong, but…could ya help me pull it open?
+Damon::What the hell? I am strong!
+Jett::Rehehe, is that a yes?
+Jett::Great! Put your hand here.
+Damon::$^Jett guided my hand to the lower cabinet.
+Jett::3, 2, 1—
+Jett::Pull!
+Damon::$We both pulled on cue…
+Damon::$…and the cabinet opened.
+Damon::^There’s nothing…
+Jett::^Huh? That’s disappointing. All that effort for nothing.
+Jett::Looks like I gotta search elsewhere. Seeya!
+Damon::^$All that effort, and not even a “thank you”? This guy sucks…

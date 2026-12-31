@@ -1,0 +1,33 @@
+Eloise::...*Sniff*
+Damon::$Huh?
+Damon::$Above the inane chatter, I heard a quiet, high-pitched noise. Sort of like a mouse’s squeak.
+Damon::$It was so unlike the current conversation, it automatically stood out.
+Damon::^Hey, can you guys stop talking for a second?
+Wolfgang::Hm? Is there a problem?
+Damon::Do you hear that?
+Grace::Hear what?
+Damon::It almost sounds like...whimpering?
+Eloise::^*Sniff*...  *Sniff*
+Grace::Wait, I just heard it!
+Grace::Oi, who the hell is crying? Quit hiding and come talk to us!
+Toshiko::Do ignore the shrew. Her bark is worse than her bite.
+Grace::Who are you calling a shrew!?
+Damon::$...
+Damon::$The crying seemed to have stopped, but whoever it was refused to come out.
+Eva::Can we just leave them be? If they don’t want help, it’s not our issue.
+Wolfgang::Don’t be so heartless, this could be someone in need!
+Wolfgang::Um...to the girl that is crying, please excuse my friend here.
+Wolfgang::None of us are here to hurt you, so I think you should come out. Hiding will only make you more scared.
+Damon::^Do you really think that’s going to convince them...?
+Eloise::...
+Damon::...Eh?
+Eloise::^Um...
+Eloise::Hello... I...um...
+Eloise::I wasn’t...um...
+Eloise::...
+Wolfgang::How about you tell us your name first?
+Eloise::...
+Eloise::E...Eloise Taulner. I’m the <gradient="HitText">Ultimate Fencer</gradient>. I-It really is nice to meet you all. Even if it doesn’t seem like it.
+None::
+Eva::...Ultimate Fencer, was it?
+Eva::That’s strange. Someone who’s prolific at fighting shouldn’t have reason to hide from people.

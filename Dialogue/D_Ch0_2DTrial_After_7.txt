@@ -1,0 +1,20 @@
+Damon::$Why do I feel this way when everyone else seems so hopeful?
+Damon::$The voice inside me was answered by another.
+Eva::You’ve got it all wrong.
+Damon::$The students turned their attention towards Eva, surprised by her words.
+Wolfgang::...Eh?
+Eva::Do you actually believe no one here will try to kill?
+Eva::You’re really naive. I don’t know how you made it as a lawyer.
+Wolfgang::W-Well...instead of resorting to random ad hominem attacks, why don’t you explain your reasoning?
+Eva::It’s obvious. Compared to normal people, Ultimates are more prone to killing, not less.
+Eva::Living with constant praise from the public has ruined our sense of self... If you need examples, just look around the room.
+Wenona::Excuse me?
+Eva::In the outside world, Ultimates will do anything to further their own goals. The same is probably true here.
+Eva::Once you realize your dreams can only be achieved if you escape...you’ll resort to murder.
+Wolfgang::...
+Eva::If you continue to convince all of these people to trust each other, they’ll only be more vulnerable.
+Eva::Unless, that was your plan all along?
+Eva::Is it possible you *want* to make everyone vulnerable...
+Eva::...so that it will be easier for you to <gradient="HitText">kill them</gradient>?
+Wolfgang::T...That’s...
+Ingrid::...That’s enough.

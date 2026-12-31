@@ -1,0 +1,20 @@
+Damon::^...
+Damon::...You aren't scared?
+Kai::Eh? Scared about what?
+Damon::It's possible you'll be alone in a room with Cassidy and Jett.
+Damon::What would you do if they attempted something?
+Kai::D-Dude! Don't say that!
+Kai::I... I-I mean... It's not like it's gonna be *just* the three of us...
+Kai::The music guy is coming, too...and the pirate!
+Kai::A-And yeah...the pirate guy's kinda scary, but...
+Kai::...there's no way those four could all be planning something, right?
+Damon::$With their combined wit, probably not.
+Damon::^$After reassuring himself that the tournament posed no threat, Kai proceeded to lambast me for my earlier comment.
+Kai::Ugh...
+Damon::^Alright, I get it... I'm sorry.
+Kai::...
+Damon::^$...
+Tutorial::...Would you like to give Kai a present?
+>>> Yes
+>>> No
+>>> 

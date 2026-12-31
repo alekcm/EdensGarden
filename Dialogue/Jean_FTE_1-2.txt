@@ -1,0 +1,12 @@
+Jean::Hahaha!
+Jean::How’s about this? If you want to hear the second part of the story, come find me again later.
+Damon::You’re leaving me on a cliffhanger?
+Jean::Aye. What better way to gauge someone’s interest?
+Jean::^If you’re truly invested, then prove it to me!
+Damon::$The pirate strolled past me and out of the room, his hearty laughs still audible from the other side of the wall.
+Damon::$...What the hell? Since when did this become a game of cat and mouse?
+Damon::$Did he just want an excuse to leave? It seems more logical than him truly believing I care about his story...
+Damon::$Then again, this guy isn't exactly the epitome of logic.
+Damon::^Sigh...
+Tutorial::^FTE complete!
+Tutorial::Page 2 of Jean’s Report Card has been updated.

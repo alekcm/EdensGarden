@@ -1,0 +1,10 @@
+Eloise::Mmm... A tournament right now sounds really foolish...
+Damon::^I guess that’s one thing we can agree on.
+Eloise::O-Oh... Hello.
+Damon::Hi.
+Eloise::…
+Eloise::Um...do you want something?
+Damon::^$...
+>>> Answer her
+>>> Walk away
+>>> 

@@ -1,0 +1,7 @@
+Jean::What a mighty collection of tools at our disposal!
+Jean::In case any of us come down with a sickness, we can take ‘em here for treatment.
+Damon::^I think Ulysses is keeping track of all of the medicines this place has.
+Jean::Ay, smart lad. I was considering doing the same.
+Jean::As a ship captain, it’s my duty not only to fare the waves, but to take care of my crew.
+Jean::And that goes beyond sea sickness! Recognizing common infections and diseases is all part of the job.
+Damon::^$Sounds like a job for a medic, not a ship captain.

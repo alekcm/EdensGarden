@@ -1,0 +1,16 @@
+Tutorial::Welcome to <gradient="HitText">Free Time Events!</gradient>
+Tutorial::During Free Time Events, or <gradient="HitText">FTEs</gradient>, you have the opportunity to spend some valuable one-on-one time with your classmates.
+Tutorial::Since you haven't made the ...*best*...first impression, it may take some convincing before your peers speak to you.
+Tutorial::But worry not, for the almighty <gradient="HitText">pachinko machine</gradient> is here to help!
+Tutorial::In case you don't remember, the pachinko machine can be found inside the pharmacy.
+Tutorial::If you win a round of pachinko, you will be awarded a special currency called <gradient="HitText">Marabucks</gradient>.
+Tutorial::Marabucks can be spent at the adjacent <gradient="HitText">gachapon</gradient> to obtain a present.
+Tutorial::Gift your peer a present they like, and they might talk to you!
+Tutorial::To view your presents, simply call up your Tozu Trinket and select the "Presents" tab.
+Tutorial::Within the "Presents" menu, a chart displaying the preferences of your peers has been provided.
+Tutorial::A green arrow indicates a student will either <gradient="HitText">Like</gradient> or <gradient="HitText">Love</gradient> a present...
+Tutorial::A red arrow indicates a student will either <gradient="HitText">Dislike</gradient> or <gradient="HitText">Hate</gradient> a present...
+Tutorial::...and *no* arrow means the student will feel <gradient="HitText">Neutral</gradient> towards the present.
+Tutorial::The more a student likes a present, the more likely they are to hang out with you!
+Tutorial::By the way, you've been gifted <gradient="HitText">10 Marabucks</gradient> to start with. Just thought you should know that.
+Tutorial::That's about it! Have fun!

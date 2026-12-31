@@ -1,0 +1,27 @@
+Damon::$Acting like she’s a hero from a storybook...
+Damon::$Has this girl...<gradient="HitText">lost her mind</gradient>?
+Diana::Wolfgang and Eva...neither of them deserved this.
+Diana::I...won’t let what happened to them happen to anyone else here.
+Diana::For both their sakes, I’ll save everyone from the killing game!
+Wenona::...Take this seriously, will you?
+Diana::A-Ah...?
+Grace::…
+Mark::...
+Desmond::...
+Tozu::...It seems your peers aren’t much in the mood for heroic monologues.
+Diana::...
+Tozu::...Anyhow, it’s been a long day.
+Tozu::The crime scene has already been cleaned up. Unless you have any further questions for me...
+Tozu::...you are all free to return to your dorms.
+Tozu::So...any further questions?
+Desmond::Get lost.
+Tozu::Huh. Now where have I heard that one before?
+Tozu::...In all seriousness, I’ll take that as a “no”.
+Tozu::*Ahem*...Until next time, everyone!
+Damon::$Just like last time, Tozu walked over to the throne.
+Tozu::...By the way, you're safe to ride the elevator back up. We’ve set it back to its default mode.
+Tozu::What you glimpsed before...was simply its “Punishment” mode.
+Damon::$On that ominous note, he was lowered underground.
+Cassidy::...
+Cassidy::Hey, guys...should we just go back to our rooms?
+Jean::...Aye. It’s about time we draw this day to a close.

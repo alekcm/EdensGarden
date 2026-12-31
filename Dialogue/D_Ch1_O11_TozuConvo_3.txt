@@ -1,0 +1,25 @@
+Tozu::No secret is safe. It doesn’t matter who you trust—deep down, everyone’s a tattletale.
+Tozu::And if you’ve made enough of a name for yourself to spawn a few search results…
+Tozu::Well, that certainly doesn’t help.
+Damon::^…
+Damon::Then…what about the content of Wolfgang’s blackmail?
+Tozu::Give me a refresher. I forgot what we wrote for that one.
+Damon::It says... “Like father, like son, beneath a sheep’s skin hides a wolfish mind…”
+Tozu::Oh, right.
+Tozu::Hmm… So you want to know what it means…
+Tozu::Obviously, I won’t tell you!
+Damon::I’m not asking you to tell me. I just want a hint to help decode it.
+Damon::Think of it as...a reward for my efforts.
+Damon::I went out of my way to arrange this meeting, you know? I’m probably the only student who values your input.
+Tozu::Sheeesh. Smells like a teacher's pet in here.
+Tozu::If I didn’t know any better, I’d think you were just desperate for attention.
+Damon::…Can’t say I didn’t try.
+Tozu::Hmph. Use that noggin’ of yours, will you?
+Damon::Hm?
+Tozu::^Don’t overlook the principle of parsimony, my friend. The likeliest answer is usually the most obvious.
+Tozu::For all you know, the answer you seek has already revealed itself.
+Damon::^...
+Tozu::So...is there anything else you'd like to ask?
+Damon::No. That was it.
+Tozu::^Then I'll see myself out.
+Tozu::You should get back to your influencer friend, too. It isn’t safe to be spending the night alone.

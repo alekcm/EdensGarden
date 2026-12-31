@@ -1,0 +1,9 @@
+Damon::$Might as well spend my time doing something productive. Not that I’m not expecting a miracle...
+Damon::$Ulysses and I spent about an hour testing the combinations he had written down.
+Ulysses::Ah... It still hasn’t opened...
+Damon::^...Of course.
+Damon::^$Damnit... Why did I even bother?
+Tutorial::Would you like to give Ulysses a gift?
+>>> Yes
+>>> No
+>>> 

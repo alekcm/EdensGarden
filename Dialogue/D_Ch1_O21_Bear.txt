@@ -1,0 +1,2 @@
+Damon::$A large toy bear adorned the bed.
+Damon::$...Something tells me this didn't belong in the room originally.

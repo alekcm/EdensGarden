@@ -1,0 +1,8 @@
+Jean::Hm? What’s the matter?
+Damon::^…Nothing, really.
+Jean::All calm waters, aye? Nice to see we haven’t descended into chaos yet, gahaha!
+Jean::…Knock on wood.
+Damon::^$...Is it worth staying here with Jean so closeby?
+>>> Yes
+>>> No
+>>> 

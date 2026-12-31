@@ -1,0 +1,54 @@
+Diana::Ah, Damon. Back for seconds?
+Diana::Hehe, I knew you were just being grumpy!
+Damon::^…
+Diana::Hm? What’s that look for?
+Damon::...
+Damon::...Diana, be honest.
+Damon::Why did you make our last conversation *only* about me?
+Diana::Uh...I’m sorry?
+Damon::Answer me. It’s not that complicated.
+Diana::Haha...I don’t really understand the problem here.
+Diana::Was I asking too many questions? You could’ve just told me, y’know?
+Damon::It’s more than that.
+Damon::You were so bothered with how I was doing…but why? What did you have to gain from it?
+Diana::Huh? I wasn’t thinking about gaining anything.
+Diana::I was just concerned. Everyone’s been kind of alienating you lately...I thought you’d appreciate some company.
+Damon::…
+Damon::That’s <gradient="HitText">suspicious</gradient>.
+Diana::H-Huh?
+Damon::The way you’re always fretting over other people, checking their mental state…but then refusing to talk about yourself.
+Damon::You can’t tell me that isn’t suspicious behavior.
+Diana::I-I guess so, but...you never asked, so I never brought it up...
+Damon::Then tell me about yourself.
+Diana::What do you want me to say...?
+Damon::...How’s your homelife?
+Diana::Uh...well...
+Diana::My parents are nice, and supportive... We’ve never had to worry about money, which I’m really grateful for...
+Diana::...I-I don’t know. Whenever I talk about this stuff, it sounds like I’m bragging.
+Damon::...
+Diana::Why do you want to know, anyway?
+Diana::Is it because we’re friends?
+Damon::*Friends*? Really?
+Damon::I barely know you. I’m not your friend.
+Diana::I see you as a friend…
+Damon::There’s no such thing as “friends” in a killing game.
+Damon::We’re all competing against each other for our lives — does that sound like an environment which cultivates good will?
+Damon::What you’re doing right now, trying to get personal with me...that’s practically asking for your feelings to be hurt.
+Damon::…Assuming your intentions with me are innocent.
+Diana::^...
+Diana::.....
+Diana::So...you do care.
+Damon::^…Eh?
+Diana::You’re concerned about me, hehe!
+Damon::What? That’s not the point at all! Were you even listening?
+Diana::Yes, but—
+Damon::No, you’re not listening. If you were, you wouldn’t have said that!
+Damon::Why are you so obsessed with seeing the good in people? Do you have a death wish or something?
+Diana::A-Ah...well...
+Damon::$...
+Damon::...Whatever. I don’t care.
+Damon::Go have fun giving everyone the benefit of the doubt.
+Damon::You’ll see who your real friends are when you’re face to face with a killer.
+Diana::^…
+Damon::$...
+Damon::$Everything I say…it just goes in one ear and out the other.

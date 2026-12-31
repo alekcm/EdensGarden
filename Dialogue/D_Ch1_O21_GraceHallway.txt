@@ -1,0 +1,42 @@
+Grace::Feh… Don’t you two yuppies get it? You’re not coming in!
+Desmond::H-Hang on. We’re not here for that.
+Desmond::Damon just wants to ask you a question.
+Grace::He isn’t coming in, either!
+Damon::^Why not? I need to investigate Wolfgang’s dorm room.
+Grace::Back off, soybean! His room is none of your business!
+Damon::...Except it is.
+Damon::I have to search his last known whereabouts, which includes his dorm room by default.
+Grace::What if I said I’ve done the job for you?
+Damon::As in, you’ve searched the room?
+Grace::High and low. Wanna know what I found? *Nothing*!
+Eloise::^Um…for us to believe that, we need to see it ourselves…
+Grace::You think I’m lying?
+Desmond::There’s a chance you could be, unfortunately.
+Grace::Ngh?
+Desmond::Think about it. You haven’t given us any reason to believe you.
+Desmond::Someone who’s got nothing to hide wouldn’t be acting so protective right now, y’know?
+Desmond::It gives the impression there’s something you really don’t want us to see…
+Eloise::Also, um…couldn’t this be considered breaking the rules…?
+Eloise::Tozu wants this game to be fair, but…being prevented from searching every room doesn’t seem very fair…
+Grace::…Even if it isn’t, what are *you* gonna do?
+Eloise::…
+Eloise::I’ll…report it to <gradient="HitText">Tozu</gradient>.
+Damon::$…Huh?
+Grace::A-Aah?
+Desmond::Nice idea. What do you say we look for him now?
+Desmond::If Tozu agrees this is sabotage, he might call Mara to help...
+Grace::O-Oy, it’s not sabotage!
+Grace::I’m not hiding anything about the murder. Don’t try to get me involved!
+Eloise::...Um…Desmond never mentioned Wolfgang’s murder?
+Grace::…
+Damon::^Look. Just let us into the room.
+Damon::If you’re telling the truth, we’ll drop our suspicions.
+Desmond::The reality of the situation is…we gotta invade Wolfgang’s privacy if we wanna know what happened to him.
+Desmond::He would want to investigate our dorms if it were anyone else who died.
+Grace::…
+Damon::^$Grace stood there silently, gritting her teeth.
+Damon::$Then…she stepped away from the door.
+Eloise::Phew...
+Desmond::...Sweet. Thanks, Grace.
+Grace::...
+Damon::$With sighs of relief, we entered Wolfgang’s dorm.

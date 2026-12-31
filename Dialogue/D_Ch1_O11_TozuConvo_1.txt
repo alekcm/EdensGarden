@@ -1,0 +1,25 @@
+Damon::$…No one is here.
+Damon::$Maybe I’m early. I’ll give it a couple more minutes.
+Damon::$…
+Damon::$Jeez, I wish I had my phone.
+Damon::$I packed it in my luggage bag, but I left that bag on the train.
+Damon::$There was so much important stuff in that bag, too...
+Damon::$Not just my phone, but my wallet, my laptop…basically all my personal information.
+Damon::$I hope whoever took my luggage just destroyed it... That would be the merciful thing to do.
+Damon::$…
+Damon::$…...
+Damon::$Okay, it’s been long enough.
+Damon::$There’s no way Tozu didn’t see that note. Did he just ignore it?
+Damon::^Dammit... Dammit!
+Tutorial::^*Creaaak*
+Damon::$Eh?
+Tozu::Cheerio!
+Damon::^Woah!!
+Tozu::Hm? Why the long face?
+Tozu::Don’t tell me…did you think I stood you up?
+Tozu::Tsk! So impatient!
+Tozu::I am a very busy headmaster, you know? Always sifting through boring documents about this and that…
+Damon::Yeah…sure…
+Damon::$He was quick to accuse me there… Did he hear me from outside?
+Damon::A-Anyway…if you're here, that means you saw my message, right?
+Tozu::Ah, yes. The sticky note.

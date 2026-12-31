@@ -1,0 +1,26 @@
+Kai::Aaaaa... Shit...
+Kai::Why didn’t Tozu fix the blackout himself? Is the maintenance of this place seriously our responsibility?
+Kai::The fridge and pantry are restocked everyday, though... Argh, can’t things just be consistent!?
+Damon::$Whining aside, he made a good point. Why *didn’t* Tozu fix the blackout?
+Damon::$Thinking back on his spiel from earlier...
+Tozu::The tablet’s information has been divulged in such a way...
+Tozu::that both the killer and the spotless have equal chance of success.
+Damon::$Did Tozu abstain from fixing the blackout...because it was important to the killer?
+Damon::$They could easily make their escape if no one could see anything...
+Kai::Oh yeah, Damon…since you’re here…
+Kai::I’ve been thinking really hard about those footsteps we heard.
+Damon::^When we were in the storage closet?
+Kai::Yeah. They were soft, right? Like the person was wearing socks?
+Damon::…Now that you mention it, it did sound like socks on a hard floor.
+Kai::Argh! Of all things to be right about, it has to be this...!
+Damon::What do you mean?
+Kai::^I mean…why didn’t the killer just wear shoes?
+Kai::Think about it. The sound of something, like, heels would be pretty distinct, right?
+Kai::Or what about sneakers? They get really squeaky on a smooth floor!
+Damon::^And…?
+Kai::…What I’m saying is, you could totally figure out the shoe from the sound it makes.
+Kai::And if you know what shoes the killer had on, you can just look for the person with a matching pair...
+Kai::But...socks? Anyone can be wearing socks!
+Damon::...The person probably removed their shoes for that reason.
+Kai::Ugh, just our luck...
+Tutorial::“<gradient="HitText">Footsteps</gradient>” has been updated in the Truth Bullet section of your Tozu Trinket.

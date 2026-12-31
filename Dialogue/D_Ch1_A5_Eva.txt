@@ -1,0 +1,41 @@
+Damon::$Eva was staring intently up at something.
+Damon::$I followed her gaze…and saw a large collection of posters hanging from the ceiling.
+Damon::$There were random scribbles covering each poster.
+Eva::Don’t those posters look strange to you?
+Damon::^Yeah, they’re pretty out of place in a pharmacy.
+Damon::It almost feels deliberate…
+Eva::Take a better look at them.
+Eva::Doesn’t it resemble something to you? Anything?
+Damon::^$…
+Damon::$I craned my neck to look at the posters from a different angle, trying to understand what Eva was talking about.
+Damon::$All of a sudden, I saw it.
+Damon::$...An advertisement for...plushies?
+Damon::^Uh...it’s a picture of Tozu.
+Eva::Yes, obviously. But don’t you find it strange?
+Damon::...The little Tozu?
+Eva::The entire advertisement. Why is it only visible from a certain angle?
+Eva::If you stood anywhere else in the room, you’d never know this ad was here.
+Damon::...I see what you’re saying.
+Damon::It makes no sense to hide something like this from view...unless you *want* to keep it a secret.
+Eva::Exactly.
+Eva::Look at the design of it, too. It doesn’t look anything like a normal advertisement.
+Eva::The placement of the text and stuff is all nonsensical.
+Eva::Why is the product’s price so tiny? Pricing is the sort of thing a poster would go out of its way to emphasize.
+Damon::$...That’s probably just bad graphic design skills.
+Damon::Anyway, considering the mysteriousness of this whole advert...
+Damon::Do you think it might be the “secret” Tozu was talking about before?
+Eva::Hmm...
+Eva::Maybe...we should ask some of the others to take a look and see what they think.
+Damon::…You’re joking.
+Eva::Huh?
+Damon::Do you really want their help? Last night those guys shunned us for being honest.
+Damon::If we told them about this cipher, they’d probably be upset that we were the first to discover it.
+Damon::Even if they tried to solve it, I doubt they’d get anywhere. We’re better off just laying low for the time being.
+Eva::^…
+Eva::Alright... That can work.
+Eva::Let’s keep this advertisement a secret between us.
+Eva::For now, we can try and figure out what it actually means.
+Eva::In my opinion, this is definitely what Tozu wanted us to find. It’s too well hidden for it not to be.
+Eva::Meaning…solving this cipher could lead us to something important.
+Damon::^Yeah, I agree…
+Damon::^$If it could mean the difference between life or death…then it’s something we have to figure out.

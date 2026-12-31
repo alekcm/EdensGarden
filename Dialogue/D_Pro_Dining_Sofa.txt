@@ -1,0 +1,2 @@
+Damon::$It’s a comfy looking sofa.
+Damon::$If I sit down, I might not be able to get back up...better refrain for now.

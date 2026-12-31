@@ -1,0 +1,6 @@
+Wenona::Eugh...
+Wenona::At this point, I must have close to a thousand unread emails in my inbox...
+Damon::$A thousand unread emails...?
+>>> Ask her about it
+>>> Walk away
+>>> 

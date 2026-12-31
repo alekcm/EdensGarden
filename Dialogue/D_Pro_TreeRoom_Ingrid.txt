@@ -1,0 +1,44 @@
+Ingrid::What’s this? More friends?
+Damon::^Let’s not go that far. I don’t even know your name or talent yet.
+Ingrid::Then let me tell you!
+Ingrid::^My name is Ingrid Grimwall, and I am the <gradient="HitText">Ultimate Blacksmith</gradient>!
+None::
+Grace::A real blacksmith, ey?
+Grace::Is it anything like how movies depict it? Have you ever made swords out of molten metal?
+Ingrid::Not just swords, but tools, armor, statues... If you can name it, I can forge it.
+Ingrid::It’s never an easy undertaking, I will admit. Sprained muscles are par for the course, but...
+Ingrid::The same way climbing a mountain is painstaking, but reaching the top delivers a high you can never forget...
+Ingrid::...the struggle is all worth it for the outcome.
+Ingrid::Teehee!
+Damon::$No wonder she’s built like an athlete. Her job sounds like nonstop high-intensity exercise...
+Eva::So, how has your kind not gone extinct?
+Ingrid::Ah...extinct?
+Eva::Made redundant by technology.
+Eva::Aren’t there ways to make specialized weapons without overworking yourself?
+Ingrid::Against modern machines, it’s true I’m not an equal match...
+Ingrid::Because...I think I’m better than them!
+Ingrid::Those hunks of metal may look cool, but their creations lack the human touch.
+Ingrid::You gotta keep things natural, traditional...that’s when truly amazing things happen.
+Ingrid::If my creation touches the heart, it’s better than anything made by machine — imperfections be damned!
+Toshiko::Ooooh...
+Damon::$Better than machines, huh?
+Damon::$People have always told me my skills were impressive, but I’m yet to be compared to a computer or something.
+Damon::$How come a blacksmith can receive that sort of acclaim before me?
+Wolfgang::There’s always been a demand for handmade things, especially nowadays. Does your audience skew older by chance?
+Ingrid::Old folks, movie producers, board game enthusiasts...even the occasional youngin’. These are all people who visit me.
+Ingrid::It’s great when I can relate to most of my clients. Their excitement is mine!
+Damon::$Exactly which clients does she relate to?
+Eva::In any case, are you the same as us? Were you also kidnapped on that train and taken here?
+Ingrid::Ohh, I wouldn’t say kidnapped!
+Damon::^What? Did you not black out on that train?
+Ingrid::Eh... No, I did...
+Eva::^Then how else would you describe the situation?
+Ingrid::Hmm, maybe it’s a surprise excursion?
+Ingrid::Better yet, a surprise exam. The people running this program are just puttin’ our abilities to the test!
+Damon::^That’s stupid. If the academy was that unhinged, no one would continue attending it.
+Ingrid::Well, you know...whatever it is, I’m sure we’ll get out of here!
+Damon::$Needless optimism isn’t a substitute for reason.
+Wolfgang::^...By the way, there’s a gathering happening outside the building Ms. Kayura explored.
+Wolfgang::Would you like to join? We plan to discuss some very important matters there.
+Ingrid::Naw, aren’t you nice?
+Ingrid::I’ll get right to it. Don’t do anything silly while I’m gone!

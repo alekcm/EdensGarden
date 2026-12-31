@@ -1,0 +1,52 @@
+Damon::$My body felt really heavy...
+Damon::$It was like I’d just run a marathon, even though all I did was explore a pharmacy.
+Damon::$With a loud groan, I collapsed onto the bed.
+Damon::$...
+Damon::$Except...sleep never came.
+Damon::$Too many questions riddled my mind, each one more confusing than the last.
+Damon::$My silent wakefulness continued for some time, until…
+Tutorial::*Shuffle shuffle shuffle...*
+Damon::$...Eh?
+Damon::$Was that...the sound of the doorknob turning?
+Damon::$What the heck!? Was someone at my door *again*!?
+Damon::^W-Who the hell is it!?
+Desmond::It’s just me...
+Damon::^$…Huh?
+Damon::$Was that…Desmond?
+Damon::$I pulled the door open a crack and peeked outside.
+Desmond::Uh… Could you come out for a second? I wanna talk.
+Damon::Why?
+Desmond::I just have an idea. You’ll see.
+Damon::…
+Desmond::…It’s okay, dude. Look, the others are here as well.
+Damon::$He moved to the side, revealing some students standing behind him.
+Damon::…Oh.
+Damon::Alright, give me a minute.
+Desmond::Okay, that’s everyone.
+Grace::Are you gonna explain why you dragged us out here now?
+Desmond::Yeah, right…
+Desmond::There’s something that’s been bugging me, so I wanted to ask you guys about it.
+Ingrid::*Yawn* So long as you make it quick…
+Desmond::Are the locks to your rooms broken?
+Damon::$Huh?
+Desmond::Last night, I tried to close my bedroom door…but it wouldn’t shut.
+Desmond::Turns out, the lock was broken.
+Desmond::I thought it was just bad luck, but earlier today I heard Grace complaining about a broken lock…
+Grace::Feh?
+Damon::^Wait, so the reason you were messing with my doorknob…?
+Desmond::Yeah, uh… You see…
+Desmond::A broken lock isn’t something you’d want to admit, since it makes you look vulnerable.
+Desmond::I figured not everyone here would want to be truthful, so I had to check for myself.
+Kai::^You could’ve at least asked first!
+Desmond::By the looks of it, we’re all in the same situation.
+Desmond::Everyone’s lock is broken.
+Cassidy::Huh... That puts a whole new spin on my early morning door-busting…
+Cassidy::I mean— hey, don’t expose us! That’s unfair!
+Desmond::Hold on, I’m not trying to expose anyone…!
+Eloise::Um, I think I get what he’s trying to say.
+Eloise::You just want everyone to be honest with each other…so we can cover all our bases…right?
+Desmond::Yeah… That’s right…
+Wolfgang::This *is* valuable information, even if you did go about obtaining it the wrong way.
+Wolfgang::Next time you’re worried about something, consult me first.
+Desmond::Will do…
+Wolfgang::Anyway, we need to deal with this issue now. It’s not safe for us to be sleeping in unlocked rooms.

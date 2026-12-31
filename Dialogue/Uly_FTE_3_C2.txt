@@ -1,0 +1,6 @@
+Damon::^Is it...the cow painting?
+Ulysses::According to my notes...there is no "cow painting" on display in this building.
+Damon::^$...I see.
+>>> The Rabbit Painting
+>>> The Owl Painting
+>>> 

@@ -1,0 +1,23 @@
+Damon::$Eloise was kneeling on the floor, sorting through Wolfgang's bedside ottoman with a serious look on her face.
+Damon::^Hey. Can we talk for a second?
+Eloise::...Ah.
+Eloise::Um... Okay.
+Damon::^$She closed the ottoman and stood up, now wearing the same nervous expression she always did.
+Eloise::Is there...something wrong?
+Damon::^I want to know your whereabouts during Wolfgang’s murder.
+Eloise::...Oh.
+Eloise::Um... When the murder happened...I was with Desmond in the courtyard.
+Damon::Eh? The courtyard?
+Eloise::...Yes?
+Eloise::You can ask Desmond to confirm...if you’re confused...
+Damon::...No, I’m fine.
+Damon::Let me just ask this...what were you doing during the blackout?
+Eloise::B...Blackout?
+Damon::Yeah. You *did* experience it, right?
+Eloise::N-No... I don’t think there was ever a blackout.
+Eloise::We were only alerted to the murder because of Tozu’s announcement...
+Damon::...I see.
+Damon::^$So...my theory was right.
+Damon::$If Wenona never experienced a blackout in the tree room, and Eloise never experienced a blackout in the courtyard...
+Damon::$...both those buildings must be connected to an entirely different power source.
+Tutorial::“<gradient="HitText">Blackout</gradient>” has been updated in the Truth Bullet section of your Tozu Trinket.

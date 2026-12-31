@@ -1,0 +1,14 @@
+Wolfgang::…
+Wolfgang::Say, Damon…have you, by chance, taken a liking to any of our peers?
+Wolfgang::Quite a few are around your age.
+Damon::^We’re in a killing game, romance hasn’t been on my mind.
+Wolfgang::Hm…but I could have sworn you were sneaking glances at a few students the other day…
+Damon::W-What are you, a little kid? Don’t make stuff up!
+Wolfgang::Haha. Hit a sore spot, did I?
+Damon::^$Dammit… This guy…
+Damon::$It took more time than I was willing to admit, but I eventually steered Wolfgang off the subject.
+Damon::$He was good with words, I’ll give him that…
+Tutorial::Would you like to give Wolfgang a present?
+>>> Yes
+>>> Not Really
+>>> 

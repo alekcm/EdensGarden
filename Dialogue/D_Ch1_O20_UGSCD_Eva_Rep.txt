@@ -1,0 +1,4 @@
+Eva::A better name for “extension” cords would be “connector” cords.
+Damon::^That’s already a name for a different kind of cord.
+Eva::I know. But the name works better here.
+Damon::$...Sure.

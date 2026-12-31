@@ -1,0 +1,17 @@
+Jean::...as is a sailor’s nature.
+Damon::$...
+Damon::^So...I assume you don’t live on your family’s ship anymore?
+Jean::Nah. Not when I have my own to look after.
+Jean::But, I support 'em from afar. Pay off things for them, treat 'em to things they otherwise wouldn't be able to afford...
+Jean::It's how I make the most of my situation.
+Damon::...Your situation?
+Jean::Living away from my family.
+Damon::...Right.
+Damon::^$I'll give it to the guy, he's pretty creative with his lies.
+Damon::$But, he's not fooling me.
+Damon::$He talks about "treating" his family, as if he has tons of money to spare...
+Damon::$...but doesn't that contradict his whole 'downtrodden captain' shtick?
+Damon::$We haven't been Ultimates long enough for allowance money to justify that type of spending, either...so unless he's getting his money from somewhere else...
+Damon::$...then his story *has* to be fabricated.
+Tutorial::FTE complete!
+Tutorial::Page 4 of Jean’s Report Card has been updated.

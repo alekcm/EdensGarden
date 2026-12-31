@@ -1,0 +1,26 @@
+Jean::So, Damon...come back to hear more of my story, have you?
+Damon::^...I don't care about that.
+Jean::Is that so...?
+Jean::Then, why are you here?
+Damon::…
+Jean::...
+Jean::Listen up, Damon... I’ve got a riddle for you.
+Damon::…A riddle?
+Jean::Aye, don’t look so sour. It’s an easy one, I promise.
+Jean::^*Ahem*.
+Jean::“What is the cloth which binds my crew together”?
+Damon::$The cloth which...what?
+Jean::Go on. Tell me what you think.
+Damon::^…
+Jean::No clue?
+Jean::Huh. I didn’t think such a simple riddle could best you…
+Damon::...Just give me a moment to think, will you?
+Jean::Haha... I eagerly await your answer.
+Damon::...Tch.
+Damon::^$There’s no way a guy like *him* can outsmart me.
+Damon::$“What is the cloth which binds my crew together”... Normally, I'd say the "cloth" is a metaphor for something abstract...
+Damon::$...but knowing this guy, he's probably using the word literally.
+Damon::$In which case...the "cloth" is probably...
+>>> His boots
+>>> His pants
+>>> His headband

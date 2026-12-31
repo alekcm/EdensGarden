@@ -1,0 +1,13 @@
+Damon::$The lawsuit, too... She must have used her power to sweep it under the rug.
+Damon::$Of course. The rules are different when you’re rich.
+Wenona::...
+Damon::$The rules are different, and yet...what did she say?
+Damon::$”Being too public will just invite drama”.
+Damon::$...
+Damon::$Was she talking about another lawsuit? Why does it matter if there’s another one?
+Damon::$Her company’s a monolith—a tiny bit of battery won’t suddenly make it crumble.
+Damon::$*She* of all people should know that.
+Damon::$So, what exactly is there to fear about going public?
+Damon::$...
+Tutorial::FTE complete!
+Tutorial::Page 5 of Wenona’s Report Card has been updated.

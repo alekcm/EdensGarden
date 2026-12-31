@@ -1,0 +1,8 @@
+Ingrid::Look at this nice lil' printer they got going on over here!
+Damon::$Now that she mentions it, I haven't seen a printer in ages.
+Damon::$What's with this "academy" and its technology? Sometimes it's outdated, sometime it's modern...
+Ingrid::Mmm... How frustratin' that it can't be hooked up to anything..
+Damon::$...
+>>> Make a suggestion
+>>> Walk away
+>>> 

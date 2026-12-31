@@ -1,0 +1,7 @@
+Damon::$It’s not a bad place to relax, and this guy probably won’t bother me either.
+Damon::$Mark and I sat in silence for a few minutes.
+Damon::$That was…incredibly awkward.
+Tutorial::Would you like to give Mark a present?
+>>> Yes
+>>> No
+>>> 

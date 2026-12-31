@@ -1,0 +1,9 @@
+Ulysses::Hmmm... A game tournament...
+Damon::^Will you be attending?
+Ulysses::...Ah...No...
+Ulysses::Video games make me motion sick.
+Damon::…Understandable.
+Damon::^$I only get motion sick on buses. Although I doubt that’s worth bringing up.
+>>> Bring it up
+>>> Walk away
+>>> 

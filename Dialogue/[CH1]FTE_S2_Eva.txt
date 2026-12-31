@@ -1,0 +1,7 @@
+Eva::…
+Eva::...You’re staring.
+Damon::$...
+Damon::$...Is it even worth speaking to Eva...?
+>>> Give her company
+>>> Leave her alone
+>>> 

@@ -1,0 +1,6 @@
+Damon::$I’ve been to this rodeo before, and I’m not wasting my time again.
+Damon::$Still, this was the most talkative Eloise had ever been... What made her clamp up like that last minute?
+Damon::$Was it the mention of her sisters? She’s the one who brought them up, though.
+Damon::$Jeez...some people just expect you to read their mind...
+Tutorial::FTE complete!
+Tutorial::Page 4 of Eloise's Report Card has been updated.

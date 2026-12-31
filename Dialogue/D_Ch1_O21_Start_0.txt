@@ -1,0 +1,50 @@
+Damon::$As Eva and I emerged from the basement, on the lookout for anything which could aid us in our investigation...
+Eloise::*Sniff*...
+Damon::^Eh?
+Damon::^$Right in front of us, a flustered Eloise was huddled with her back to the wall.
+Damon::$Standing next to her…
+Desmond::…Ah. Sup, you guys.
+Desmond::Might wanna lower your voice around here. Some…*stuff* has happened.
+Eloise::*Sniff*...
+Eva::Is something wrong...?
+Eloise::H-Hah...
+Desmond::Sorry. Eloise had a bit of a frightening experience recently.
+Damon::^I think we all have.
+Desmond::Well, yeah. The scene downstairs is bad...but I’m talking about something else.
+Eloise::^*Sniff*…
+Eloise::A-After Tozu left, we tried going inside Wolfgang’s room to look for clues...
+Eloise::…but the moment we stepped in...*she* suddenly pounced on me...
+Damon::$She…?
+Eloise::*Sniff*… She dragged me out…and Desmond ran after us.
+Eloise::I haven’t been able to get my heart to stop beating so quickly since...
+Damon::^Hold on… This “she” you’re referring to…
+Desmond::…Yup. It’s <gradient="HitText">Grace</gradient>.
+Desmond::She’s been guarding Wolfgang’s dorm ever since she kicked us out.
+Damon::$Grace...was blocking access to Wolfgang’s dorm? What the hell?
+Eva::^We can’t let her bar us from entering his room. The Class Trial could start at any moment.
+Desmond::That’s what I tried telling everyone else, but they pretty much gave up.
+Desmond::Jett and Mark went to the dining hall, Diana went to the laundry room, and Toshiko and Ingrid went to the courtyard.
+Desmond::Eloise and I, though… We’re not gonna let this slide.
+Desmond::We *gotta* get inside that dorm room. So, we’ve been brainstorming other ways to approach Grace…
+Desmond::…and we’ve landed on something.
+Desmond::Performing…a brief “inquisition”.
+Damon::^Inquisition?
+Desmond::If Grace doesn’t wanna cooperate, we’ll start badgering her with questions. Poke at her ego until it eventually retreats.
+Desmond::…If you want, you can join us.
+Desmond::A debater must be good at dishing verbal beatdowns, yeah?
+Damon::…Hm.
+Damon::I *did* come here to inspect Wolfgang’s dorm…so I might as well.
+Eva::^If that’s the case…
+Eva::I’ll go to the dining hall and ask Jett and Mark for their testimonies.
+Damon::^You’re not coming along?
+Eva::Grace...isn’t someone I’d like to be around right now.
+Eva::You three can handle her.
+Damon::^$Something tells me she’s just afraid of her talent being mocked.
+Desmond::No sweat. Have fun with Jett and Mark.
+Eva::…Goodbye.
+Damon::$Eva left in the direction of the laundromat, clearly taking the long route to the dining hall.
+Eloise::S…Should we approach Grace, then?
+Desmond::Yeah. Let’s not waste any time.
+Eloise::Right… Okay…
+Desmond::Do you wanna take the lead, Damon?
+Damon::^…Oh. Sure.

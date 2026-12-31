@@ -1,0 +1,12 @@
+Cassidy::To be honest with you, I think you're really overdressed for an orientation.
+Damon::^Orientation?
+Cassidy::You know, the one for Eden’s Garden Academy?
+Damon::$Right... The one we would’ve attended had we not been kidnapped…
+Damon::...
+Damon::...Are you really calling me *overdressed*?
+Cassidy::Mmm...maybe “kitschy” is better.
+Damon::^$That’s ridiculous. I was dressing for an *orientation*.
+Damon::$If anything, *she’s* underdressed.
+>>> Dispute her claim
+>>> Walk away
+>>> 

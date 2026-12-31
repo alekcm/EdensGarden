@@ -1,0 +1,3 @@
+Damon::$Though the room itself looked shabby and old, these machines were quite modern.
+Damon::$It’s like the room I woke up in having that generator.
+Damon::$Why are bits of modern technology scattered throughout an otherwise abandoned building?

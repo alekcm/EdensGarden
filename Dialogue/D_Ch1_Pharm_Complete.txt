@@ -1,0 +1,9 @@
+Damon::$I’ve talked to everyone and explored the entire pharmacy.
+Damon::$Apart from the cipher, there wasn’t anything in here that could help me escape.
+Ingrid::There you are!
+Ingrid::Come to the front of the pharmacy. We found somethin’!
+Damon::^What did you find?
+Ingrid::Some kinda PIN pad thingy…just take a look for yourself, will ya?
+Damon::^$PIN pad…”thingy”?
+Damon::$If it was enough to send her flying over here, I may as well check it out.
+Damon::$I followed Ingrid to the front of the pharmacy.

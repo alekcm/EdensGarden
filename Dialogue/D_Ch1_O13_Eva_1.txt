@@ -1,0 +1,29 @@
+None::
+Damon::$Once we entered the room, Eva took a quick glance outside.
+Eva::Finally, we’re alone.
+Eva::This is what I wanted to show you.
+Damon::$She pulled out a familiar envelope and handed it to me.
+Damon::$I quickly opened it.
+Damon::$...
+Damon::$”With his weapons at hand, Desmond guards the only one he trusts.”
+Damon::$...
+Damon::$...Huh?
+Damon::$This blackmail...wasn’t mine?
+Damon::^Eva...why are you showing this to me?
+Eva::Because I’m worried, duh.
+Damon::^$“Duh...”
+Damon::$It was just one word, but it sounded so weird coming from her.
+Eva::This blackmail shows that Desmond has a bunch of dangerous weapons at his disposal.
+Eva::That kind of stuff would give someone a huge advantage in a killing game.
+Damon::^...It would stand to reason.
+Eva::Also, this blackmail isn’t a personal secret, so telling him about it wouldn’t give him any relief.
+Eva::If anything, telling him could put me in danger.
+Damon::That’s true, I guess...
+Damon::But…why are you telling *me* this?
+Damon::It’s not like I can do anything to help.
+Eva::^...
+Eva::It’s because…I trust you.
+Damon::$Huh?
+Eva::You took my side way back at the beginning, remember?
+Eva::We were the only people who refused to listen to that lawyer...
+Eva::...and you helped solve the mystery behind that whole case.

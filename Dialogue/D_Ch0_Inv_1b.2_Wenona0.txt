@@ -1,0 +1,6 @@
+Wenona::That security camera… It's <gradient="HitText">brand-new</gradient>.
+Damon::$Now that she’s mentioned it, it *does* look out of place.
+Damon::$You think it would have gathered dust like the other items in here… Did it recently get cleaned or something?
+Wenona::My company’s headquarters have similar ones installed, except these cameras are even more high-tech.
+Wenona::Hmph. Typical school, spending more on security than educating their students…
+Damon::$…That’s assuming this is even the academy’s doing.

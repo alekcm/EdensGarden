@@ -1,0 +1,51 @@
+Ingrid::Take a look at this!
+Damon::$On the wall behind her...
+Damon::^...Damn.
+Damon::$It was a massive vault door—the kind you would see guarding a treasury of precious artifacts.
+Damon::$In the middle, a tiny PIN pad emitted an ominous green glow.
+Ingrid::^It was hidden behind one of the cabinets.
+Ingrid::Cassidy and I noticed a small crevice between the cabinet and the wall, so I pushed it aside to get a better look!
+Toshiko::All by yourself? Incredible…
+Wolfgang::You’re very reliable, Ms. Grimwall.
+Ingrid::Teehee. It was nothin’.
+Ulysses::Hmm... There are four zeros on the screen...
+Ulysses::Whatever the code to this PIN pad is...must be four digits long.
+Cassidy::Sooooooo, anybody got a clue what to put in?
+Damon::$She looked at everyone curiously. We all shook our heads.
+Cassidy::Fine. I’m just gonna try out the standard ones.
+Damon::$She inputted a very unfunny number into the PIN pad. The kind of number only little kids would laugh at.
+Jett::Take this seriously, bro.
+Cassidy::Lame! You guys have no sense of humor.
+Mark::We do. That’s why we didn’t laugh.
+Grace::Ugh, just break the damn thing!
+Desmond::That would be a hindrance. This might lead to something important.
+Eloise::Um…maybe the right combination can be found elsewhere?
+Eloise::We should look around more…maybe in our dorms…if you want…
+Ulysses::I can try and look for some information on a—*yawn*—mysterious code…
+Eva::It might not even be solvable for us.
+Eva::For all we know, this could just be for the people running this place.
+Diana::That’s a good point. Maybe it’s just a red herring!
+Cassidy::Didn’t Tozu ask us to look around here, though? Why bother if there’s no fun puzzle to solve?
+Eva::Maybe he wanted to confuse us with a meaningless PIN pad.
+Eva::This is his killing game. He doesn’t need to tell the truth.
+Cassidy::So this mystery is totally bogus? *Grumble*... How anticlimactic!
+Eva::I think we should stay away from this keypad and focus on escaping.
+Desmond::What if this *is* our escape? Can we at least give the place one more look, together?
+Jett::Bro, I’ll be honest with ya. I might fall asleep if I have to look through more perfumes again.
+Wolfgang::It does seem fruitless to keep investigating this pharmacy with no rhyme or reason.
+Kai::I’m with y’all. Makes sense to just leave it alone…
+Jean::Hm…
+Jean::In that case, it looks like we’ve investigated all we can.
+Jean::I reckon we all head out for now.
+Tutorial::…*Beep beep beep*!
+Jean::Ngh? This *again*?
+Cassidy::Another update, huh? Third time’s the charm!
+Damon::$Once again, we began to fiddle with our watches.
+Kai::…
+Kai::Y…You’re joking, right?
+Kai::Are these...<gradient="HitText">profiles</gradient> of us?
+Damon::$Sure enough…there was an entire profile written about me.
+Damon::$My age… My height… My weight… Even my signature had been included.
+Damon::$What…the hell is this!?
+Damon::$How was this information obtained!?
+Jett::Toshiko, you’re <gradient="HitText">fourteen</gradient>? You look like you’re nine.

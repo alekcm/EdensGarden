@@ -1,0 +1,10 @@
+Cassidy::Wanna hear a joke?
+Damon::^No thanks.
+Cassidy::^*Ahem*
+Cassidy::What did the pirate say when she turned 80?
+Damon::^...
+Cassidy::Hehe~ You don't know, do you?
+Damon::*Sigh*...
+>>> Answer
+>>> Walk away
+>>> 

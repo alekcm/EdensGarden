@@ -1,0 +1,7 @@
+Wenona::A game tournament, huh?
+Wenona::Whatever satiates the people here, I suppose.
+Damon::$Seems she's indifferent to the whole thing.
+Damon::$...
+>>> Give your opinion
+>>> Don't even bother
+>>> 

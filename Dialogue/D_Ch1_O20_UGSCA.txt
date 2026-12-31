@@ -1,0 +1,43 @@
+Eva::Okay. This is Storage Closet A.
+Damon::^Yeah, let’s take a look around.
+Damon::^$As I began to inspect the shelves...
+Damon::$...the glint of something shiny caught my eye.
+Damon::^...Eh?
+Damon::E-Eva, look!
+Damon::There’s a rolling pin here...and handprints on it, too!
+Eva::...What are you implying?
+Damon::That someone used this recently — and not for its intended purpose.
+Damon::Look. Can you see how the handprints are at the base of the pin?
+Damon::You aren’t rolling much dough if you’re wielding this thing like a tennis racket, are you?
+Damon::The pin is also really dusty. If it came from the kitchen, it would be clean like the other utensils there...
+Eva::Yeah, agreed.
+Damon::...
+Damon::Not only that...
+Damon::Right... There’s a dent on the pin, too!
+Eva::Really?
+Damon::On the end opposite the handprints... Can you see it?
+Eva::...Okay, yeah. I can see that.
+Damon::$Handprints and a dent...that’s definitely not a coincidence.
+Damon::Could this pin...have something to do with that mark we found on Wolfgang’s neck?
+Damon::If it was used to knock him out, it would not only explain the dent on the pin...but the bruise on Wolfgang’s neck.
+Eva::Hmm...
+Eva::How did it make its way into this closet, though?
+Damon::What do you mean?
+Eva::How did the pin make its way into the closet after the killer used it?
+Damon::Oh.
+Damon::I mean...if the footsteps Kai and I heard were the killer’s, they probably chucked the pin in here on their way out.
+Eva::...No. That’s not what happened.
+Damon::Eh?
+Eva::^If the killer entered this closet and hid the rolling pin...
+Eva::...Grace and I would have seen them.
+Damon::$Crap, of course... She and Grace were investigating this closet at the time!
+Damon::^What if...the killer placed the pin in here before any of us came downstairs?
+Eva::...If they were out in the hallway, why didn’t they use that as their chance to escape?
+Damon::$Damnit. She’s right about that, too.
+Damon::$Could this rolling pin really be unrelated? But it lines up so well with the other evidence...
+Tutorial::^“<gradient="HitText">Steel Rolling Pin</gradient>” has been added to the Truth Bullet section of your Tozu Trinket.
+Eva::Okay. I don’t think there’s anything else to this room.
+Eva::Let’s keep investigating.
+Damon::^$...
+Damon::$One moment she’s speaking nonsense, the next she’s totally coherent...
+Damon::$...I don’t think I’ll ever understand this girl.

@@ -1,0 +1,9 @@
+Ingrid::Mind you, this was happenin’ before the UTP recognised me. When I became the Ultimate Blacksmith last year, business more than quadrupled!
+Damon::^Wait, did you say "quadrupled"?
+Ingrid::Mhm!
+Ingrid::^If I can be perfectly honest, I appreciate the UTP for givin’ us traditional blacksmiths the spotlight.
+Ingrid::It’s for sure made it easier to put food on my family’s plates.
+Damon::$...
+Damon::$Food on her family’s plate, huh...
+Tutorial::FTE complete!
+Tutorial::Page 4 of Ingrid’s Report Card has been updated.

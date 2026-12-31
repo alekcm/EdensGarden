@@ -1,0 +1,28 @@
+Eva::For a while, it actually worked. I managed to compose myself during the investigation, and the mock trial...
+Eva::Even after Tozu announced the killing game, I still had it in me to argue with Wolfgang.
+Eva::It finally felt like...I wasn't going to be the one people walked over.
+Damon::$...
+Eva::But it all fell apart...when my true talent was revealed.
+Eva::That’s how it ended up this way.
+Damon::$…
+Damon::$There were so many questions running through my mind.
+Damon::$Her talent didn’t sound as impressive compared to others…but did it really justify taking such extreme measures?
+Damon::$Did she really not see the harm in lying like that?
+Damon::$I...had no idea myself.
+Damon::$No idea if she acted in self defense...or simply to feel superior...
+Damon::$It all seemed so destructive.
+Damon::$Everything about it, including the supposed “solution”...it was so self-destructive.
+Damon::$Can an Ultimate hate their own talent that much?
+Eva::Hey... Don’t tell anyone else about this.
+Eva::If Wolfgang or Wenona find out, they’re never going to leave me alone.
+Damon::^...Your secret is safe with me.
+Damon::From now on, though, we need to trust each other. Because otherwise, we’re alone in this.
+Eva::...Okay.
+Damon::$...
+Damon::^$This girl was pretty confusing, and clearly not conscious of her own safety...
+Damon::$...but she still <gradient="HitText">trusted me</gradient>.
+Damon::$That much was clear when she showed me Desmond’s blackmail.
+Damon::$If this means we’re allies now...I think I’m fine with that.
+Eva::...
+Eva::Should we go now?
+Damon::^...

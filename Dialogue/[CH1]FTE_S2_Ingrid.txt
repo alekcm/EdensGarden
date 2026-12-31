@@ -1,0 +1,10 @@
+Ingrid::Phew... I'm plum 'tuckered out...
+Ingrid::S'not like me at all... Guess I oughta hit the hay early…
+Damon::^…
+Ingrid::…Ah, hiya Damon! How’s your day going?
+Damon::…Fine, I guess.
+Ingrid::You don’t sound too good, hun. Got any grime botherin’ you?
+Damon::^$…Is she asking me if there’s a problem?
+>>> Answer her
+>>> Walk away
+>>> 

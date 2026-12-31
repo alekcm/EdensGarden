@@ -1,0 +1,1 @@
+Damon::$There are some things in this room I want to investigate first.

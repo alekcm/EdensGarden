@@ -1,0 +1,26 @@
+Damon::Yeah?
+Diana::^Eva’s seemed pretty down in the dumps lately, and I feel really bad.
+Diana::Has she...told you anything?
+Diana::Because...you two seem close, and she hasn’t opened up to me yet…I was hoping to get a better read on her feelings, y’know?
+Diana::It’s a bit awkward seeing her so solemn and not being able to say anything…
+Damon::^$...
+Damon::No, she hasn’t mentioned anything.
+Diana::Oooh. Okay…
+Diana::Well, in any case... if you ever need someone to talk to... just come find me, alright?
+Damon::Hm.
+Diana::^Haha... Sweet dreams!
+Damon::$Diana returned to the room she and Eva were sharing.
+Damon::$...
+Damon::$...Is she really that concerned for my feelings?
+Damon::$While I wouldn’t put it past her, a part of me had to wonder....
+Damon::$Could it be possible...she was trying to pry information out of me?
+Tutorial::*Ding dong bing bong*
+Tozu::It is now 8 p.m.!
+Tozu::Nighttime is officially upon us. Please return to your dorm rooms and prepare for a good night’s sleep...
+Tozu::...or don’t! I’m not your parent.
+Tozu::Just remember: tonight could be the night which changes your life forever.
+Tozu::Whether that’s for better or worse...is for you to find out.
+Tozu::Goodnight~
+Tutorial::*...Click!*
+Damon::$...
+Damon::$Lost in my thoughts, I walked the rest of the way to Kai’s room.

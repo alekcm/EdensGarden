@@ -1,0 +1,7 @@
+Damon::^...Having fun down here?
+Eva::...
+Eva::...I'm avoiding the others.
+Damon::^$...By hiding in the underground hallway of all places?
+>>> Question her
+>>> Do nothing
+>>> 

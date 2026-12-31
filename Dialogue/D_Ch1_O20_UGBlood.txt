@@ -1,0 +1,21 @@
+Damon::$There’s dried blood on the floor...
+Damon::$For some reason, it seemed to pool right around this particular spot...
+Eva::Hmm... Dried blood...like in the boiler room.
+Damon::^You noticed the blood in there?
+Eva::I noticed you noticing it.
+Damon::I see.
+Eva::…So, who do you think left all this blood behind?
+Damon::Well…it can’t be Wolfgang, can it?
+Damon::Considering the sort of injuries he sustained, it wouldn’t make sense for him to have spilt a lot of blood.
+Damon::Which means…the only possibility we’re left with is…
+Eva::The blood belongs to someone else?
+Damon::Yeah. Exactly.
+Tutorial::^“<gradient="HitText">Blood Spots</gradient>” has been updated in the Truth Bullet section of your Tozu Trinket.
+Eva::…
+Eva::If I didn’t notice the blood here, would you have pointed it out to me?
+Damon::^Eh?
+Eva::I would’ve pointed it out to you, if the roles were reversed.
+Eva::That way you’d know not to step on it.
+Damon::$…
+Damon::…Sure. I’d point it out.
+Eva::…Thanks.

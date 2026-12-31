@@ -1,0 +1,10 @@
+Desmond::Something I noticed about this place…
+Damon::^Eh?
+Damon::^$Desmond stood with his arms folded, looking out at the trees that surrounded the perimeter of the courtyard.
+Desmond::…Yeah... This place reminds me of a hiking trail I sometimes take.
+Desmond::It has a ton of wildlife, though. The trail, I mean.
+Desmond::Last time I was there, I actually saw a painted bunting. Crazy, huh?
+Damon::$What the hell is a "painted bunting"?
+>>> Ask him
+>>> Walk away
+>>> 

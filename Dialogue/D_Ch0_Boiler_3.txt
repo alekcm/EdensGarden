@@ -1,0 +1,28 @@
+Eva::...
+Damon::$Even with all the strange things around me, my gaze kept returning to this girl.
+Damon::$There’s something about her that seemed almost...familiar.
+Damon::$...Wait, that’s it!
+Damon::$She was on the train I boarded!
+Damon::^Hey, we’ve met before.
+Eva::On that train?
+Damon::...Yeah.
+Eva::Mhm. Things turned upside down not long after you arrived.
+Eva::A strange smell started to come from that travel bag, and then everything turned black...
+Damon::R-Right. Just what the hell was that?
+Eva::I think it was a chemical agent. The bag must have been equipped with a gas bomb or something.
+Eva::Someone clearly wanted to knock us out.
+Damon::$...Sounds like she’s been thinking hard about it. Maybe that’s why it took her so long to wake me up.
+Damon::Sure, I was thinking the same...but whose bag was it? Why did they want to knock us out?
+Damon::And...why aren’t we on the train anymore? Where *are* we?
+Eva::^Considering our surroundings...some sort of boiler room?
+Damon::$As she raised a hand to push up her glasses, something large and metallic on her wrist caught my eye.
+Damon::$It looked vaguely like...a watch?
+Damon::^Hey, what’s that on your hand?
+Eva::You tell me. It appears you have one as well.
+Damon::Huh?
+Damon::$At those words, I looked down at my hand...
+Damon::What the—!?
+Damon::$Sure enough, I was wearing the same device.
+Damon::$It’d been fitted tightly around my wrist...but it felt like I was wearing nothing at all.
+Damon::H-Hey, I’m not wearing this!
+Damon::$As I grabbed a hold of the device and pulled, a tiny surge of electricity ran through my wrist.

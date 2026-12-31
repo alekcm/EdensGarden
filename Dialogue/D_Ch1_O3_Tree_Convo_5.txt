@@ -1,0 +1,16 @@
+Wolfgang::...!
+Damon::$The shutter was now gone...revealing a hallway on the other side.
+Damon::$At the very end, I could see a huge metallic door with a bright red alpha symbol painted over it.
+Cassidy::Heh, check it out! This matches what we saw on the map!
+Toshiko::Is *this* the "sanctuary"...?
+Jean::Aye, according to the map.
+Jean::As for whether or not this place is true to its name... Well, it's probably better I just show you inside.
+Jean::Follow me.
+Eloise::U-Um... I-Is it really a good idea to approach that door?
+Wolfgang::...Yes. I think it’s best we listen to Jean’s directions for now.
+Damon::^You *want* to investigate? Didn’t you just say we should resist the killing game?
+Wolfgang::It is not the act of investigating that matters, but our *reason* for investigating.
+Wolfgang::Our resistance against the killing game begins when we refuse Tozu’s bait.
+Wolfgang::So long as we expel his “secret” from our minds, exploring should come at no cost to our safety.
+Cassidy::^Hell yeah! We’re gonna be raiding this like we’re on the Dreadnaught!
+None::

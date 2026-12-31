@@ -1,0 +1,17 @@
+Damon::Go where?
+Eva::I left something…in the oven.
+Damon::…Oven?
+Eva::I was making myself an afternoon snack.
+Damon::Did you now?
+Eva::^Yeah. I gotta go check.
+Damon::$…And there she goes.
+Damon::^*Sigh*.
+Damon::$I didn’t care enough to call out her lame attempt at an excuse.
+Damon::$Obviously, she was lying. What else is new?
+Damon::$Her earlier recount of the UTP was probably littered with lies, too.
+Damon::^$...
+Damon::$And yet...I keep returning to her, don’t I?
+Damon::$I keep returning to talk.
+Damon::$...
+Tutorial::FTE complete!
+Tutorial::Page 4 of Eva’s Report Card has been updated.

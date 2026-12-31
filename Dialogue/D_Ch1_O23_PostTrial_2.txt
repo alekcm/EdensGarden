@@ -1,0 +1,36 @@
+Kai::H-How did Eva figure out the password to the PIN pad, though?
+Kai::Did she enter a bunch of random numbers until it, like...finally worked?
+Ulysses::A-A four digit code would have...thousands of potential combinations.
+Ulysses::Unless Eva encountered unbelievable luck, the chances of her guessing that code in only a few days...is extremely unlikely.
+Cassidy::Then...how did she get access to the traitor perk?
+Damon::$The four numbers to unlock the PIN pad...how did Eva figure them out?
+Damon::$...
+Damon::$There’s...only one way.
+Damon::$Only one way I could see her obtaining the correct answer...
+Damon::^...It’s to do with that poster, isn’t it?
+Damon::That mysterious poster in the pharmacy...
+Jett::^...Nyeh? What poster are you—
+Tozu::Ding ding ding! Correct!
+Tozu::Yes, hidden inside one of the pharmacy’s rooms is a poster which <gradient="HitText">reveals the code to the PIN pad</gradient>!
+Cassidy::For reals!?
+Damon::^How can that poster reveal the code, though...?
+Damon::^I knew it had to be important somehow. None of the visuals made sense, which is exactly why it caught my attention...
+Damon::...but I didn’t know what to do with that information. How to decipher what I was seeing...
+Tozu::And that is where you fell short of your mathematically gifted peer.
+Tozu::With her keen eyesight and quick thinking, she saw the poster for what it really was...
+Tozu::An <gradient="HitText">equation</gradient>!
+Damon::^What!?
+Tozu::^Every detail is deceitful. Those exclamations of grandeur may in fact be hints towards a certain something’s nature, and that large star a stand-in for a coordinate plane...
+Tozu::Well, not that it matters anymore. The passcode to that precious PIN pad is, after all, <gradient="HitText">being changed as we speak</gradient>.
+Tozu::To quote the words of my parent's parent's parents: “the road to freedom must always be paved with obstacles”!
+Cassidy::No way! A math equation is totally up Eva’s alley!
+Damon::^Eva…you told me you couldn’t understand the poster...
+Tozu::^Of course she did. That equation is the key to the traitor perk — handing it over would mean handing the perk over.
+Desmond::So the traitor perk was Eva’s reward for solving the puzzle...?
+Kai::T-The heck even *is* the perk? You still haven’t explained that yet!
+Tozu::I assure you it’s a very handy thing to have.
+Tozu::You see...this traitor perk allows the owner to access the <gradient="HitText">school’s security cameras</gradient> using a <gradient="HitText">tablet</gradient>.
+Tozu::That tablet, of course, being on Eva’s person right now.
+Jett::Whaaaaaaa!?
+Eva::...
+Damon::^S-So...I was right...

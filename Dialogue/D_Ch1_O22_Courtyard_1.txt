@@ -1,0 +1,41 @@
+Damon::$Then she was already inside the pharmacy by 8 a.m…
+Damon::^So, Wolfgang...he looked totally fine when you saw him?
+Toshiko::Yes…nothing seemed awry…
+Damon::^$Huh... Doesn’t that call into question what Grace told me earlier?
+Damon::$Either Grace lied to me about Wolfgang calling in sick, or she was telling the truth…
+Damon::$…and Wolfgang just got outed as a liar.
+Damon::$...
+Damon::$I can probably deduce an answer…if I know what time Grace left Wolfgang’s dorm.
+Damon::$If she left before 8:10 a.m., then she would've already been out of the picture by the time Wolfgang made his move...
+Damon::$...hence why she only remembers him in bed.
+Damon::$However, if she left *after* 8:10 a.m., then she would’ve been there for Wolfgang’s encounter with Toshiko…
+Damon::$…which means she lied about Wolfgang being bedridden during the period of time she was in his dorm.
+Damon::$...Funny how she never gave me a time.
+Tutorial::“<gradient="HitText">Toshiko’s Fetch Quest</gradient>” has been added to the Truth Bullet section of your Tozu Trinket.
+Eva::What else happened after Toshiko saw Wolfgang?
+Ingrid::Hm…that blackout sure gave us a spook.
+Ingrid::Toshiko and I decided to stay where we were until the lights turned on, though we did watch you and your buddies pass by.
+Damon::^You saw that?
+Ingrid::Heard it first, *then* took a peek!
+Ingrid::I would’a said something, but I still wasn’t feeling my usual self. So, we watched you up until you all went down the stairs.
+Ingrid::Erm... That must’a been how you found the crime scene, right?
+Damon::Yeah, that’s right.
+Ingrid::Mm… Such a terrible sight…
+Ingrid::I can’t believe someone here may actually be behind it…
+Damon::Let’s just hope we can solve it.
+Toshiko::...
+Tutorial::^*Bing bong ding dong*
+Damon::$Eh? That’s—
+Tutorial::*Click!*
+Tozu::Alright everyone, that’s time!
+Tozu::Please drop whatever it is you’re doing and proceed over to the <gradient="HitText">Tree of Ignorance</gradient>.
+Tozu::Don’t make me wait too long—otherwise you’ll be in for a *shocking* surprise.
+Tozu::Phuhu... Get it? Because your trinkets can zap you!
+Tozu::...Anyway, just get a move on.
+Tutorial::...*Click!*
+Eva::It’s time…
+Damon::^…
+Ingrid::Aa...
+Ingrid::...You two...go on ahead. Toshiko and I’ll catch up.
+Eva::…Okay. Let’s go, Damon.
+Damon::...Right.

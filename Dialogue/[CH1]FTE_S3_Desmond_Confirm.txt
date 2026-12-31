@@ -1,0 +1,21 @@
+Damon::^…And that is?
+Desmond::Are you going to the game tournament tomorrow?
+Damon::…No? Why?
+Desmond::Just curious, haha.
+Damon::…I see.
+Damon::Are you going?
+Desmond::Nah, I’m not really into video games, unfortunately.
+Desmond::But I think it’s cool to see everyone working together on a big event like this.
+Damon::$Why’d he bother asking me if *he’s* not even going?
+Damon::…So you don’t like video games? That’s surprising.
+Desmond::Haha, is it?
+Damon::Yeah. You seemed like the type who would.
+Desmond::Well, I *did* play some stuff as a kid, if that’s what you mean.
+Desmond::^Dungeon crawlers, and RPGs… Oh man, and that one game where you build theme parks…
+Desmond::What was it called again? Rollercoaster… Rollercoaster…
+Damon::…
+Damon::$Despite his best efforts, Desmond could not remember the name of the video game he was thinking of.
+Tutorial::Would you like to give Desmond a present?
+>>> Yes
+>>> No
+>>> 

@@ -1,0 +1,8 @@
+Damon::$Jean was standing behind one of the countertops, fiddling with something in his hand.
+Damon::^What are you doing?
+Jean::Ah, Damon.
+Jean::Heh... It seems you have caught me.
+Damon::^$Caught him...?
+>>> Interrogate
+>>> Walk away
+>>> 

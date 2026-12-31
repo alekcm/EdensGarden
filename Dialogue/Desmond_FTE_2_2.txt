@@ -1,0 +1,11 @@
+Desmond::If I stop exercising now, my brain will forget everything it’s learned.
+Damon::^…There’s a reason they say a habit can be broken in one day.
+Desmond::Yeah, exactly!
+Damon::^$…
+Damon::$I wasn’t going to admit it outloud, but...
+Damon::$...his philosophy towards training was almost beat for beat like mine.
+Damon::$...How is that possible when our talents are so different?
+Damon::$There must be something I’m misunderstanding, or something he neglected to mention...
+Damon::$If not...what does this say about me?
+Tutorial::FTE complete!
+Tutorial::Page 3 of Desmond’s Report Card has been updated.

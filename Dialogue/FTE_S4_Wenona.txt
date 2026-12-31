@@ -1,0 +1,10 @@
+Wenona::...
+Wenona::Where do you live?
+Damon::^Eh?
+Wenona::Along the coast, I’m assuming?
+Damon::...Why do you want to know?
+Wenona::Just curious.
+Damon::^$...
+>>> Answer her
+>>> Walk away
+>>> 

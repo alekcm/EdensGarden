@@ -1,0 +1,49 @@
+Damon::^A bear tattoo symbolizes leadership, right?
+Wenona::Mhm. My business acumen surpasses that of everyone else in my clan—even the leader herself.
+Wenona::Hand me a hundred dollars, and I’ll turn it into a million.
+Damon::I see.
+Damon::…What’s the method behind it? Your success, I mean.
+Wenona::Method? Hm.
+Wenona::I’d say there is no *one* method to success. It’s more like a complicated web of skills.
+Damon::Those being?
+Wenona::...Nothing you could grasp.
+Damon::What do you mean?
+Wenona::I’m saying you aren’t smart enough.
+Damon::What the—!?
+Wenona::^If you actually had the brains for business, a few key things about you would be different.
+Wenona::For instance, I wouldn’t have had to introduce myself.
+Damon::$Is she just bitter I didn’t recognise her...?
+Wenona::Consider it a quirk, though—the absentmindedness.
+Wenona::Most people assume a debater would be knowledgeable in many topics...
+Wenona::...so it's surprisingly charming when the Ultimate Debater knows next to nothing.
+Damon::^I just scrape everything from memory once I’ve won a competition. It’s how I prepare for the next.
+Damon::If anything, don’t you think it’s pretty ironic to call me ignorant...
+Damon::...when you don’t know what it’s like to be a debater?
+Wenona::Nope.
+Damon::Huh?
+Wenona::^Unlike the average debater, who spends most of their time wasting away as a second-rate political commentator…
+Wenona::…when they aren’t attending useless competitions, that is...
+Wenona::...as the CEO of the country’s largest agricultural company, I can expect a noteworthy debate everyday.
+Wenona::Comparatively, people like yourself have it much easier.
+Damon::$...
+Wenona::...
+Wenona::Well? There’s your answer.
+Damon::^What?
+Wenona::You wanted to know what sort of skills are required for success. So, I gave you an example.
+Wenona::Conversation skills.
+Wenona::Knowing how to navigate any kind of exchange — in our case, an argument — goes hand in hand with turning a profit.
+Damon::I wouldn’t consider that much of an argument.
+Wenona::True. You buckled a lot faster than I was expecting.
+Damon::$That’s...!
+Wenona::^In doing so, you forfeited any power you had in the conversation.
+Wenona::Were we two rivaling companies, shareholders would’ve interpreted that as a sign of weakness...
+Wenona::...and deemed you the more volatile investment.
+Wenona::In the world of business, the winner is the one who gets the last laugh.
+Damon::^...
+Wenona::All that being said, I’m completely indifferent to debaters.
+Wenona::I don’t care whether or not you recognise my name, either.
+Damon::...Then why the hell did you treat me like an idiot?
+Wenona::Because our companies were competing for investors.
+Damon::...
+Tutorial::FTE complete!
+Tutorial::Page 2 of Wenona’s Report Card has been updated.

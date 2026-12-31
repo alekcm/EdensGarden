@@ -1,0 +1,23 @@
+Damon::^W-What do you mean, I "caught" you?
+Damon::Are you up to something?
+Jean::Hah! Fret not, I'm just talking about my little experiment here.
+Damon::$Jean held up the object in his hand, revealing it to be a small flask filled with an inky susbtance.
+Damon::Eh?
+Damon::^$I took a closer look at the countertop, and noticed a large beaker had been placed in the sink.
+Damon::$Unlike the flask, it seemed to contain a pink liquid.
+Damon::^What...is this?
+Jean::...Behold.
+Damon::^$Jean carefully tipped the contents of the flask into the beaker.
+Damon::^Woah!
+Damon::^$All of a sudden, a puffy, colorful substance erupted from the mouth of the beaker.
+Jean::Gahaha!
+Jean::Elephant toothpaste — it never gets old!
+Damon::$Elephant...toothpaste?
+Damon::$Seriously!? He was just doing a stupid school experiment!?
+Damon::$When the elephant toothpaste finally lost its steam, Jean cleaned up the mess he'd made.
+Jean::What did you think? Fun, ey?
+Damon::^...
+Tutorial::^Would you like to give Jean a present?
+>>> Yes
+>>> No
+>>> 

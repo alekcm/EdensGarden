@@ -1,0 +1,14 @@
+Desmond::You know, since you scratched my back earlier, maybe I can scratch yours?
+Damon::^What?
+Desmond::I asked if you were up for a run in the courtyard, and you technically were...
+Desmond::...so, is there anything you want *me* to do for you?
+Damon::$He sure is a fan of these little trades...
+Damon::$...
+Damon::...Alright. I have an idea.
+Damon::Let’s do a practice debate.
+Desmond::Really? Great! I’ve been wanting to have a debate with you.
+Damon::Mhm.
+Damon::^$As for the topic...
+>>> Economic issues
+>>> The taste of lemonade
+>>> The students

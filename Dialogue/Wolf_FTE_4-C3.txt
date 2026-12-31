@@ -1,0 +1,26 @@
+Damon::^The reason you became a lawyer...does it have to do with your mom?
+Wolfgang::That’s right. Ever since I was a little boy, I wanted to be just like her.
+Wolfgang::If she never took up law, I probably wouldn’t be here right now.
+Damon::$He should have thought that sentence through.
+Wolfgang::Last time we spoke, you may remember me saying she attracted a bit of controversy...
+Damon::Because she only represented women and children. Yeah, I remember.
+Wolfgang::Mhm... During her first murder trial, the prosecution tried using that fact to undermine her and her client’s legitimacy.
+Wolfgang::Since most court footage is public domain — the non-confidential kind, anyway — the public was able to watch this unfold live.
+Damon::…Wait, so the courtroom recordings you mentioned earlier…?
+Wolfgang::Yes. Most of them were of my mother.
+Wolfgang::Anyway, the footage drew similar ire from other practitioners of the field, who called her conduct “unlawyerly”.
+Wolfgang::However, no one could dispute her skills.
+Wolfgang::Even in that original murder trial, her client was acquitted of first degree murder on the basis of self defense.
+Wolfgang::^I believe…my mother is an example of what lawyers *should* be.
+Wolfgang::Pursuers of the truth, who defend the world’s most vulnerable no matter the cost.
+Damon::$If that were the standard, most defense lawyers would be out of a job...
+Wolfgang::If I can pick up where she left off…and issue in an era where the lawyer’s conscience is rewarded, not punished…
+Wolfgang::Then...I will have achieved my purpose in life.
+Damon::$…
+Damon::$This guy…was totally out of it.
+Damon::$An era where the lawyer’s conscience is rewarded? Wouldn’t that @spell the end of criminal justice@?
+Damon::$Sure, his mom only represented certain clients…but there hasn’t been anything to suggest she *cared* whether they were guilty or innocent.
+Damon::$If she did, I definitely would have heard it by now.
+Damon::$So…why’s he so obsessed over this delusional idea?
+Tutorial::FTE complete!
+Tutorial::Page 5 of Wolfgang's Report Card has been updated.

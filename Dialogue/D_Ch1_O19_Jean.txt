@@ -1,0 +1,18 @@
+Jean::Oi, take a whiff of the air.
+Jean::Ain’t there something off about it?
+Damon::$I followed his instructions and sniffed the air.
+Damon::^It smells like burnt rubber.
+Jean::...’Cause of the busted generator, yea’. But that’s not what I’m talking about.
+Jean::There is *another* scent. A real bitter one...
+Damon::...You might actually be onto something.
+Damon::It’s almost like…cereal and...rubbing alcohol?
+Jean::Indeed. I’m suspecting a mighty chemical reaction at work.
+Damon::Eh?
+Jean::I’ve had my fair share of travels across the sea, and I’m no stranger to foul play.
+Jean::There’s no stench worse than one of a disastrous combustion.
+Jean::Thing is, I got no idea where it’s coming from.
+Damon::^$Really? The smell is supposedly that of a chemical reaction —
+Damon::$where else could it be coming from besides the “busted” generator?
+Damon::$Unless, Jean’s conclusion about the smell is wrong?
+Damon::$...I wouldn’t put it past him.
+Tutorial::“<gradient="HitText">Odd Smell</gradient>” has been added to the Truth Bullet section of your Tozu Trinket.

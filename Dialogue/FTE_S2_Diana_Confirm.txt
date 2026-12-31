@@ -1,0 +1,13 @@
+Damon::^ …What are you doing, exactly?
+Diana::I’m currently trying to…mm, make a butterfly out of these hair ties.
+Damon::Sorry?
+Diana::^If you link two hair ties together, you can bend them into the shape of a butterfly.
+Diana::My mom showed me how to do it one time.
+Diana::It’s…really hard to replicate, though.
+Damon::$Diana tried her best to bend both hair ties into the shape of a butterfly, but...
+Diana::Oh…
+Damon::$...the end result looked anything but.
+Tutorial::Would you like to give Diana a present?
+>>> Yes
+>>> No
+>>> 

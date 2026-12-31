@@ -1,0 +1,9 @@
+Damon::$Considering the topic of conversation, walking away would just look suspicious...
+Damon::$...and right now, I'm not in the mood for another scolding.
+Damon::^...
+Damon::^$Wolfgang and I stood next to each other in awkward silence.
+Damon::$...Maybe I *should* have walked away.
+Tutorial::Would you like to give Wolfgang a present?
+>>> Yes
+>>> Hell no
+>>> 

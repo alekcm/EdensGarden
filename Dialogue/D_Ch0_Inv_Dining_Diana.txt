@@ -1,0 +1,14 @@
+Diana::How’s the investigation going?
+Damon::^Alright, I guess.
+Diana::I wish I could help! I really, really want to.
+Diana::It’s just that, Toshiko… Well, I’m not supposed to say anything, but she was really, you know…
+Diana::Anyway, have we figured out what happened to Cara?
+Damon::You don't have to call the dummy by its name.
+Diana::Huh? Why?
+Damon::Because it’s a dummy.
+Diana::But…this crime scene is based on an actual murder, isn’t it?
+Diana::If we’re respectful to the dummy, we’re also being respectful to the real victim.
+Damon::So you believe the tablet? Wasn’t it you who said we shouldn’t trust the speaker guy?
+Diana::Mm, I think it’s harder to lie with such a realistic looking dummy.
+Diana::You can’t make something like that without referencing a real person…
+Damon::$Even if that’s true, who cares? Our priority is the murder, not the identity of the dummy.

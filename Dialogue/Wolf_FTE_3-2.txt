@@ -1,0 +1,5 @@
+Damon::^$If I were to say that same thing...I’d be lambasted on the spot.
+Damon::$Why does Wolfgang hold himself to such different standards? Has it not occurred to him how unfair that is to me?
+Damon::$Or maybe it has...and he just <gradient="HitText">doesn’t care</gradient>.
+Tutorial::FTE complete!
+Tutorial::Page 4 of Wolfgang's Report Card has been updated.

@@ -1,0 +1,6 @@
+Damon::$The room was filled with expensive-looking furniture.
+Damon::$In the very back, I could see there was even a bathroom.
+Damon::^This is…*really* nice.
+Damon::^$It’s a lot of work for a kidnapping…or, quoting our kidnapper himself, a “game”...
+Damon::^...Which is all the more reason to be wary.
+Damon::^$Before I even think about resting my eyes, I should search this place for anything dangerous.

@@ -1,0 +1,41 @@
+Cassidy::You notice the statue too, don’tcha?
+Damon::^Huh? Oh, yeah.
+Desmond::^What’s up with the statue?
+Cassidy::There’s definitely something wack about it...I just can’t put my finger on what.
+Eva::The mask is broken. There’s a piece missing.
+Kai::Is that weird? That statue is probably, like, super old. It makes sense it’d be cracking and stuff.
+Eva::No. This definitely seems intentional.
+Kai::Like, it’s crappy on purpose?
+Wolfgang::Even so, it's not relevant to the elevator, is it?
+Cassidy::Hmmm...well, y’know...
+Cassidy::Maybe if we find the piece and place it back on the statue, something will happen. Like a puzzle-solving game!
+Desmond::That sounds kind of far-fetched, but...it wouldn't hurt to try.
+Jett::You sayin’ we gotta look around for the other part of the mask?
+Jett::Rehehe! Hold on to your butts, cause I got the eyes of a predator!
+Kai::This isn't a compe—... Nevermind.
+Damon::$With that, everyone started to search the tree again.
+Damon::$Some people inspected the tree itself while others scoured around it.
+Damon::$After what seemed like only a few minutes, Grace stood up frantically with something in her hand.
+Grace::Oi, everyone! I found it!
+Damon::$We gathered around Grace to see what she was holding.
+Desmond::Nice, that must be it.
+Eloise::What should we do with it? Do we just...stick it back in the mask?
+Jean::Probably, yea’. I’ll take care of it.
+Grace::Back off, Hercules. You ain’t the one who found it!
+Damon::$Grace brought the piece over to the statue and slotted it right into the mask.
+Damon::$And then...nothing happened.
+Mark::Oh...that was anticlimactic—
+Tutorial::*Click*
+Damon::$Suddenly, the ground we were standing on began to shake!
+Ingrid::Oh, golly!
+Kai::A-Are we about to die!?
+None::
+Jett::WHAAAAAA!?
+Cassidy::Yoooo, I was right!
+Desmond::That...actually worked?
+Damon::$A fucking secret passageway in a tree... I never thought I'd see that.
+Tutorial::*Bzzzz...*
+Tozu::The Tree of Knowledge. A symbol of sentience, intuition, and understanding...exists here only as a barren replica.
+Tozu::The Tree of Ignorance emulates the wonder of nature but does not achieve it.
+Tozu::And justly so...for ignorance often aspires to be seen as wisdom.
+Tutorial::*...Click!*
