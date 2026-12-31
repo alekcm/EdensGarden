@@ -1,24 +1,30 @@
 #!/usr/bin/env python3
 """Patch Assembly-CSharp.dll: complete TextTranslation export/import.
 
-What this adds on top of the game's built-in (partial) translation system:
+Fixes/additions on top of the game's built-in (partial/buggy) translation
+system:
 
-1. Trial dialogues export (MultiTrialDialogueReader.DialogueRoutine and
-   TrialDialogueManager.<TrialDialogueBegin>): the original English lines
-   are written to  StreamingAssets/TextTranslation/EngDialogues/<name> - trialdialogue.txt
-   every time a trial dialogue is loaded (mirrors the existing EngDialogues
-   export for normal dialogues). Import from TrialDialogues/<name>.txt
-   already existed in the game and is left untouched.
+0. DialogueAssetReader.DialoguePlay export filename: the original export
+   writes EngDialogues/<DialogueName field>.txt, and many dialogue assets
+   share the same DialogueName value (or none), so different dialogues
+   overwrite each other's files. The two path-building spots are switched
+   from the DialogueName field to the asset's Object.name (same IL size).
+
+1. Scene dialogue catcher (inserted at offset 0 of DialogueAssetReader.Awake,
+   TrialDialogueManager.Awake, MultiTrialDialogueReader.Start and
+   NSDManager.Awake - i.e. at every scene start): enumerates every loaded
+   Dialogue / TrialDialogue / MultiTrialDialogue asset of the scene
+   (Object.FindObjectsOfType) and writes each one's lines to
+   StreamingAssets/TextTranslation/EngDialogues/<asset name>.txt, but only
+   when that file does not exist yet.
 
 2. Rebuttal Showdown phrase texts (RSPanelManager.<PlaySections>d__61):
-   the debate phrase texts (debate.PanelGroup[].PhraseGroup[].phraseText)
-   are exported to StreamingAssets/TextTranslation/NSDText/<debate>.txt when
-   that file does not exist yet, and imported back (with the same optional
-   two-digit partlyHitableWordStart/Count prefix format as NSD) when it does.
-   this mirrors NSDManager.PlayPanels behaviour exactly.
+   exported to / imported from
+   StreamingAssets/TextTranslation/NSDText/<debate>.txt, mirroring
+   NSDManager.PlayPanels (optional two-digit partlyHitable prefix).
 
-Everything else (normal dialogue import/export, NSD import/export, the
-hardcoded MainMenu.TranslateMenuText) is left as-is.
+Normal dialogue import, trial dialogue import (TrialDialogues/) and the
+NSD import/export already in the game are left untouched.
 
 Usage:  python3 tools/apply_translation_patch.py SRC.dll DST.dll
 """
@@ -203,6 +209,22 @@ def build_tokens(data, pe, pe_dn):
         "toint32": tok(NSD, 0x190, 0x28),
         "substring": tok(NSD, 0x1EC, 0x6F),
     }
+    # DialogueAssetReader.DialoguePlay (regular Dialogue lists + name fields)
+    T["dar_lines"] = tok(DAR, 0x51, 0x7B)
+    T["dar_count"] = tok(DAR, 0x56, 0x6F)
+    T["dar_item"] = tok(DAR, 0x1A1, 0x6F)
+    T["dialogue_name_field"] = tok(DAR, 0x107, 0x7B)
+    assert T["dialogue_name_field"] == tok(DAR, 0x86, 0x7B)
+    # Object.FindObjectsOfType(Type) -> Object[]  (MemberRef row 1680)
+    _mr = pe_dn.net.mdtables.MemberRef[1680 - 1]
+    assert str(_mr.Name) == "FindObjectsOfType"
+    T["find_objects"] = 0x0A000000 | 1680
+    # typeof() tokens are TypeRef rows in this assembly
+    for _row, _want in ((38, "Dialogue"), (101, "TrialDialogue"), (192, "MultiTrialDialogue")):
+        assert str(pe_dn.net.mdtables.TypeRef[_row - 1].TypeName) == _want, _want
+    T["typeof_dialogue"] = 0x01000000 | 38
+    T["typeof_trial"] = 0x01000000 | 101
+    T["typeof_multi"] = 0x01000000 | 192
     # castclass target must be a TypeRef token for System.IO.StreamWriter
     mr = pe_dn.net.mdtables.MemberRef[581 - 1]
     assert str(mr.Class.row.TypeName) == "StreamWriter"
@@ -219,37 +241,59 @@ def concat_params(T, elems):
     return seq
 
 
-def trial_export_block(T, curDia, lines, line_count, line_item, i_field, cur_field):
-    seq = [I("ldarg.0")]
-    seq += concat_params(T, [
-        [I("call", tok=T["get_dataPath"])],
-        [LDSTR(US_ENG_DIALOGUES)],
-        [I("ldarg.0"), I("ldfld", tok=curDia), I("callvirt", tok=T["get_name"])],
-        [LDSTR(US_DASH)],
-        [LDSTR(US_TRIAL_DIA)],
-        [LDSTR(US_TXT)],
-    ])
-    seq += [I("ldc.i4.0"), I("newobj", tok=T["streamwriter_ctor"]),
-            I("stfld", tok=cur_field)]
-    seq += [I("ldarg.0"), I("ldc.i4.0"), I("stfld", tok=i_field)]
-    seq += [LBL("EXP_TOP")]
-    seq += [I("ldarg.0"), I("ldfld", tok=i_field),
-            I("ldarg.0"), I("ldfld", tok=curDia), I("ldfld", tok=lines),
-            I("callvirt", tok=line_count),
-            BR("bge", "EXP_DONE")]
-    seq += [I("ldarg.0"), I("ldfld", tok=cur_field),
-            I("castclass", tok=T["castclass_streamwriter"]),
-            I("ldarg.0"), I("ldfld", tok=curDia), I("ldfld", tok=lines),
-            I("ldarg.0"), I("ldfld", tok=i_field),
-            I("callvirt", tok=line_item), I("ldfld", tok=T["line_text"]),
-            I("callvirt", tok=T["writer_writeline"])]
-    seq += [I("ldarg.0"), I("ldarg.0"), I("ldfld", tok=i_field),
-            I("ldc.i4.1"), I("add"), I("stfld", tok=i_field)]
-    seq += [BR("br", "EXP_TOP")]
-    seq += [LBL("EXP_DONE")]
-    seq += [I("ldarg.0"), I("ldfld", tok=cur_field),
-            I("castclass", tok=T["castclass_streamwriter"]),
-            I("callvirt", tok=T["dispose"])]
+def scene_exporter_block(T):
+    """Catch-all exporter run at scene start (see module docstring).
+
+    Locals use StandaloneSig row 589 (0x1100024D, NSD PlayPanels):
+    loc0=I4 (outer idx), loc2=STRING (path), loc3=I4 (inner j),
+    loc4=List<string>. The Object[] from FindObjectsOfType is never stored
+    in a local: each use re-queries it and indexes ldelem.ref on the stack.
+    """
+    passes = [
+        ("D", T["typeof_dialogue"], T["dar_lines"], T["dar_count"], T["dar_item"]),
+        ("T", T["typeof_trial"], T["tdm_lines"], T["tdm_line_count"], T["tdm_line_item"]),
+        ("M", T["typeof_multi"], T["mtdr_lines"], T["mtdr_line_count"], T["mtdr_line_item"]),
+    ]
+
+    def elem(ttok):
+        return [I("ldtoken", tok=ttok), I("call", tok=T["find_objects"]),
+                I("ldloc.0"), I("ldelem.ref"), I("castclass", tok=ttok)]
+
+    seq = []
+    for sfx, ttok, lines, count, item in passes:
+        seq += [I("ldc.i4.0"), I("stloc.0")]
+        seq += [LBL(f"OUT{sfx}")]
+        seq += [I("ldloc.0"), I("ldtoken", tok=ttok),
+                I("call", tok=T["find_objects"]), I("ldlen"), I("conv.i4"),
+                BR("bge", f"DONE{sfx}")]
+        seq += [I("newobj", tok=T["liststr_newobj"]), I("stloc.s", imm=4)]
+        seq += [I("ldc.i4.0"), I("stloc.s", imm=3)]
+        seq += [LBL(f"IN{sfx}")]
+        seq += [I("ldloc.s", imm=3)] + elem(ttok) + \
+               [I("ldfld", tok=lines), I("callvirt", tok=count),
+                BR("bge", f"IND{sfx}")]
+        seq += [I("ldloc.s", imm=4)] + elem(ttok) + \
+               [I("ldfld", tok=lines), I("ldloc.s", imm=3),
+                I("callvirt", tok=item), I("ldfld", tok=T["line_text"]),
+                I("callvirt", tok=T["liststr_add"])]
+        seq += [I("ldloc.s", imm=3), I("ldc.i4.1"), I("add"),
+                I("stloc.s", imm=3), BR("br", f"IN{sfx}")]
+        seq += [LBL(f"IND{sfx}")]
+        seq += concat_params(T, [
+            [I("call", tok=T["get_dataPath"])],
+            [LDSTR(US_ENG_DIALOGUES)],
+            elem(ttok) + [I("callvirt", tok=T["get_name"])],
+            [LDSTR(US_TXT)],
+        ])
+        seq += [I("stloc.2")]
+        seq += [I("ldloc.2"), I("call", tok=T["file_exists"]),
+                BR("brtrue", f"NEXT{sfx}")]
+        seq += [I("ldloc.2"), I("ldloc.s", imm=4),
+                I("call", tok=T["write_all_lines"])]
+        seq += [LBL(f"NEXT{sfx}")]
+        seq += [I("ldloc.0"), I("ldc.i4.1"), I("add"), I("stloc.0"),
+                BR("br", f"OUT{sfx}")]
+        seq += [LBL(f"DONE{sfx}")]
     return seq
 
 
@@ -367,25 +411,25 @@ def main():
 
     T = build_tokens(orig, pe, pe_dn)
 
+    SCENE_LOCALS = 0x1100024D  # StandaloneSig row 589 (NSD PlayPanels locals)
     blocks = [
-        ("mtdr_export", MTDR, 0x41,
-         trial_export_block(T, T["mtdr_curDia"], T["mtdr_lines"],
-                            T["mtdr_line_count"], T["mtdr_line_item"],
-                            T["mtdr_i"], T["mtdr_current"])),
-        ("tdm_export", TDM, 0x14D,
-         trial_export_block(T, T["tdm_curDia"], T["tdm_lines"],
-                            T["tdm_line_count"], T["tdm_line_item"],
-                            T["tdm_i"], T["tdm_current"])),
-        ("rs_export_import", RS61, 0x63, rs_block(T)),
+        # (name, body RVA, insert offset, block, localtok override)
+        ("scene_dar", 25599, 0, scene_exporter_block(T), SCENE_LOCALS),
+        ("scene_tdm", 170880, 0, scene_exporter_block(T), SCENE_LOCALS),
+        ("scene_mtdr", 376996, 0, scene_exporter_block(T), SCENE_LOCALS),
+        ("scene_nsd", 335660, 0, scene_exporter_block(T), SCENE_LOCALS),
+        ("scene_roomloader", 55867, 0, scene_exporter_block(T), SCENE_LOCALS),
+        ("rs_export_import", RS61, 0x63, rs_block(T), None),
     ]
 
     method_rvas = sorted({int(m.Rva) for m in pe_dn.net.mdtables.MethodDef if int(m.Rva)})
     jobs = []
-    for name, rva, insert_off, block in blocks:
+    for name, rva, insert_off, block, localtok in blocks:
         fo = pe.rva2off(rva)
         succ = min(r for r in method_rvas if r > rva)
         region = orig[fo:fo + (succ - rva)]
-        new_region, delta = ilpatch.rebuild_region(region, block, insert_off)
+        new_region, delta = ilpatch.rebuild_region(
+            region, block, insert_off, new_localtok=localtok)
         jobs.append({"name": name, "rva": rva, "fo": fo,
                      "old_len": len(region), "new_region": new_region,
                      "delta": delta})
@@ -394,6 +438,20 @@ def main():
     data = bytearray(orig)
     for job in sorted(jobs, key=lambda j: -j["fo"]):
         data[job["fo"]:job["fo"] + job["old_len"]] = job["new_region"]
+    # DialoguePlay export/fallback filenames: DialogueName field -> asset.name
+    # (both spots are `ldloc.2; ldfld DialogueName`, 6 bytes; becomes
+    #  `ldloc.2; callvirt Object.get_name`, also 6 bytes).
+    _dar_fo = pe.rva2off(DAR)
+    _shift = sum(j["delta"] for j in jobs if j["fo"] < _dar_fo)
+    for _off in (0x86, 0x107):
+        _oc = _dar_fo + 12 + _off
+        assert orig[_oc] == 0x7B, f"DialoguePlay IL_{_off:04X} opcode {orig[_oc]:#x} != ldfld"
+        assert u32(orig, _oc + 1) == T["dialogue_name_field"]
+        _pc = _dar_fo + _shift + 12 + _off
+        data[_pc] = 0x6F  # callvirt
+        struct.pack_into("<I", data, _pc + 1, T["get_name"])
+    print("dialogueplay_export_name: 2 spots switched DialogueName -> asset.name")
+
     total_delta = sum(j["delta"] for j in jobs)
 
     # ---- PE fixups ----
@@ -464,8 +522,11 @@ def main():
 
     # ---- verify on the patched bytes ----
     markers = {
-        "mtdr_export": struct.pack("<I", 0x70000000 | US_ENG_DIALOGUES),
-        "tdm_export": struct.pack("<I", 0x70000000 | US_ENG_DIALOGUES),
+        "scene_dar": struct.pack("<I", 0x70000000 | US_ENG_DIALOGUES),
+        "scene_tdm": struct.pack("<I", 0x70000000 | US_ENG_DIALOGUES),
+        "scene_mtdr": struct.pack("<I", 0x70000000 | US_ENG_DIALOGUES),
+        "scene_nsd": struct.pack("<I", 0x70000000 | US_ENG_DIALOGUES),
+        "scene_roomloader": struct.pack("<I", 0x70000000 | US_ENG_DIALOGUES),
         "rs_export_import": struct.pack("<I", 0x70000000 | US_NSD_TEXT),
     }
     for job in jobs:

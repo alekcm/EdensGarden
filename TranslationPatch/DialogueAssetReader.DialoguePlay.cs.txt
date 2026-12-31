@@ -1,0 +1,20 @@
+// ============================================================================
+// Исправление имени экспортируемого файла в DialogueAssetReader.DialoguePlay.
+//
+// Баг оригинала: при отсутствии перевода игра выгружает оригинал диалога в
+//   EngDialogues/<поле DialogueName ассета>.txt
+// Поле DialogueName у разных диалогов часто совпадает (или пустое), поэтому
+// разные диалоги перезаписывали один и тот же файл друг поверх друга.
+//
+// Правка (2 места в DialoguePlay): вместо поля DialogueName использовать
+// имя ассета — Object.name (как уже делает первая ветка импорта):
+//
+//   string path = Application.dataPath
+//       + "/StreamingAssets/TextTranslation/Dialogues/" + asset.name + ".txt";
+//   ...
+//   // было:  ".../Dialogues/" + asset.DialogueName + ".txt"        -> asset.name
+//   // было:  ".../EngDialogues/" + asset.DialogueName + ".txt"     -> asset.name
+//
+// Пропатченная DLL: в этих двух местах `ldfld DialogueName` заменён на
+// `callvirt Object.get_name` (тот же размер IL).
+// ============================================================================

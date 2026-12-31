@@ -179,8 +179,15 @@ def build_eh(fmt, clauses, kind_byte):
 
 
 def parse_body(region):
-    """Parse a fat-header method body region (header+code+EH+tail)."""
-    assert region[0] & 3 == 3, "only fat headers supported"
+    """Parse a method body region (fat or tiny header, code, EH, tail)."""
+    if region[0] & 3 == 2:  # tiny header: 1 byte, no EH, no locals
+        codesize = region[0] >> 2
+        code = region[1:1 + codesize]
+        return {"flags": 0x13, "maxstack": 8, "hdr_mid": b"\x00\x00",
+                "codesize": codesize, "localtok": 0, "code": code,
+                "instrs": parse_instructions(code), "eh": None,
+                "tail": region[1 + codesize:], "tiny": True}
+    assert region[0] & 3 == 3, "bad method header"
     flags = region[0]
     maxstack = region[1]
     hdr_mid = region[2:4]
@@ -198,7 +205,8 @@ def parse_body(region):
         consumed_end = eh_start + ehlen
     return {"flags": flags, "maxstack": maxstack, "hdr_mid": hdr_mid,
             "codesize": codesize, "localtok": localtok, "code": code,
-            "instrs": instrs, "eh": eh, "tail": region[consumed_end:]}
+            "instrs": instrs, "eh": eh, "tail": region[consumed_end:],
+            "tiny": False}
 
 
 def _new_size(ins):
@@ -343,7 +351,7 @@ def insert_block(parsed, new_instrs, insert_old_off):
     return bytes(out), old2new, new_codesize
 
 
-def rebuild_region(region, new_instrs, insert_old_off):
+def rebuild_region(region, new_instrs, insert_old_off, new_localtok=None):
     """Return (new_region_bytes, delta) with new_instrs inserted."""
     parsed = parse_body(region)
     new_code, old2new, new_codesize = insert_block(parsed, new_instrs, insert_old_off)
@@ -365,7 +373,8 @@ def rebuild_region(region, new_instrs, insert_old_off):
     hdr[1] = parsed["maxstack"]
     hdr[2:4] = parsed["hdr_mid"]
     struct.pack_into("<I", hdr, 4, new_codesize)
-    struct.pack_into("<I", hdr, 8, parsed["localtok"])
+    struct.pack_into("<I", hdr, 8,
+                     parsed["localtok"] if new_localtok is None else new_localtok)
 
     new_region = bytes(hdr) + new_code
     new_region += b"\x00" * ((-len(new_region)) % 4)

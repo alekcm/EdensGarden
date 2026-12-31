@@ -1,0 +1,51 @@
+// ============================================================================
+// Куда вставлять (в исходниках, собранных из декомпиляции): в САМОЕ НАЧАЛО
+// любого из этих методов (в пропатченной DLL блок стоит во всех пяти):
+//   - RoomLoader.LoadRoom(Scene scene, LoadSceneMode mode)   // на каждую сцену
+//   - DialogueAssetReader.Awake()
+//   - TrialDialogueManager.Awake()
+//   - MultiTrialDialogueReader.Start()
+//   - NSDManager.Awake()
+//
+// Что делает блок: при старте сцены находит ВСЕ загруженные в этой сцене
+// диалоги трёх типов (Dialogue, TrialDialogue, MultiTrialDialogue) и для
+// каждого пишет его строки в
+//   StreamingAssets/TextTranslation/EngDialogues/<имя ассета диалога>.txt
+// но ТОЛЬКО если файла с таким именем ещё нет (существующие не трогает).
+//
+// Зачем: родной экспорт игры (DialogueAssetReader.DialoguePlay) писал файлы
+// под именем поля DialogueName, которое у разных диалогов совпадает, —
+// файлы перезаписывали друг друга. Здесь имя файла = имя ассета (Object.name)
+// и запись только при отсутствии файла.
+// ============================================================================
+
+using System.IO;
+using UnityEngine;
+using DREditor.Dialogues;
+
+// --- НАЧАЛО ВСТАВКИ ---
+{
+    string engDir = Application.dataPath + "/StreamingAssets/TextTranslation/EngDialogues/";
+
+    foreach (Dialogue d in Object.FindObjectsOfType(typeof(Dialogue)))
+    {
+        string path = engDir + d.name + ".txt";
+        if (!File.Exists(path))
+            File.WriteAllLines(path, d.Lines.ConvertAll(l => l.Text));
+    }
+
+    foreach (TrialDialogue d in Object.FindObjectsOfType(typeof(TrialDialogue)))
+    {
+        string path = engDir + d.name + ".txt";
+        if (!File.Exists(path))
+            File.WriteAllLines(path, d.Lines.ConvertAll(l => l.Text));
+    }
+
+    foreach (MultiTrialDialogue d in Object.FindObjectsOfType(typeof(MultiTrialDialogue)))
+    {
+        string path = engDir + d.name + ".txt";
+        if (!File.Exists(path))
+            File.WriteAllLines(path, d.Lines.ConvertAll(l => l.Text));
+    }
+}
+// --- КОНЕЦ ВСТАВКИ ---
