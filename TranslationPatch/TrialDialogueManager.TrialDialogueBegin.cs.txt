@@ -1,0 +1,33 @@
+// ============================================================================
+// Куда вставлять: TrialDialogueManager.TrialDialogueBegin — корутина,
+// запускающая триал-диалог в начале триала.
+//
+// Место вставки: СРАЗУ ПОСЛЕ строки, где строится путь перевода:
+//
+//     string path = Application.dataPath + "/StreamingAssets/TextTranslation/TrialDialogues/"
+//                   + currentDialogue.name + ".txt";
+//
+// и ПЕРЕД проверкой File.Exists(path) / чтением файла.
+//
+// Что делает блок: пишет оригинал текущего триал-диалога в
+// EngDialogues/<имя диалога> - trialdialogue.txt. Импорт из
+// TrialDialogues/ уже был в игре — не трогаем.
+// Внимание: в декомпилированном коде текущий диалог может называться
+// currentDialogue (поле <currentDialogue>5__3) — ориентируйтесь на смысл.
+// ============================================================================
+
+using System.IO;
+using UnityEngine;
+
+// --- НАЧАЛО ВСТАВКИ ---
+{
+    string engPath = Application.dataPath
+        + "/StreamingAssets/TextTranslation/EngDialogues/"
+        + currentDialogue.name + " - trialdialogue" + ".txt";
+    using (StreamWriter sw = new StreamWriter(engPath, false))
+    {
+        foreach (DREditor.Dialogues.Line line in currentDialogue.Lines)
+            sw.WriteLine(line.Text);
+    }
+}
+// --- КОНЕЦ ВСТАВКИ ---

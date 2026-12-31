@@ -1,0 +1,80 @@
+// ============================================================================
+// Куда вставлять: RSPanelManager.PlaySections(debate, startSection) —
+// корутина Rebuttal Showdown (<PlaySections>d__61.MoveNext).
+//
+// Место вставки: В САМОЕ НАЧАЛО ветки state == 0, сразу ПОСЛЕ присвоения
+//
+//     this.debate = debate;
+//
+// (в state-машине это строки вида `ldloc.1 ... stfld RSPanelManager::debate`).
+//
+// Что делает блок (полная копия логики NSDManager.PlayPanels):
+//   - путь: StreamingAssets/TextTranslation/NSDText/<debate.name>.txt
+//     (та же папка, что у NSD; имя файла = имя ассета дебата шоудауна);
+//   - если файла нет — экспорт: все phraseText построчно
+//     (панели PanelGroup x фразы PhraseGroup, как в NSD);
+//   - если файл есть — импорт построчно в phraseText; если строка
+//     начинается с двух цифр "DD", они задают partlyHitableWordStart /
+//     partlyHitableWordCount, а текст берётся с Substring(3) (формат NSD).
+//
+// До этого патча текст RS-фраз ниоткуда не загружался: диалоги внутри
+// шоудауна шли через TrialDialogues, а сами фразы панелей оставались
+// английскими.
+// ============================================================================
+
+using System;
+using System.Collections.Generic;
+using System.IO;
+using UnityEngine;
+
+// --- НАЧАЛО ВСТАВКИ ---
+{
+    string rsPath = Application.dataPath
+        + "/StreamingAssets/TextTranslation/NSDText/"
+        + debate.name + ".txt";
+
+    if (!File.Exists(rsPath))
+    {
+        // Экспорт оригиналов, если перевода ещё нет
+        var all = new List<string>();
+        foreach (var panel in debate.PanelGroup)
+        {
+            foreach (var phrase in panel.PhraseGroup)
+            {
+                all.Add(phrase.phraseText);
+            }
+        }
+        File.WriteAllLines(rsPath, all);
+    }
+    else
+    {
+        // Импорт перевода
+        var lines = new List<string>();
+        using (StreamReader sr = new StreamReader(rsPath))
+        {
+            string line;
+            while ((line = sr.ReadLine()) != null)
+                lines.Add(line);
+        }
+
+        int idx = 0;
+        foreach (var panel in debate.PanelGroup)
+        {
+            foreach (var phrase in panel.PhraseGroup)
+            {
+                string s = lines[idx++];
+                if (s.Length >= 2 && char.IsDigit(s[0]) && char.IsDigit(s[1]))
+                {
+                    phrase.partlyHitableWordStart = Convert.ToInt32(s[0]);
+                    phrase.partlyHitableWordCount = Convert.ToInt32(s[1]);
+                    phrase.phraseText = s.Substring(3);
+                }
+                else
+                {
+                    phrase.phraseText = s;
+                }
+            }
+        }
+    }
+}
+// --- КОНЕЦ ВСТАВКИ ---
