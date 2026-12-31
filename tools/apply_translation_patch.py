@@ -26,6 +26,11 @@ system:
 Normal dialogue import, trial dialogue import (TrialDialogues/) and the
 NSD import/export already in the game are left untouched.
 
+NOTE: Directory.CreateDirectory(string) returns DirectoryInfo, not
+void — the MemberRef signature must say so and callers must pop the
+result (v4 got this wrong: void signature + no pop made Mono fail to
+JIT the scene-load methods, hanging the game before the main menu).
+
 Robustness: every inserted block is wrapped in EH try/catch (catch-all),
 so an exporter failure can never break scene loading (v2 hung on New
 Game). Missing EngDialogues/NSDText folders are created by the patch
@@ -261,7 +266,7 @@ def create_dir_instrs(T, us_str_off):
     return concat_params(T, [
         [I("call", tok=T["get_dataPath"])],
         [LDSTR(us_str_off)],
-    ]) + [I("call", tok=T["create_directory"])]
+    ]) + [I("call", tok=T["create_directory"]), I("pop")]  # returns DirectoryInfo
 
 
 def scene_exporter_block(T):
@@ -461,19 +466,31 @@ def rs_block(T):
                   "tok": T["exception"]}]
 
 
+def _compressed_uint(n):
+    if n < 0x80:
+        return bytes([n])
+    if n < 0x4000:
+        return bytes([0x80 | (n >> 8), n & 0xFF])
+    return bytes([0xC0 | (n >> 24), (n >> 16) & 0xFF, (n >> 8) & 0xFF, n & 0xFF])
+
+
 def expand_metadata(data, orig, pe, pe_dn, body_delta):
-    """Grow the #Strings heap and TypeRef table inside the metadata.
+    """Wire Directory.CreateDirectory(string) into MemberRef row 3.
 
-    Appends "CreateDirectory"/"Directory" strings, inserts a TypeRef row
-    for System.IO.Directory (scope = mscorlib AssemblyRef), bumps the
-    TypeRef row count in the #~ header, fixes stream header offsets/sizes
-    and CLI MetaDataSize, and retargets the unused MemberRef row 3 to
-    Directory.CreateDirectory(string) (signature blob already exists in
-    the heap: static void(string) at heap offset 0x10C9).
+    Directory.CreateDirectory returns DirectoryInfo (NOT void!) — the
+    signature blob must encode that return type, and callers must pop
+    the result. (v4 shipped a void(string) signature borrowed from
+    Application.OpenURL: Mono failed to JIT every scene-load method
+    containing the call, so the game hung before the main menu.)
 
-    `data` is the already body-patched bytearray; all body insertions sit
-    before the metadata, so metadata-internal offsets shift uniformly by
-    body_delta. Returns (growth_bytes, [(orig_file_offset, size), ...]).
+    Appends whatever is missing (each only if not already present):
+    #Strings entries "CreateDirectory"/"Directory"/"DirectoryInfo",
+    TypeRef rows for System.IO.Directory / System.IO.DirectoryInfo
+    (scope = mscorlib AssemblyRef), and the signature blob
+    `static DirectoryInfo (string)` at the end of the #Blob heap.
+    Fixes stream header offsets/sizes, the TypeRef row count and (via
+    the returned growth) CLI MetaDataSize. MemberRef row 3 (unused in
+    the original) is retargeted to Directory.CreateDirectory.
     """
     md = pe_dn.net.mdtables
     meta_rva = pe_dn.net.metadata.rva
@@ -508,11 +525,32 @@ def expand_metadata(data, orig, pe, pe_dn, body_delta):
     strings_end = int(sh.file_offset) + strings_size
     sdata = sh.get_data_at_rva(sh.rva, strings_size)
     ns_idx = sdata.find(b"System.IO\x00")
-    assert ns_idx > 0 and sdata[ns_idx - 1] == 0, "System.IO string item not found"
+    assert ns_idx >= 0, "System.IO string not found in #Strings heap"
     bh = pe_dn.net.blobs
-    bdata = bh.get_data_at_rva(bh.rva, bh.sizeof())
-    assert bdata[0x10C9] == 4 and bdata[0x10CA:0x10CE] == bytes([0, 1, 1, 0x0E]), \
-        "signature blob for static void(string) not at expected place"
+    blob_size = bh.sizeof()
+    blob_end = int(bh.file_offset) + blob_size
+
+    def find_str(st):
+        i = sdata.find(st + b"\x00")
+        return i if i >= 0 else None
+
+    append = b""
+    idxs = {}
+    for nm in (b"CreateDirectory", b"Directory", b"DirectoryInfo"):
+        i = find_str(nm)
+        if i is None:
+            i = strings_size + len(append)
+            append += nm + b"\x00"
+        idxs[nm] = i
+
+    def find_typeref(tname, tns):
+        for i, row in enumerate(md.TypeRef, start=1):
+            if str(row.TypeName) == tname and str(row.TypeNamespace) == tns:
+                return i
+        return None
+
+    dir_row = find_typeref("Directory", "System.IO")
+    di_row = find_typeref("DirectoryInfo", "System.IO")
 
     mscorlib_row = None
     for i, ar in enumerate(md.AssemblyRef, start=1):
@@ -525,28 +563,43 @@ def expand_metadata(data, orig, pe, pe_dn, body_delta):
     assert int(tr_tab.row_size) == 10
     tr_count = len(tr_tab)
     tr_insert_fo = int(tr_tab.file_offset) + tr_count * 10
-    new_row_no = tr_count + 1
-    name_idx_create = strings_size
-    name_idx_dir = strings_size + len(b"CreateDirectory\x00")
-    new_row = struct.pack("<HII", scope_coded, name_idx_dir, ns_idx)
-    assert len(new_row) == 10
+    new_rows = b""
+    next_row = tr_count
+    if dir_row is None:
+        next_row += 1
+        dir_row = next_row
+        new_rows += struct.pack("<HII", scope_coded, idxs[b"Directory"], ns_idx)
+    if di_row is None:
+        next_row += 1
+        di_row = next_row
+        new_rows += struct.pack("<HII", scope_coded, idxs[b"DirectoryInfo"], ns_idx)
+    rows_added = len(new_rows) // 10
 
-    append_bytes = b"CreateDirectory\x00Directory\x00"
-    tr_size = len(new_row)
-    growth = tr_size + len(append_bytes)
+    # signature: static DirectoryInfo CreateDirectory(string)
+    di_coded = (di_row << 1) | 1  # TypeDefOrRef tag 1 = TypeRef
+    sig = bytes([0x00, 0x01, 0x12]) + _compressed_uint(di_coded) + bytes([0x0E])
+    blob_index = blob_size
+    blob_append = _compressed_uint(len(sig)) + sig
+
+    growth = len(new_rows) + len(append) + len(blob_append)
 
     # --- apply insertions (descending patched-file position) ---
-    data[strings_end + body_delta:strings_end + body_delta] = append_bytes
-    data[tr_insert_fo + body_delta:tr_insert_fo + body_delta] = new_row
+    data[blob_end + body_delta:blob_end + body_delta] = blob_append
+    if append:
+        data[strings_end + body_delta:strings_end + body_delta] = append
+    if new_rows:
+        data[tr_insert_fo + body_delta:tr_insert_fo + body_delta] = new_rows
 
     # --- stream header fixes (positions shifted by body_delta) ---
     def entry_fields(name):
         efo = entries[name]["entry_fo"] + body_delta
         return efo, efo + 4  # offset field, size field
 
-    shifts = {"#~": (0, tr_size),
-              "#Strings": (tr_size, len(append_bytes)),
-              "#US": (growth, 0), "#GUID": (growth, 0), "#Blob": (growth, 0)}
+    shifts = {"#~": (0, len(new_rows)),
+              "#Strings": (len(new_rows), len(append)),
+              "#US": (len(new_rows) + len(append), 0),
+              "#GUID": (len(new_rows) + len(append), 0),
+              "#Blob": (len(new_rows) + len(append), len(blob_append))}
     for name, (doff, dsize) in shifts.items():
         ofo, sfo = entry_fields(name)
         if doff:
@@ -554,24 +607,31 @@ def expand_metadata(data, orig, pe, pe_dn, body_delta):
         if dsize:
             struct.pack_into("<I", data, sfo, U32(data, sfo) + dsize)
 
-    # --- #~ header: TypeRef (table 1) row count +1 ---
-    tilde_fo = meta_fo + entries["#~"]["offset"] + body_delta
-    mask_valid = int(md.header.MaskValid)
-    below = bin(mask_valid & ((1 << 1) - 1)).count("1")
-    cnt_fo = tilde_fo + 24 + 4 * below
-    assert U32(data, cnt_fo) == tr_count, "TypeRef row count field not where expected"
-    struct.pack_into("<I", data, cnt_fo, tr_count + 1)
+    # --- #~ header: TypeRef (table 1) row count ---
+    if rows_added:
+        tilde_fo = meta_fo + entries["#~"]["offset"] + body_delta
+        mask_valid = int(md.header.MaskValid)
+        below = bin(mask_valid & ((1 << 1) - 1)).count("1")
+        cnt_fo = tilde_fo + 24 + 4 * below
+        assert U32(data, cnt_fo) == tr_count, "TypeRef row count field not where expected"
+        struct.pack_into("<I", data, cnt_fo, tr_count + rows_added)
 
     # --- MemberRef row 3 -> Directory.CreateDirectory ---
     mr_tab = md.MemberRef
     assert int(mr_tab.row_size) == 10
-    mr3_fo = int(mr_tab.file_offset) + 2 * 10 + body_delta + tr_size
-    class_coded = (new_row_no << 3) | 1  # MemberRefParent: tag 1 = TypeRef, 3 bits
+    mr3_fo = int(mr_tab.file_offset) + 2 * 10 + body_delta + len(new_rows)
+    class_coded = (dir_row << 3) | 1  # MemberRefParent: tag 1 = TypeRef, 3 bits
     struct.pack_into("<H", data, mr3_fo + 0, class_coded)
-    struct.pack_into("<I", data, mr3_fo + 2, name_idx_create)
-    struct.pack_into("<I", data, mr3_fo + 6, 0x10C9)
+    struct.pack_into("<I", data, mr3_fo + 2, idxs[b"CreateDirectory"])
+    struct.pack_into("<I", data, mr3_fo + 6, blob_index)
 
-    return growth, [(tr_insert_fo, tr_size), (strings_end, len(append_bytes))]
+    meta_ins = []
+    if new_rows:
+        meta_ins.append((tr_insert_fo, len(new_rows)))
+    if append:
+        meta_ins.append((strings_end, len(append)))
+    meta_ins.append((blob_end, len(blob_append)))
+    return growth, meta_ins
 
 
 def main():
@@ -737,14 +797,20 @@ def main():
     check = dnfile.dnPE(dst)
     n = len(check.net.mdtables.MethodDef)
     cmdt = check.net.mdtables
-    assert len(cmdt.TypeRef) == len(pe_dn.net.mdtables.TypeRef) + 1
-    assert str(cmdt.TypeRef[-1].TypeName) == "Directory"
-    assert str(cmdt.TypeRef[-1].TypeNamespace) == "System.IO"
     _mr3 = cmdt.MemberRef[3 - 1]
     assert str(_mr3.Name) == "CreateDirectory"
     assert str(_mr3.Class.row.TypeName) == "Directory"
+    assert str(_mr3.Class.row.TypeNamespace) == "System.IO"
+    _di = None
+    for _i, _r in enumerate(cmdt.TypeRef, start=1):
+        if str(_r.TypeName) == "DirectoryInfo" and str(_r.TypeNamespace) == "System.IO":
+            _di = _i
+    assert _di, "System.IO.DirectoryInfo TypeRef missing"
+    _expect_sig = bytes([0x00, 0x01, 0x12]) + _compressed_uint((_di << 1) | 1) + bytes([0x0E])
+    assert _mr3.Signature.value == _expect_sig, \
+        f"CreateDirectory sig {_mr3.Signature.value.hex()} != {_expect_sig.hex()}"
     print(f"dnfile re-read OK: {n} methods, {len(cmdt.TypeDef)} types, "
-          f"Directory.CreateDirectory MemberRef wired")
+          f"Directory.CreateDirectory(string)->DirectoryInfo MemberRef wired")
     return 0
 
 
